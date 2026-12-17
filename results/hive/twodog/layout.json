@@ -1,0 +1,19 @@
+{
+  "width_m": 8.0,
+  "depth_m": 6.0,
+  "boxes": [
+    {"x": 1.0, "y": 2.4, "w": 1.6, "h": 0.8, "label": "table"},
+    {"x": 4.4, "y": 3.9, "w": 2.0, "h": 0.9, "label": "sofa"},
+    {"x": 5.2, "y": 1.2, "w": 0.6, "h": 1.5, "label": "cabinet"}
+  ],
+  "starts": {
+    "A": {"x": 1.0, "y": 1.0, "heading_deg": 90},
+    "B": {"x": 7.0, "y": 1.0, "heading_deg": 90}
+  },
+  "landmarks": [
+    {"kind": "exit", "x": 0.6, "y": 5.95},
+    {"kind": "exit", "x": 7.95, "y": 4.5},
+    {"kind": "extinguisher", "x": 0.05, "y": 3.6},
+    {"kind": "extinguisher", "x": 4.0, "y": 0.05}
+  ]
+}

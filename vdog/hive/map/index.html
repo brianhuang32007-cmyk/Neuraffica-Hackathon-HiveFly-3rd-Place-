@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HiveFly Map</title>
+<style>
+:root{
+  --bg:#0e1318; --panel:#151c23; --panel2:#1b242d; --line:#2a3642; --text:#e8eef4; --muted:#93a1af;
+  --dogA:#56B4E9; --dogB:#E69F00; --exit:#21b26b; --ext:#e5484d; --route:#F0E442; --haz:#ff8c1a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100vh;padding:14px 18px;gap:12px}
+header{display:flex;align-items:center;gap:20px;height:58px;flex:none}
+.brand{display:flex;align-items:baseline;gap:14px}
+.brand h1{margin:0;font-size:34px;letter-spacing:.5px;font-weight:800}
+.brand h1 span{color:var(--route)}
+.brand .sub{font-size:21px;color:var(--muted)}
+.spacer{flex:1}
+.toggle{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px}
+.toggle button{font:inherit;font-size:19px;font-weight:650;color:var(--muted);background:none;border:0;
+  padding:10px 20px;border-radius:9px;cursor:pointer}
+.toggle button.on{background:var(--text);color:#0e1318}
+.conn{display:flex;align-items:center;gap:8px;font-size:16px;color:var(--muted);min-width:170px}
+.dot{width:12px;height:12px;border-radius:50%;background:#666}
+.dot.live{background:#21b26b;box-shadow:0 0 10px #21b26b}
+.dot.poll{background:#F0E442}
+#stats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;flex:none}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-width:0}
+.tile .k{font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;font-weight:600}
+.tile .v{font-size:34px;font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.tile .s{font-size:15px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-top:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--exit);width:0}
+main{flex:1;display:flex;gap:14px;min-height:0}
+#mapwrap{flex:1;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-width:0;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+#hint{position:absolute;left:16px;bottom:12px;font-size:16px;color:var(--muted);pointer-events:none}
+#legend{position:absolute;right:14px;bottom:10px;display:flex;gap:16px;font-size:15px;color:var(--muted);pointer-events:none}
+#legend b{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+#banner{position:absolute;left:50%;top:18px;transform:translateX(-50%);display:none;align-items:center;gap:22px;
+  background:rgba(14,19,24,.92);border:3px solid var(--exit);border-radius:18px;padding:14px 30px;pointer-events:none}
+#banner svg{width:78px;height:78px}
+#banner .big{font-size:46px;font-weight:900;color:var(--exit);line-height:1}
+#banner .small{font-size:21px;color:var(--text);margin-top:6px}
+aside{width:560px;flex:none;display:flex;flex-direction:column;gap:14px;min-height:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;min-height:0}
+.card h2{margin:0 0 8px;font-size:19px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);font-weight:700;display:flex;justify-content:space-between}
+#lmcard{flex:0.75}
+#syncard{flex:1.25}
+table{width:100%;border-collapse:collapse;font-size:18px}
+th{font-size:13px;color:var(--muted);text-align:left;font-weight:600;text-transform:uppercase;letter-spacing:.6px;padding:2px 6px 6px}
+td{padding:6px 6px;border-top:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.kind{font-weight:750}
+.kind.exit{color:var(--exit)}.kind.extinguisher{color:var(--ext)}.kind.hazard{color:var(--haz)}
+.cbar{display:inline-block;width:70px;height:9px;background:var(--line);border-radius:5px;vertical-align:middle;margin-right:8px;overflow:hidden}
+.cbar i{display:block;height:100%;background:var(--text)}
+.badge{display:inline-block;font-weight:800;font-size:15px;padding:2px 8px;border-radius:7px;background:#0b0f13;border:1px solid var(--line)}
+.a{color:var(--dogA)}.b{color:var(--dogB)}
+.scroll{overflow:hidden;flex:1;min-height:0}
+.syn{padding:9px 2px;border-top:1px solid var(--line);font-size:18px;line-height:1.3}
+.syn:first-child{border-top:0}
+.syn .t{font-size:14px;color:var(--muted)}
+.syn .lbl{font-weight:800;color:var(--route)}
+.empty{color:var(--muted);font-size:17px;padding:8px 2px}
+body.occupant aside{display:none}
+body.occupant #banner{display:flex}
+body.occupant #legend{display:none}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand"><h1>Hive<span>Fly</span></h1><div class="sub">shared-memory map for firefighters</div></div>
+    <div class="spacer"></div>
+    <div class="toggle" id="toggle">
+      <button data-v="firefighter" class="on">Firefighter view</button>
+      <button data-v="occupant">Occupant view</button>
+    </div>
+    <div class="conn"><div class="dot" id="dot"></div><span id="connTxt">connecting</span></div>
+  </header>
+  <section id="stats">
+    <div class="tile"><div class="k">Landmarks found</div><div class="v" id="sLm">0</div><div class="s" id="sLmSub">none yet</div></div>
+    <div class="tile"><div class="k">Area explored</div><div class="v" id="sArea">0%</div><div class="bar"><i id="sAreaBar"></i></div></div>
+    <div class="tile"><div class="k"><span class="a">&#9679;</span> Dog A sightings</div><div class="v" id="sA">0</div><div class="s" id="sAsub">offline</div></div>
+    <div class="tile"><div class="k"><span class="b">&#9679;</span> Dog B sightings</div><div class="v" id="sB">0</div><div class="s" id="sBsub">offline</div></div>
+    <div class="tile"><div class="k">Synapse transfers</div><div class="v" id="sSyn">0</div><div class="s" id="sSynSub">0 weight changes shared</div></div>
+    <div class="tile"><div class="k">Escape route</div><div class="v" id="sRoute">&ndash;</div><div class="s" id="sRouteSub">click the map</div></div>
+  </section>
+  <main>
+    <div id="mapwrap">
+      <canvas id="cv"></canvas>
+      <div id="banner">
+        <svg viewBox="0 0 100 100" id="arrow"><g id="arrowG"><path d="M12 42h48V22l30 28-30 28V58H12z" fill="#21b26b"/></g></svg>
+        <div><div class="big" id="bannerBig">EXIT</div><div class="small" id="bannerSmall">Tap where you are</div></div>
+      </div>
+      <div id="swarmcam" style="position:absolute;right:14px;top:14px;width:240px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px;z-index:5;font-size:13px;color:var(--muted)">
+        <div style="margin-bottom:6px">What the swarm sees (Dog A camera)</div>
+        <img id="swarmImg" alt="" style="width:100%;display:block;border-radius:6px;background:#000;min-height:60px">
+        <div id="swarmNo" style="display:none">no picture yet</div>
+      </div>
+      <div id="hint">Click anywhere to draw the shortest escape route</div>
+      <div id="legend">
+        <span><b style="background:var(--dogA)"></b>Dog A</span>
+        <span><b style="background:var(--dogB)"></b>Dog B</span>
+        <span><b style="background:var(--exit)"></b>Exit</span>
+        <span><b style="background:var(--ext)"></b>Extinguisher</span>
+        <span><b style="background:var(--route)"></b>Escape route</span>
+      </div>
+    </div>
+    <aside>
+      <div class="card" id="lmcard">
+        <h2><span>Landmarks</span><span id="lmCount"></span></h2>
+        <div class="scroll"><table><thead><tr><th>Kind</th><th>Position (m)</th><th>Confidence</th><th>Seen by</th><th>Visited by</th><th>n</th></tr></thead>
+        <tbody id="lmBody"></tbody></table><div class="empty" id="lmEmpty">No landmarks yet. Dogs are exploring.</div></div>
+      </div>
+      <div class="card" id="syncard">
+        <h2><span>Shared memory</span><span id="synCount"></span></h2>
+        <div class="scroll" id="synList"><div class="empty">No synapse transfers yet.</div></div>
+      </div>
+    </aside>
+  </main>
+</div>
+<script>
+(function(){
+"use strict";
+const C = {A:"#56B4E9", B:"#E69F00", exit:"#21b26b", ext:"#e5484d", haz:"#ff8c1a", route:"#F0E442"};
+const dogColor = d => C[d] || "#CC79A7";
+const qs = new URLSearchParams(location.search);
+let S = null, view = qs.get("view") === "occupant" ? "occupant" : "firefighter";
+let clickPt = null, routeRes = null, routeBusy = false, lastRouteKey = "";
+if (qs.get("click")) { const p = qs.get("click").split(",").map(Number); if (p.length === 2 && p.every(isFinite)) clickPt = {x:p[0], y:p[1]}; }
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+let T = {s:1, ox:0, oy:0, w:8, d:6};
+const $ = id => document.getElementById(id);
+const fmt = n => n.toLocaleString("en-US");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function setView(v){
+  view = v; document.body.classList.toggle("occupant", v === "occupant");
+  for (const b of document.querySelectorAll("#toggle button")) b.classList.toggle("on", b.dataset.v === v);
+  $("hint").textContent = v === "occupant" ? "Tap where you are to see the way out" : "Click anywhere to draw the shortest escape route";
+  resize(); maybeRoute(true);
+}
+document.getElementById("toggle").addEventListener("click", e => { const v = e.target.dataset && e.target.dataset.v; if (v) setView(v); });
+
+function resize(){
+  const r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  cv.width = Math.max(1, Math.round(r.width * dpr)); cv.height = Math.max(1, Math.round(r.height * dpr));
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  draw();
+}
+window.addEventListener("resize", resize);
+
+function fit(){
+  const r = cv.getBoundingClientRect(), L = S ? S.layout : {width_m:8, depth_m:6};
+  const w = L.width_m, d = L.depth_m, padL = 46, padR = 24, padT = view === "occupant" ? 130 : 26, padB = 50;
+  const s = Math.min((r.width - padL - padR) / w, (r.height - padT - padB) / d);
+  T = {s, w, d, ox: padL + (r.width - padL - padR - w * s) / 2, oy: padT + (r.height - padT - padB - d * s) / 2};
+}
+const X = x => T.ox + x * T.s, Y = y => T.oy + (T.d - y) * T.s;
+
+function rr(x, y, w, h, r){ ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+
+function drawFloor(){
+  const L = S ? S.layout : {width_m:8, depth_m:6, boxes:[]};
+  ctx.fillStyle = "#1c252e"; ctx.fillRect(X(0), Y(T.d), T.w * T.s, T.d * T.s);
+  ctx.lineWidth = 1;
+  for (let x = 0; x <= T.w + 1e-9; x += 0.5) { ctx.strokeStyle = Math.abs(x % 1) < 1e-6 ? "#2c3946" : "#232e38"; ctx.beginPath(); ctx.moveTo(X(x), Y(0)); ctx.lineTo(X(x), Y(T.d)); ctx.stroke(); }
+  for (let y = 0; y <= T.d + 1e-9; y += 0.5) { ctx.strokeStyle = Math.abs(y % 1) < 1e-6 ? "#2c3946" : "#232e38"; ctx.beginPath(); ctx.moveTo(X(0), Y(y)); ctx.lineTo(X(T.w), Y(y)); ctx.stroke(); }
+  ctx.fillStyle = "#7f8e9c"; ctx.font = "14px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "top";
+  for (let x = 0; x <= T.w; x++) ctx.fillText(x + (x === T.w ? " m" : ""), X(x), Y(0) + 8);
+  ctx.textAlign = "right"; ctx.textBaseline = "middle";
+  for (let y = 0; y <= T.d; y++) ctx.fillText(String(y), X(0) - 10, Y(y));
+  for (const b of (L.boxes || [])) {
+    ctx.fillStyle = "#384553"; rr(X(b.x), Y(b.y + b.h), b.w * T.s, b.h * T.s, 6); ctx.fill();
+    ctx.strokeStyle = "#566676"; ctx.lineWidth = 2; ctx.stroke();
+    if (b.label) { ctx.fillStyle = "#c4ced8"; ctx.font = "600 17px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(b.label, X(b.x + b.w / 2), Y(b.y + b.h / 2)); }
+  }
+  ctx.strokeStyle = "#d4dbe2"; ctx.lineWidth = 5; ctx.strokeRect(X(0), Y(T.d), T.w * T.s, T.d * T.s);
+}
+
+function polyline(pts){ ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1]))); }
+
+function drawTrails(){
+  if (!S) return;
+  ctx.lineCap = "round"; ctx.lineJoin = "round";
+  for (const [k, d] of Object.entries(S.dogs)) {   // explored halo (1 m radius)
+    if (!d.path || d.path.length < 1) continue;
+    ctx.globalAlpha = 0.05; ctx.strokeStyle = dogColor(k); ctx.lineWidth = 2 * T.s; polyline(d.path.length > 1 ? d.path : [d.path[0], d.path[0]]); ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+  for (const [k, d] of Object.entries(S.dogs)) {
+    if (!d.path || d.path.length < 2) continue;
+    ctx.strokeStyle = dogColor(k); ctx.globalAlpha = 0.8; ctx.lineWidth = 4; ctx.setLineDash(k === "B" ? [10, 7] : []); polyline(d.path); ctx.stroke();
+  }
+  ctx.setLineDash([]); ctx.globalAlpha = 1;
+}
+
+function drawDogs(){
+  if (!S) return;
+  for (const [k, d] of Object.entries(S.dogs)) {
+    if (d.x == null) continue;
+    const x = X(d.x), y = Y(d.y), h = -(d.heading_deg || 0) * Math.PI / 180, r = 19;
+    ctx.save(); ctx.translate(x, y); ctx.rotate(h);
+    ctx.beginPath(); ctx.moveTo(r + 16, 0); ctx.lineTo(r - 2, -12); ctx.lineTo(r - 2, 12); ctx.closePath();
+    ctx.fillStyle = dogColor(k); ctx.fill(); ctx.strokeStyle = "#0e1318"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.restore();
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fillStyle = dogColor(k); ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = "#fff"; ctx.stroke();
+    ctx.fillStyle = "#0e1318"; ctx.font = "800 20px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(k, x, y + 1);
+    const tag = "Dog " + k + (d.gait ? " · " + d.gait : "");
+    ctx.font = "700 15px system-ui, sans-serif"; const tw = ctx.measureText(tag).width + 14;
+    ctx.fillStyle = "rgba(14,19,24,.85)"; rr(x - tw / 2, y + r + 8, tw, 22, 6); ctx.fill();
+    ctx.fillStyle = dogColor(k); ctx.fillText(tag, x, y + r + 19);
+  }
+}
+
+function iconExit(x, y, sz){
+  rr(x - sz / 2, y - sz / 2, sz, sz, sz * 0.18); ctx.fillStyle = C.exit; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = "#e9fff3"; ctx.stroke();
+  const u = sz / 10; ctx.strokeStyle = "#fff"; ctx.lineWidth = Math.max(2, u * 0.8);
+  ctx.strokeRect(x - 3.2 * u, y - 3.6 * u, 4.2 * u, 7.2 * u);           // door frame
+  ctx.beginPath(); ctx.moveTo(x - 3.2 * u, y - 3.6 * u); ctx.lineTo(x - 0.4 * u, y - 2.6 * u); ctx.lineTo(x - 0.4 * u, y + 4.4 * u); ctx.lineTo(x - 3.2 * u, y + 3.6 * u); ctx.closePath(); ctx.fillStyle = "#fff"; ctx.fill(); // open leaf
+  ctx.beginPath(); ctx.moveTo(x + 1.6 * u, y); ctx.lineTo(x + 4.2 * u, y); ctx.moveTo(x + 3.0 * u, y - 1.3 * u); ctx.lineTo(x + 4.3 * u, y); ctx.lineTo(x + 3.0 * u, y + 1.3 * u); ctx.stroke(); // arrow
+}
+function iconExt(x, y, sz){
+  ctx.beginPath(); ctx.arc(x, y, sz / 2, 0, 7); ctx.fillStyle = C.ext; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = "#ffecec"; ctx.stroke();
+  const u = sz / 10; ctx.fillStyle = "#fff";
+  rr(x - 1.6 * u, y - 2.2 * u, 3.2 * u, 6 * u, 1.2 * u); ctx.fill();          // cylinder
+  ctx.fillRect(x - 0.6 * u, y - 3.4 * u, 1.2 * u, 1.3 * u);                  // valve
+  ctx.strokeStyle = "#fff"; ctx.lineWidth = Math.max(2, 0.7 * u); ctx.beginPath(); ctx.moveTo(x, y - 3.0 * u); ctx.lineTo(x + 2.8 * u, y - 3.0 * u); ctx.lineTo(x + 3.4 * u, y - 1.6 * u); ctx.stroke(); // hose
+}
+function iconHaz(x, y, sz){
+  ctx.beginPath(); ctx.moveTo(x, y - sz / 2); ctx.lineTo(x + sz / 2, y + sz / 2.4); ctx.lineTo(x - sz / 2, y + sz / 2.4); ctx.closePath();
+  ctx.fillStyle = C.haz; ctx.fill(); ctx.fillStyle = "#111"; ctx.font = "900 " + (sz * 0.55) + "px system-ui"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("!", x, y + sz * 0.08);
+}
+
+function badge(x, y, dogs){
+  ctx.font = "800 15px system-ui, sans-serif"; ctx.textBaseline = "middle"; ctx.textAlign = "left";
+  const parts = []; dogs.forEach((d, i) => { if (i) parts.push(["+", "#e8eef4"]); parts.push([d, dogColor(d)]); });
+  const w = parts.reduce((a, p) => a + ctx.measureText(p[0]).width, 0) + 14;
+  ctx.fillStyle = "rgba(10,13,17,.92)"; rr(x, y - 11, w, 22, 6); ctx.fill(); ctx.strokeStyle = "#3a4856"; ctx.lineWidth = 1; ctx.stroke();
+  let cx = x + 7; for (const [t, c] of parts) { ctx.fillStyle = c; ctx.fillText(t, cx, y + 1); cx += ctx.measureText(t).width; }
+}
+
+function drawLandmarks(){
+  if (!S) return;
+  for (const lm of S.landmarks) {
+    if (view === "occupant" && lm.kind !== "exit") continue;
+    const c = lm.confidence, sz = (view === "occupant" ? 44 : 26) + 22 * c, x = X(lm.x), y = Y(lm.y);
+    ctx.globalAlpha = 0.35 + 0.65 * c;
+    if (lm.kind === "exit") iconExit(x, y, sz); else if (lm.kind === "extinguisher") iconExt(x, y, sz); else iconHaz(x, y, sz);
+    ctx.globalAlpha = 1;
+    const name = lm.kind === "exit" ? "EXIT" : lm.kind === "extinguisher" ? "EXTINGUISHER" : "HAZARD";
+    ctx.font = "800 " + (view === "occupant" ? 20 : 14) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "top";
+    ctx.fillStyle = lm.kind === "exit" ? "#5fe3a1" : lm.kind === "extinguisher" ? "#ff8a8d" : C.haz;
+    const tw = ctx.measureText(name).width, fs = view === "occupant" ? 20 : 14;
+    const lx = Math.min(Math.max(x, X(0) + tw / 2 + 8), X(T.w) - tw / 2 - 8);
+    const below = y + sz / 2 + 4 + fs < Y(0) - 2;
+    ctx.fillText(name, lx, below ? y + sz / 2 + 4 : y - sz / 2 - 4 - fs);
+    if (view !== "occupant") badge(x + sz / 2 + 4, y - sz / 2 + 4, lm.dogs || []);
+  }
+}
+
+let dashOff = 0;
+function drawRoute(){
+  if (!clickPt) return;
+  const occ = view === "occupant";
+  if (routeRes && routeRes.path && routeRes.path.length > 1) {
+    const p = routeRes.path;
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    ctx.strokeStyle = "rgba(0,0,0,.6)"; ctx.lineWidth = occ ? 22 : 13; polyline(p); ctx.stroke();
+    ctx.strokeStyle = C.route; ctx.lineWidth = occ ? 14 : 7; ctx.setLineDash(occ ? [] : [18, 10]); ctx.lineDashOffset = -dashOff; polyline(p); ctx.stroke(); ctx.setLineDash([]);
+    // chevrons along the route
+    const step = occ ? 0.55 : 0.8; let acc = step / 2;
+    for (let i = 0; i < p.length - 1; i++) {
+      const ax = p[i][0], ay = p[i][1], bx = p[i + 1][0], by = p[i + 1][1], L = Math.hypot(bx - ax, by - ay); if (!L) continue;
+      const ang = Math.atan2(-(by - ay), bx - ax);
+      while (acc < L) { const t = acc / L, cx = X(ax + (bx - ax) * t), cy = Y(ay + (by - ay) * t), k = occ ? 9 : 6;
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(ang); ctx.beginPath(); ctx.moveTo(-k, -k); ctx.lineTo(k * 0.6, 0); ctx.lineTo(-k, k);
+        ctx.strokeStyle = "#1a1a00"; ctx.lineWidth = occ ? 4 : 3; ctx.stroke(); ctx.restore(); acc += step; }
+      acc -= L;
+    }
+    // length label
+    const lbl = routeRes.length_m.toFixed(1) + " m to EXIT";
+    const mid = p[Math.floor(p.length / 2)], a = p[Math.max(0, Math.floor(p.length / 2) - 1)];
+    const lx = X((mid[0] + a[0]) / 2), ly = Y((mid[1] + a[1]) / 2);
+    if (!occ) { ctx.font = "800 20px system-ui, sans-serif"; const tw = ctx.measureText(lbl).width + 22;
+      ctx.fillStyle = C.route; rr(lx - tw / 2, ly - 44, tw, 32, 8); ctx.fill(); ctx.fillStyle = "#14140a"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(lbl, lx, ly - 27); }
+  }
+  // start marker
+  const x = X(clickPt.x), y = Y(clickPt.y);
+  ctx.beginPath(); ctx.arc(x, y, occ ? 16 : 11, 0, 7); ctx.fillStyle = "#fff"; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = "#0e1318"; ctx.stroke();
+  ctx.beginPath(); ctx.arc(x, y, occ ? 26 : 19, 0, 7); ctx.strokeStyle = "rgba(255,255,255,.5)"; ctx.lineWidth = 2; ctx.stroke();
+  ctx.font = "800 " + (occ ? 22 : 16) + "px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "bottom"; ctx.fillStyle = "#fff";
+  ctx.fillText(occ ? "YOU ARE HERE" : "START", x, y - (occ ? 30 : 22));
+  if (routeRes && routeRes.error) { ctx.fillStyle = "#ffb3b3"; ctx.textBaseline = "top"; ctx.fillText(routeRes.error === "no exit known" ? "No confirmed exit yet" : "No path", x, y + 26); }
+}
+
+function draw(){
+  fit();
+  const r = cv.getBoundingClientRect(); ctx.clearRect(0, 0, r.width, r.height);
+  drawFloor();
+  if (view === "firefighter") drawTrails();
+  drawRoute();
+  drawLandmarks();
+  if (view === "firefighter") drawDogs();
+}
+
+function occupantStart(){
+  if (clickPt) return clickPt;
+  if (S && S.dogs.A && S.dogs.A.x != null) return {x:S.dogs.A.x, y:S.dogs.A.y};
+  return S ? {x:S.layout.width_m / 2, y:S.layout.depth_m / 2} : null;
+}
+
+async function maybeRoute(force){
+  if (view === "occupant" && !clickPt) { const s = occupantStart(); if (s) clickPt = {x:s.x, y:s.y}; }
+  if (!clickPt || routeBusy) return;
+  const exitsKey = S ? S.landmarks.filter(l => l.kind === "exit" && l.confidence >= 0.3).map(l => l.id + ":" + l.x.toFixed(1) + "," + l.y.toFixed(1)).join("|") : "";
+  const key = clickPt.x.toFixed(2) + "," + clickPt.y.toFixed(2) + "#" + exitsKey;
+  if (!force && key === lastRouteKey) return;
+  routeBusy = true;
+  try { const r = await fetch("/route?x=" + clickPt.x + "&y=" + clickPt.y); routeRes = await r.json(); lastRouteKey = key; }
+  catch (e) { /* keep last */ }
+  routeBusy = false; updateRouteUI(); draw();
+}
+
+function updateRouteUI(){
+  const ok = routeRes && routeRes.length_m != null;
+  $("sRoute").textContent = ok ? routeRes.length_m.toFixed(1) + " m" : "–";
+  $("sRouteSub").textContent = ok ? "to exit " + routeRes.exit.id + " at (" + routeRes.exit.x.toFixed(1) + ", " + routeRes.exit.y.toFixed(1) + ")" : (clickPt ? "no confirmed exit yet" : "click the map");
+  if (ok) {
+    $("bannerBig").textContent = "EXIT  " + routeRes.length_m.toFixed(1) + " m";
+    $("bannerSmall").textContent = "Follow the yellow arrows";
+    const p = routeRes.path; const ang = Math.atan2(-(p[1][1] - p[0][1]), p[1][0] - p[0][0]) * 180 / Math.PI;
+    $("arrowG").setAttribute("transform", "rotate(" + ang.toFixed(0) + " 50 50)");
+  } else { $("bannerBig").textContent = "EXIT"; $("bannerSmall").textContent = clickPt ? "Searching for a confirmed exit…" : "Tap where you are"; }
+}
+
+cv.addEventListener("click", e => {
+  const r = cv.getBoundingClientRect(), x = (e.clientX - r.left - T.ox) / T.s, y = T.d - (e.clientY - r.top - T.oy) / T.s;
+  if (x < 0 || y < 0 || x > T.w || y > T.d) return;
+  clickPt = {x:+x.toFixed(2), y:+y.toFixed(2)}; maybeRoute(true);
+});
+
+function updatePanels(){
+  const st = S.stats || {}, bk = st.by_kind || {};
+  $("sLm").textContent = st.landmarks || 0;
+  const parts = []; if (bk.exit) parts.push(bk.exit + " exit" + (bk.exit > 1 ? "s" : "")); if (bk.extinguisher) parts.push(bk.extinguisher + " extinguisher" + (bk.extinguisher > 1 ? "s" : "")); if (bk.hazard) parts.push(bk.hazard + " hazard" + (bk.hazard > 1 ? "s" : ""));
+  $("sLmSub").textContent = parts.length ? parts.join(" · ") : "none yet";
+  const pct = Math.round(100 * (st.explored_frac || 0)); $("sArea").textContent = pct + "%"; $("sAreaBar").style.width = pct + "%";
+  const spd = st.sightings_per_dog || {}, now = Date.now() / 1000;
+  for (const k of ["A", "B"]) {
+    $("s" + k).textContent = fmt(spd[k] || 0);
+    const d = S.dogs[k]; let sub = "offline";
+    if (d && d.x != null) { const age = now - (d.t || 0); sub = (age < 5 ? "live" : "last seen " + Math.round(age) + " s ago") + " · (" + d.x.toFixed(1) + ", " + d.y.toFixed(1) + ")" + (d.battery_v ? " · " + d.battery_v.toFixed(1) + " V" : ""); }
+    if (d && d.role) sub = d.role + " · " + sub;
+    $("s" + k + "sub").textContent = sub;
+  }
+  $("sSyn").textContent = fmt(st.synapse_transfers || 0);
+  $("sSynSub").textContent = fmt(st.synapse_weights || 0) + " weight changes shared";
+  // landmarks table
+  const lms = S.landmarks.slice().sort((a, b) => (a.kind > b.kind ? 1 : a.kind < b.kind ? -1 : b.confidence - a.confidence));
+  $("lmCount").textContent = lms.length ? lms.length : "";
+  $("lmEmpty").style.display = lms.length ? "none" : "block";
+  $("lmBody").innerHTML = lms.map(l => {
+    const name = l.kind === "exit" ? "EXIT" : l.kind === "extinguisher" ? "EXTINGUISHER" : l.kind.toUpperCase();
+    const who = (l.dogs || []).map(d => '<span class="' + (d === "A" ? "a" : d === "B" ? "b" : "") + '">' + esc(d) + "</span>").join("+");
+    return '<tr><td class="kind ' + esc(l.kind) + '">' + name + "</td><td>(" + l.x.toFixed(2) + ", " + l.y.toFixed(2) + ")</td>" +
+      '<td><span class="cbar"><i style="width:' + Math.round(l.confidence * 100) + '%"></i></span>' + l.confidence.toFixed(2) + "</td>" +
+      '<td><span class="badge">' + who + "</span></td><td><span class=\"badge\">" +
+      ((l.visited_by || []).map(d => '<span class="' + (d === "A" ? "a" : d === "B" ? "b" : "") + '">' + esc(d) + "</span>").join("+") || "-") +
+      "</span></td><td>" + l.n_sightings + "</td></tr>";
+  }).join("");
+  // synapse log
+  const log = (S.synapse_log || []).slice().reverse().slice(0, 12);
+  $("synCount").textContent = log.length ? fmt((S.synapse_log || []).length) + " transfers" : "";
+  const known = Object.keys(S.dogs);
+  $("synList").innerHTML = log.length ? log.map(i => {
+    const others = (i.shared_with && i.shared_with.length ? i.shared_with : known.filter(d => d !== i.dog));
+    const to = others.length ? others.map(d => '<span class="' + (d === "A" ? "a" : d === "B" ? "b" : "") + '">Dog ' + esc(d) + "</span>").join(", ") : "the hive";
+    const ago = Math.max(0, Math.round(now - i.t));
+    return '<div class="syn"><span class="' + (i.dog === "A" ? "a" : i.dog === "B" ? "b" : "") + '"><b>Dog ' + esc(i.dog) + "</b></span> learned " +
+      '<span class="lbl">' + esc(String(i.label || "pattern").toUpperCase()) + "</span> &rarr; shared <b>" + fmt(i.n_weights) + "</b> synapse changes with " + to +
+      ' <span class="t">&middot; #' + i.seq + " &middot; " + (ago < 60 ? ago + " s ago" : Math.round(ago / 60) + " min ago") + "</span></div>";
+  }).join("") : '<div class="empty">No synapse transfers yet.</div>';
+}
+
+function onState(s){ S = s; updatePanels(); maybeRoute(false); draw(); }
+
+// live updates: WebSocket with polling fallback
+let ws = null, pollTimer = null;
+function setConn(mode){ $("dot").className = "dot " + (mode === "ws" ? "live" : mode === "poll" ? "poll" : ""); $("connTxt").textContent = mode === "ws" ? "live (WebSocket)" : mode === "poll" ? "live (polling)" : "offline"; }
+async function poll(){ try { const r = await fetch("/state", {cache:"no-store"}); onState(await r.json()); if (!ws) setConn("poll"); } catch (e) { if (!ws) setConn("off"); } }
+function startPoll(){ if (!pollTimer) pollTimer = setInterval(poll, 500); }
+function stopPoll(){ if (pollTimer) { clearInterval(pollTimer); pollTimer = null; } }
+function connect(){
+  try { ws = new WebSocket((location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws"); } catch (e) { ws = null; startPoll(); return; }
+  ws.onopen = () => { stopPoll(); setConn("ws"); };
+  ws.onmessage = ev => { try { onState(JSON.parse(ev.data)); } catch (e) {} };
+  ws.onclose = () => { ws = null; startPoll(); setConn("poll"); setTimeout(connect, 4000); };
+  ws.onerror = () => { try { ws.close(); } catch (e) {} };
+}
+setInterval(() => { dashOff = (dashOff + 2) % 1000; if (clickPt && routeRes && view === "firefighter") draw(); }, 60);
+setInterval(() => { if (S) updatePanels(); }, 1000);
+setView(view);
+poll(); connect();
+})();
+</script>
+<script>
+(function () {  // scout's live picture, ~1 Hz
+  const img = document.getElementById("swarmImg"), no = document.getElementById("swarmNo");
+  img.onerror = () => { img.style.display = "none"; no.style.display = "block"; };
+  img.onload = () => { img.style.display = "block"; no.style.display = "none"; };
+  const tick = () => { img.src = "frame.jpg?dog=A&t=" + Date.now(); };
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>

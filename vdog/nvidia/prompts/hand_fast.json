@@ -1,0 +1,35 @@
+{
+  "subjects": [
+    {
+      "description": "A human hand and forearm, open palm",
+      "appearance_details": "A human hand and forearm, open palm",
+      "relationship": "Moving object seen by the robot dog camera",
+      "location": "Enters from the top right and moves to the center, very close to the lens",
+      "relative_size": "Small at first, then fills most of the frame",
+      "orientation": "",
+      "pose": "",
+      "action": "Reaches very fast straight toward the camera lens, filling most of the frame within one second, then holds still",
+      "state_changes": "Far to extremely close in about one second",
+      "number_of_subjects": 1
+    }
+  ],
+  "background_setting": "The same indoor room shown in the first frame: keep walls, floor, furniture, lighting and layout unchanged.",
+  "lighting": {
+    "conditions": "Same indoor lighting as the first frame",
+    "shadows": "Consistent soft shadows on the floor"
+  },
+  "style_medium": "Live-action video",
+  "artistic_style": "Realistic, unedited robot onboard camera footage",
+  "aspect_ratio": "16,9",
+  "duration": "5s",
+  "fps": 24,
+  "cinematography": {
+    "camera_motion": "Completely static camera",
+    "framing": "Wide shot of the room exactly as in the first frame",
+    "camera_angle": "Very low angle, about 25 cm above the floor, looking straight ahead",
+    "depth_of_field": "Deep",
+    "focus": "Sharp focus throughout"
+  },
+  "context": "Test footage for a warehouse robot dog's collision-avoidance reflex, recorded from its onboard camera.",
+  "temporal_caption": "Static low robot-dog view of the room. Suddenly a human hand reaches fast toward the camera from the upper right, the open palm rapidly growing until it nearly fills the frame, slightly motion blurred, then it stops just in front of the lens. The room behind stays unchanged."
+}

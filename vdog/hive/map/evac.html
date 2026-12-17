@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Exit Route</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f6f7f9;--ink:#14181f;--mut:#5b6472;--line:#c9ced8;--exit:#0a7d38;--a:#1f77b4;--b:#d9730d;--route:#0a7d38;--ext:#c62828}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,Segoe UI,sans-serif}
+header{display:flex;align-items:baseline;gap:16px;padding:14px 22px 6px}h1{font-size:24px;margin:0}
+#sub{color:var(--mut)}#banner{margin:6px 22px 10px;padding:14px 18px;border-radius:10px;font-size:24px;font-weight:700;background:#e9ecf2}
+#banner.found{background:var(--exit);color:#fff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;padding:0 22px 18px}
+canvas{width:100%;background:#fff;border:1px solid var(--line);border-radius:10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.card h2{font-size:15px;margin:0 0 8px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.row{display:flex;justify-content:space-between;padding:4px 0;font-size:18px}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px}
+img{width:100%;border-radius:6px;display:block}small{color:var(--mut)}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Exit route (live)</h1><span id="sub">shortest way out from every point, built from what the dogs have mapped</span></header>
+<div id="banner">Searching for the exit…</div>
+<main><canvas id="c" width="1200" height="900"></canvas>
+<aside>
+<div class="card"><h2>Distance to the exit</h2><div id="dist"><small>No exit on the shared map yet.</small></div></div>
+<div class="card"><h2>Dog A camera</h2><img id="cam" alt="Dog A camera picture"></div>
+<div class="card"><h2>Key</h2>
+<div class="row"><span><span class="dot" style="background:var(--exit)"></span>Exit (the green item)</span></div>
+<div class="row"><span><span class="dot" style="background:var(--a)"></span>Dog A and its path</span></div>
+<div class="row"><span><span class="dot" style="background:var(--b)"></span>Dog B and its path</span></div>
+<div class="row"><span><span class="dot" style="background:var(--ext)"></span>Extinguisher</span></div>
+<small>Grey arrows: from any spot, follow the arrows to the exit. Thick green lines: each dog's best route. Positions come from the dogs' own step counting.</small></div>
+</aside></main>
+<script>
+const C=document.getElementById('c'),g=C.getContext('2d'),CELL=0.1,MINCONF=0.2;
+const COL={A:getComputedStyle(document.documentElement).getPropertyValue('--a').trim(),B:getComputedStyle(document.documentElement).getPropertyValue('--b').trim()};
+let S=null;
+function field(L,exits){const nx=Math.round(L.width_m/CELL),ny=Math.round(L.depth_m/CELL),blk=new Uint8Array(nx*ny),d=new Float32Array(nx*ny).fill(1e9);
+ for(const b of (L.boxes||[]))for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const x=(i+.5)*CELL,y=(j+.5)*CELL;if(x>b.x-.2&&x<b.x+b.w+.2&&y>b.y-.2&&y<b.y+b.h+.2)blk[j*nx+i]=1}
+ const q=[];for(const e of exits){const i=Math.min(nx-1,Math.max(0,Math.floor(e.x/CELL))),j=Math.min(ny-1,Math.max(0,Math.floor(e.y/CELL)));blk[j*nx+i]=0;d[j*nx+i]=0;q.push([i,j])}
+ const N=[[1,0,1],[-1,0,1],[0,1,1],[0,-1,1],[1,1,1.414],[1,-1,1.414],[-1,1,1.414],[-1,-1,1.414]];
+ for(let h=0;h<q.length;h++){const[i,j]=q[h],dd=d[j*nx+i];for(const[a,b,w]of N){const u=i+a,v=j+b;if(u<0||v<0||u>=nx||v>=ny||blk[v*nx+u])continue;const nd=dd+w*CELL;if(nd<d[v*nx+u]-1e-6){d[v*nx+u]=nd;q.push([u,v])}}}
+ return{nx,ny,d,blk,N}}
+function descend(F,x,y){let i=Math.min(F.nx-1,Math.max(0,Math.floor(x/CELL))),j=Math.min(F.ny-1,Math.max(0,Math.floor(y/CELL)));const p=[[x,y]];if(F.d[j*F.nx+i]>=1e8)return{p,len:null};const len=F.d[j*F.nx+i];
+ for(let k=0;k<2000&&F.d[j*F.nx+i]>1e-6;k++){let best=null,bd=F.d[j*F.nx+i];for(const[a,b]of F.N){const u=i+a,v=j+b;if(u<0||v<0||u>=F.nx||v>=F.ny)continue;if(F.d[v*F.nx+u]<bd-1e-6){bd=F.d[v*F.nx+u];best=[u,v]}}if(!best)break;[i,j]=best;p.push([(i+.5)*CELL,(j+.5)*CELL])}
+ return{p,len}}
+function draw(){if(!S)return;const L=S.layout,W=C.width,H=C.height,pad=60,sc=Math.min((W-2*pad)/L.width_m,(H-2*pad)/L.depth_m),ox=(W-sc*L.width_m)/2,oy=(H+sc*L.depth_m)/2;
+ const X=x=>ox+x*sc,Y=y=>oy-y*sc;g.clearRect(0,0,W,H);
+ g.strokeStyle='#e3e6ec';g.lineWidth=1;g.font='16px system-ui';g.fillStyle='#8a93a2';g.textAlign='center';
+ for(let m=0;m<=L.width_m+1e-6;m++){g.beginPath();g.moveTo(X(m),Y(0));g.lineTo(X(m),Y(L.depth_m));g.stroke();g.fillText(m+' m',X(m),Y(0)+24)}
+ g.textAlign='right';for(let m=0;m<=L.depth_m+1e-6;m++){g.beginPath();g.moveTo(X(0),Y(m));g.lineTo(X(L.width_m),Y(m));g.stroke();g.fillText(m+' m',X(0)-10,Y(m)+5)}
+ g.strokeStyle='#14181f';g.lineWidth=5;g.strokeRect(X(0),Y(L.depth_m),sc*L.width_m,sc*L.depth_m);
+ g.fillStyle='#cfd4dd';for(const b of (L.boxes||[])){g.fillRect(X(b.x),Y(b.y+b.h),b.w*sc,b.h*sc)}
+ const exits=(S.landmarks||[]).filter(l=>l.kind==='exit'&&l.confidence>=MINCONF),ban=document.getElementById('banner'),dist=document.getElementById('dist');
+ let F=null;if(exits.length){F=field(L,exits);
+  g.strokeStyle='#aab2bf';g.fillStyle='#aab2bf';g.lineWidth=2;const st=3;
+  for(let j=1;j<F.ny;j+=st)for(let i=1;i<F.nx;i+=st){const dd=F.d[j*F.nx+i];if(dd>=1e8||dd<0.25)continue;let best=null,bd=dd;for(const[a,b]of F.N){const u=i+a,v=j+b;if(u<0||v<0||u>=F.nx||v>=F.ny)continue;if(F.d[v*F.nx+u]<bd){bd=F.d[v*F.nx+u];best=[a,b]}}if(!best)continue;
+   const cx=X((i+.5)*CELL),cy=Y((j+.5)*CELL),n=Math.hypot(best[0],best[1]),ux=best[0]/n,uy=-best[1]/n,Ln=sc*CELL*1.1;
+   g.beginPath();g.moveTo(cx-ux*Ln,cy-uy*Ln);g.lineTo(cx+ux*Ln,cy+uy*Ln);g.stroke();g.beginPath();g.moveTo(cx+ux*Ln,cy+uy*Ln);g.lineTo(cx+ux*Ln-(ux*7-uy*5),cy+uy*Ln-(uy*7+ux*5));g.lineTo(cx+ux*Ln-(ux*7+uy*5),cy+uy*Ln-(uy*7-ux*5));g.fill()}}
+ for(const[k,d]of Object.entries(S.dogs||{})){const p=d.path||[];if(p.length>1){g.strokeStyle=COL[k]||'#555';g.globalAlpha=.45;g.lineWidth=3;g.setLineDash(k==='B'?[8,6]:[]);g.beginPath();p.forEach((q,n)=>n?g.lineTo(X(q[0]),Y(q[1])):g.moveTo(X(q[0]),Y(q[1])));g.stroke();g.setLineDash([]);g.globalAlpha=1}}
+ let rows='';
+ if(F)for(const[k,d]of Object.entries(S.dogs||{})){const r=descend(F,d.x,d.y);if(r.len==null)continue;g.strokeStyle='#0a7d38';g.lineWidth=7;g.lineCap='round';g.lineJoin='round';g.beginPath();r.p.forEach((q,n)=>n?g.lineTo(X(q[0]),Y(q[1])):g.moveTo(X(q[0]),Y(q[1])));g.stroke();
+   rows+=`<div class="row"><span><span class="dot" style="background:${COL[k]||'#555'}"></span>Dog ${k}</span><b>${r.len<0.65?'at the exit':r.len.toFixed(1)+' m'}</b></div>`}
+ for(const l of (S.landmarks||[])){if(l.confidence<0.15)continue;const x=X(l.x),y=Y(l.y);if(l.kind==='exit'){const big=l.confidence>=MINCONF;g.fillStyle='#0a7d38';g.globalAlpha=big?1:.35;g.fillRect(x-22,y-30,44,60);g.fillStyle='#fff';g.font='bold 15px system-ui';g.textAlign='center';g.fillText('EXIT',x,y+5);g.globalAlpha=1}
+  else{g.fillStyle='#c62828';g.globalAlpha=.8;g.beginPath();g.arc(x,y,10,0,7);g.fill();g.globalAlpha=1}}
+ for(const[k,d]of Object.entries(S.dogs||{})){const x=X(d.x),y=Y(d.y),h=(d.heading_deg||0)*Math.PI/180;g.save();g.translate(x,y);g.rotate(-h);g.fillStyle=COL[k]||'#555';g.beginPath();g.moveTo(24,0);g.lineTo(-14,-14);g.lineTo(-6,0);g.lineTo(-14,14);g.closePath();g.fill();g.restore();g.fillStyle='#14181f';g.font='bold 18px system-ui';g.textAlign='left';g.fillText('Dog '+k,x+20,y-16)}
+ if(exits.length){const e=exits[0];ban.className='found';ban.textContent='EXIT FOUND at '+e.x.toFixed(1)+', '+e.y.toFixed(1)+' m (seen by dog '+(e.dogs||[]).join(' and ')+'). Follow the green route.';dist.innerHTML=rows||'<small>Waiting for dog positions.</small>'}
+ else{ban.className='';ban.textContent='Searching for the exit…';dist.innerHTML='<small>No exit on the shared map yet.</small>'}}
+async function tick(){try{S=await(await fetch('/state',{cache:'no-store'})).json();draw()}catch(e){}}
+setInterval(tick,500);tick();setInterval(()=>{document.getElementById('cam').src='/frame.jpg?dog=A&t='+Date.now()},700);
+</script></body></html>

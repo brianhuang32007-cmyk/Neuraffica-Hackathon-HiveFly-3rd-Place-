@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470"><defs><marker id="a8a8a8a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="ad99a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d99a00"/></marker></defs><rect width="1200" height="470" fill="#ffffff"/><text x="32" y="44" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start">From one training run to a score</text>
+<text x="32" y="70" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">One run = one room, one seed, one wiring. We ran 240 of them.</text>
+<rect x="24" y="104" width="208" height="124" rx="10" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="40" y="132" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Make a room</text>
+<text x="40" y="154" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">3 to 6 of the six patterns,</text>
+<text x="40" y="174" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">how often each happens,</text>
+<text x="40" y="194" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">which ones are harmless</text>
+<path d="M232,166 L256,166" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<rect x="258" y="104" width="208" height="124" rx="10" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="274" y="132" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Test before</text>
+<text x="274" y="154" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">200 unseen episodes</text>
+<text x="274" y="174" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">fly escape circuit,</text>
+<text x="274" y="194" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">no memory</text>
+<path d="M466,166 L490,166" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<rect x="492" y="104" width="208" height="124" rx="10" fill="#fdeadf" stroke="#f47230" stroke-width="1.5"/>
+<text x="508" y="132" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Train</text>
+<text x="508" y="154" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">60 episodes, one at a time</text>
+<text x="508" y="174" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">harmless: dopamine</text>
+<text x="508" y="194" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">threat: no dopamine</text>
+<path d="M700,166 L724,166" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<rect x="726" y="104" width="208" height="124" rx="10" fill="#e8f2fe" stroke="#257de0" stroke-width="1.5"/>
+<text x="742" y="132" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Set the gates</text>
+<text x="742" y="154" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">weaker response means</text>
+<text x="742" y="174" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">a higher trigger level</text>
+<text x="742" y="194" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">for that pattern only</text>
+<path d="M934,166 L958,166" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<rect x="960" y="104" width="208" height="124" rx="10" fill="#e3f5e6" stroke="#008a17" stroke-width="1.5"/>
+<text x="976" y="132" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Test after</text>
+<text x="976" y="154" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">the same 200 episodes</text>
+<text x="976" y="174" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">false alarms per minute,</text>
+<text x="976" y="194" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">threats caught</text>
+<path d="M830,228 L830,262 L596,262 L596,230" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<text x="713" y="282" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">repeat, testing every 10 episodes</text>
+<text x="24" y="330" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">The gate</text>
+<text x="24" y="356" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">trigger level for a pattern = normal level x (1 + 20 x how much its response fell, compared with the least changed pattern)</text>
+<text x="24" y="380" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">The 20 was fixed on seeds 0 to 2. The results use seeds 3 to 12, which were never used for tuning.</text>
+<text x="24" y="424" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">The comparisons</text>
+<text x="24" y="450" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">Real, shuffled and random wiring.  Dopamine on time, at the wrong time, or learning off.  A plain lookup table.  No memory at all.</text></svg>

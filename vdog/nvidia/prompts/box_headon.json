@@ -1,0 +1,35 @@
+{
+  "subjects": [
+    {
+      "description": "A medium cardboard box",
+      "appearance_details": "A medium cardboard box",
+      "relationship": "Moving object seen by the robot dog camera",
+      "location": "Center of the frame on the floor",
+      "relative_size": "Small at first, then large in the lower half of the frame",
+      "orientation": "",
+      "pose": "",
+      "action": "Slides across the floor straight toward the camera, head-on, accelerating, stopping just before the lens",
+      "state_changes": "Far to very close",
+      "number_of_subjects": 1
+    }
+  ],
+  "background_setting": "The same indoor room shown in the first frame: keep walls, floor, furniture, lighting and layout unchanged.",
+  "lighting": {
+    "conditions": "Same indoor lighting as the first frame",
+    "shadows": "Consistent soft shadows on the floor"
+  },
+  "style_medium": "Live-action video",
+  "artistic_style": "Realistic, unedited robot onboard camera footage",
+  "aspect_ratio": "16,9",
+  "duration": "5s",
+  "fps": 24,
+  "cinematography": {
+    "camera_motion": "Completely static camera",
+    "framing": "Wide shot of the room exactly as in the first frame",
+    "camera_angle": "Very low angle, about 25 cm above the floor, looking straight ahead",
+    "depth_of_field": "Deep",
+    "focus": "Sharp focus throughout"
+  },
+  "context": "Test footage for a warehouse robot dog's collision-avoidance reflex, recorded from its onboard camera.",
+  "temporal_caption": "Static low robot-dog view of the room. A cardboard box slides along the floor directly toward the camera from the far side of the room, growing quickly larger as it approaches head-on, and stops just in front of the lens. Nothing else moves."
+}

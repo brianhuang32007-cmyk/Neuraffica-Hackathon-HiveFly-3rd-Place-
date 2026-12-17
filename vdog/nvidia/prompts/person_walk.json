@@ -1,0 +1,35 @@
+{
+  "subjects": [
+    {
+      "description": "An adult in jeans and a plain dark t-shirt, seen from the knees down to full body from a low angle",
+      "appearance_details": "An adult in jeans and a plain dark t-shirt, seen from the knees down to full body from a low angle",
+      "relationship": "Moving object seen by the robot dog camera",
+      "location": "Crossing the middle of the frame on the floor",
+      "relative_size": "Large, legs dominate the low view",
+      "orientation": "",
+      "pose": "",
+      "action": "Walks at a normal pace from the right side of the frame to the left, passing about 2 m in front of the camera without looking at it",
+      "state_changes": "",
+      "number_of_subjects": 1
+    }
+  ],
+  "background_setting": "The same indoor room shown in the first frame: keep walls, floor, furniture, lighting and layout unchanged.",
+  "lighting": {
+    "conditions": "Same indoor lighting as the first frame",
+    "shadows": "Consistent soft shadows on the floor"
+  },
+  "style_medium": "Live-action video",
+  "artistic_style": "Realistic, unedited robot onboard camera footage",
+  "aspect_ratio": "16,9",
+  "duration": "5s",
+  "fps": 24,
+  "cinematography": {
+    "camera_motion": "Completely static camera",
+    "framing": "Wide shot of the room exactly as in the first frame",
+    "camera_angle": "Very low angle, about 25 cm above the floor, looking straight ahead",
+    "depth_of_field": "Deep",
+    "focus": "Sharp focus throughout"
+  },
+  "context": "Test footage for a warehouse robot dog's collision-avoidance reflex, recorded from its onboard camera.",
+  "temporal_caption": "Static low robot-dog view of the room. A person walks across the room from right to left at a normal pace, about two meters from the camera; from this low angle mostly their legs and shoes are visible. They exit the frame on the left. The rest of the room stays still."
+}

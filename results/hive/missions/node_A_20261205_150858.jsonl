@@ -1,0 +1,646 @@
+{"t": 0.101, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.5, "h": 90.0, "h_ring": 79.11, "h_gyro": 90.0, "h_imu": 90.0, "turn": null, "dets": []}
+{"t": 0.207, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.511, "h": 89.95, "h_ring": 79.23, "h_gyro": 89.95, "h_imu": 89.95, "turn": null, "dets": []}
+{"t": 0.312, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.521, "h": 89.9, "h_ring": 79.29, "h_gyro": 89.9, "h_imu": 89.95, "turn": null, "dets": []}
+{"t": 0.417, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.532, "h": 89.87, "h_ring": 79.31, "h_gyro": 89.87, "h_imu": 89.95, "turn": null, "dets": []}
+{"t": 0.522, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.542, "h": 90.09, "h_ring": 79.87, "h_gyro": 90.09, "h_imu": 90.23, "turn": null, "dets": []}
+{"t": 0.625, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.552, "h": 88.94, "h_ring": 75.79, "h_gyro": 88.94, "h_imu": 89.08, "turn": null, "dets": []}
+{"t": 0.728, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.563, "h": 89.87, "h_ring": 79.79, "h_gyro": 89.87, "h_imu": 89.77, "turn": null, "dets": []}
+{"t": 0.831, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 2.0, "y": 0.573, "h": 93.77, "h_ring": 82.03, "h_gyro": 93.77, "h_imu": 92.95, "turn": null, "dets": []}
+{"t": 0.935, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.999, "y": 0.583, "h": 95.11, "h_ring": 83.17, "h_gyro": 95.11, "h_imu": 94.6, "turn": null, "dets": []}
+{"t": 1.037, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.997, "y": 0.593, "h": 98.62, "h_ring": 85.83, "h_gyro": 98.62, "h_imu": 97.69, "turn": null, "dets": []}
+{"t": 1.142, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.996, "y": 0.604, "h": 96.77, "h_ring": 82.95, "h_gyro": 96.77, "h_imu": 96.3, "turn": null, "dets": []}
+{"t": 1.246, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.995, "y": 0.614, "h": 95.89, "h_ring": 81.23, "h_gyro": 95.89, "h_imu": 95.88, "turn": null, "dets": []}
+{"t": 1.35, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.994, "y": 0.625, "h": 94.19, "h_ring": 79.74, "h_gyro": 94.19, "h_imu": 94.43, "turn": null, "dets": []}
+{"t": 1.453, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.994, "y": 0.635, "h": 92.14, "h_ring": 78.2, "h_gyro": 92.14, "h_imu": 92.82, "turn": null, "dets": []}
+{"t": 1.557, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.993, "y": 0.645, "h": 94.7, "h_ring": 82.2, "h_gyro": 94.7, "h_imu": 94.7, "turn": null, "dets": []}
+{"t": 1.66, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.992, "y": 0.655, "h": 92.98, "h_ring": 79.76, "h_gyro": 92.98, "h_imu": 93.15, "turn": null, "dets": []}
+{"t": 1.762, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.992, "y": 0.666, "h": 94.17, "h_ring": 82.26, "h_gyro": 94.17, "h_imu": 94.3, "turn": null, "dets": []}
+{"t": 1.867, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.99, "y": 0.676, "h": 97.51, "h_ring": 84.91, "h_gyro": 97.51, "h_imu": 96.99, "turn": null, "dets": []}
+{"t": 1.968, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.988, "y": 0.686, "h": 100.43, "h_ring": 88.89, "h_gyro": 100.43, "h_imu": 100.14, "turn": null, "dets": []}
+{"t": 2.071, "state": "explore", "gait": "up", "sent": "up", "x": 1.986, "y": 0.696, "h": 102.91, "h_ring": 91.72, "h_gyro": 102.91, "h_imu": 100.14, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -9.32, "range_m": 4.264, "confidence": 0.314}], "avoid": [{"t": 2.071, "avoid": "right", "drive": 4.167, "min_m": 0.368, "left_m": 0.368, "centre_m": 0.406, "right_m": 0.433, "avoider": "fly"}]}
+{"t": 2.175, "state": "explore", "gait": "up", "sent": "up", "x": 1.986, "y": 0.696, "h": 109.61, "h_ring": 98.04, "h_gyro": 109.61, "h_imu": 107.88, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -9.32, "range_m": 4.264, "confidence": 0.314}]}
+{"t": 2.279, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.986, "y": 0.696, "h": 115.52, "h_ring": 100.29, "h_gyro": 115.52, "h_imu": 107.88, "turn": null, "dets": []}
+{"t": 2.383, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.989, "y": 0.691, "h": 120.23, "h_ring": 109.6, "h_gyro": 120.23, "h_imu": 107.88, "turn": null, "dets": []}
+{"t": 2.488, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.993, "y": 0.685, "h": 123.95, "h_ring": 108.75, "h_gyro": 123.95, "h_imu": 107.88, "turn": null, "dets": []}
+{"t": 2.592, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.996, "y": 0.68, "h": 126.87, "h_ring": 108.22, "h_gyro": 126.87, "h_imu": 107.88, "turn": null, "dets": []}
+{"t": 2.692, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.999, "y": 0.675, "h": 118.34, "h_ring": 110.23, "h_gyro": 118.34, "h_imu": 108.03, "turn": null, "dets": []}
+{"t": 2.795, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 2.002, "y": 0.67, "h": 115.0, "h_ring": 110.78, "h_gyro": 115.0, "h_imu": 108.03, "turn": null, "dets": []}
+{"t": 2.9, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 2.004, "y": 0.664, "h": 112.29, "h_ring": 107.12, "h_gyro": 112.29, "h_imu": 108.03, "turn": null, "dets": []}
+{"t": 3.003, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 2.006, "y": 0.658, "h": 110.19, "h_ring": 101.51, "h_gyro": 110.19, "h_imu": 108.03, "turn": null, "dets": []}
+{"t": 3.105, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 2.009, "y": 0.652, "h": 110.72, "h_ring": 112.76, "h_gyro": 110.72, "h_imu": 111.61, "turn": null, "dets": []}
+{"t": 3.209, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 2.011, "y": 0.646, "h": 110.13, "h_ring": 111.88, "h_gyro": 110.13, "h_imu": 111.46, "turn": null, "dets": []}
+{"t": 3.309, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 2.013, "y": 0.641, "h": 110.63, "h_ring": 111.72, "h_gyro": 110.63, "h_imu": 112.17, "turn": null, "dets": []}
+{"t": 3.414, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 2.01, "y": 0.649, "h": 109.25, "h_ring": 112.6, "h_gyro": 109.25, "h_imu": 111.06, "turn": null, "dets": []}
+{"t": 3.518, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 2.008, "y": 0.657, "h": 107.53, "h_ring": 110.51, "h_gyro": 107.53, "h_imu": 111.06, "turn": null, "dets": []}
+{"t": 3.619, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 2.005, "y": 0.664, "h": 106.23, "h_ring": 108.65, "h_gyro": 106.23, "h_imu": 111.06, "turn": null, "dets": []}
+{"t": 3.722, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 2.002, "y": 0.672, "h": 110.88, "h_ring": 117.65, "h_gyro": 110.88, "h_imu": 115.64, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -12.32, "range_m": 7.918, "confidence": 0.293}]}
+{"t": 3.825, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 2.0, "y": 0.68, "h": 108.26, "h_ring": 113.41, "h_gyro": 108.26, "h_imu": 111.39, "turn": null, "dets": []}
+{"t": 3.93, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.996, "y": 0.687, "h": 119.38, "h_ring": 115.78, "h_gyro": 119.38, "h_imu": 119.17, "turn": null, "dets": []}
+{"t": 4.033, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.991, "y": 0.694, "h": 128.17, "h_ring": 120.47, "h_gyro": 128.17, "h_imu": 119.17, "turn": null, "dets": []}
+{"t": 4.138, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.986, "y": 0.701, "h": 123.82, "h_ring": 115.98, "h_gyro": 123.82, "h_imu": 118.88, "turn": null, "dets": []}
+{"t": 4.242, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.982, "y": 0.708, "h": 118.45, "h_ring": 114.32, "h_gyro": 118.45, "h_imu": 116.23, "turn": null, "dets": []}
+{"t": 4.344, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.978, "y": 0.715, "h": 117.03, "h_ring": 114.74, "h_gyro": 117.03, "h_imu": 116.28, "turn": null, "dets": []}
+{"t": 4.448, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.974, "y": 0.722, "h": 124.06, "h_ring": 117.37, "h_gyro": 124.06, "h_imu": 123.73, "turn": null, "dets": []}
+{"t": 4.553, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.969, "y": 0.729, "h": 119.69, "h_ring": 117.12, "h_gyro": 119.69, "h_imu": 120.81, "turn": null, "dets": []}
+{"t": 4.658, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.965, "y": 0.737, "h": 118.26, "h_ring": 115.7, "h_gyro": 118.26, "h_imu": 119.46, "turn": null, "dets": []}
+{"t": 4.761, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.961, "y": 0.746, "h": 117.37, "h_ring": 113.55, "h_gyro": 117.37, "h_imu": 118.51, "turn": null, "dets": []}
+{"t": 4.862, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.956, "y": 0.755, "h": 116.3, "h_ring": 116.42, "h_gyro": 116.3, "h_imu": 118.51, "turn": null, "dets": []}
+{"t": 4.967, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.952, "y": 0.764, "h": 115.42, "h_ring": 114.73, "h_gyro": 115.42, "h_imu": 118.51, "turn": null, "dets": []}
+{"t": 5.071, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.947, "y": 0.774, "h": 114.72, "h_ring": 105.44, "h_gyro": 114.72, "h_imu": 118.51, "turn": null, "dets": []}
+{"t": 5.175, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.943, "y": 0.783, "h": 114.17, "h_ring": 105.74, "h_gyro": 114.17, "h_imu": 118.51, "turn": null, "dets": []}
+{"t": 5.279, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.94, "y": 0.793, "h": 109.58, "h_ring": 108.0, "h_gyro": 109.58, "h_imu": 108.34, "turn": null, "dets": []}
+{"t": 5.383, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.936, "y": 0.803, "h": 108.85, "h_ring": 105.74, "h_gyro": 108.85, "h_imu": 108.59, "turn": null, "dets": []}
+{"t": 5.487, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.933, "y": 0.813, "h": 108.67, "h_ring": 109.99, "h_gyro": 108.67, "h_imu": 109.0, "turn": null, "dets": []}
+{"t": 5.592, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.929, "y": 0.822, "h": 113.26, "h_ring": 118.16, "h_gyro": 113.26, "h_imu": 113.65, "turn": null, "dets": []}
+{"t": 5.695, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.924, "y": 0.832, "h": 116.74, "h_ring": 119.55, "h_gyro": 116.74, "h_imu": 113.65, "turn": null, "dets": []}
+{"t": 5.8, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.92, "y": 0.841, "h": 116.27, "h_ring": 114.93, "h_gyro": 116.27, "h_imu": 114.9, "turn": null, "dets": []}
+{"t": 5.904, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.915, "y": 0.851, "h": 114.99, "h_ring": 115.44, "h_gyro": 114.99, "h_imu": 114.71, "turn": null, "dets": []}
+{"t": 6.007, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.911, "y": 0.86, "h": 114.08, "h_ring": 113.14, "h_gyro": 114.08, "h_imu": 114.71, "turn": null, "dets": []}
+{"t": 6.112, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.907, "y": 0.87, "h": 109.2, "h_ring": 108.21, "h_gyro": 109.2, "h_imu": 109.72, "turn": null, "dets": []}
+{"t": 6.217, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.904, "y": 0.88, "h": 109.11, "h_ring": 111.53, "h_gyro": 109.11, "h_imu": 109.87, "turn": null, "dets": []}
+{"t": 6.321, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.9, "y": 0.889, "h": 111.21, "h_ring": 114.84, "h_gyro": 111.21, "h_imu": 112.44, "turn": null, "dets": []}
+{"t": 6.425, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.896, "y": 0.899, "h": 112.26, "h_ring": 114.32, "h_gyro": 112.26, "h_imu": 113.13, "turn": null, "dets": []}
+{"t": 6.526, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.892, "y": 0.908, "h": 113.13, "h_ring": 118.86, "h_gyro": 113.13, "h_imu": 113.88, "turn": null, "dets": []}
+{"t": 6.631, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.888, "y": 0.918, "h": 114.81, "h_ring": 117.46, "h_gyro": 114.81, "h_imu": 115.16, "turn": null, "dets": []}
+{"t": 6.733, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.883, "y": 0.927, "h": 117.1, "h_ring": 116.74, "h_gyro": 117.1, "h_imu": 117.05, "turn": null, "dets": []}
+{"t": 6.837, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.878, "y": 0.936, "h": 121.68, "h_ring": 121.04, "h_gyro": 121.68, "h_imu": 120.93, "turn": null, "dets": []}
+{"t": 6.941, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.872, "y": 0.945, "h": 123.75, "h_ring": 122.77, "h_gyro": 123.75, "h_imu": 123.48, "turn": null, "dets": []}
+{"t": 7.046, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.866, "y": 0.953, "h": 122.94, "h_ring": 118.82, "h_gyro": 122.94, "h_imu": 123.17, "turn": null, "dets": []}
+{"t": 7.151, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.861, "y": 0.962, "h": 121.74, "h_ring": 116.48, "h_gyro": 121.74, "h_imu": 122.22, "turn": null, "dets": []}
+{"t": 7.254, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.855, "y": 0.971, "h": 123.41, "h_ring": 116.81, "h_gyro": 123.41, "h_imu": 123.6, "turn": null, "dets": []}
+{"t": 7.359, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.85, "y": 0.98, "h": 121.43, "h_ring": 118.17, "h_gyro": 121.43, "h_imu": 121.85, "turn": null, "dets": []}
+{"t": 7.461, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.844, "y": 0.988, "h": 122.71, "h_ring": 120.37, "h_gyro": 122.71, "h_imu": 123.1, "turn": null, "dets": []}
+{"t": 7.566, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.838, "y": 0.997, "h": 123.63, "h_ring": 119.23, "h_gyro": 123.63, "h_imu": 123.1, "turn": null, "dets": []}
+{"t": 7.671, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.832, "y": 1.006, "h": 124.64, "h_ring": 122.31, "h_gyro": 124.64, "h_imu": 124.45, "turn": null, "dets": []}
+{"t": 7.775, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.827, "y": 1.014, "h": 124.3, "h_ring": 119.16, "h_gyro": 124.3, "h_imu": 124.4, "turn": null, "dets": []}
+{"t": 7.88, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.82, "y": 1.022, "h": 129.91, "h_ring": 121.13, "h_gyro": 129.91, "h_imu": 129.84, "turn": null, "dets": []}
+{"t": 7.984, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.813, "y": 1.03, "h": 130.15, "h_ring": 122.65, "h_gyro": 130.15, "h_imu": 130.29, "turn": null, "dets": []}
+{"t": 8.087, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.806, "y": 1.038, "h": 131.0, "h_ring": 126.9, "h_gyro": 131.0, "h_imu": 131.24, "turn": null, "dets": []}
+{"t": 8.188, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.8, "y": 1.046, "h": 131.3, "h_ring": 127.0, "h_gyro": 131.3, "h_imu": 131.59, "turn": null, "dets": []}
+{"t": 8.292, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.793, "y": 1.053, "h": 132.79, "h_ring": 130.99, "h_gyro": 132.79, "h_imu": 133.04, "turn": null, "dets": []}
+{"t": 8.396, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.785, "y": 1.061, "h": 133.9, "h_ring": 131.84, "h_gyro": 133.9, "h_imu": 133.04, "turn": null, "dets": []}
+{"t": 8.501, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.778, "y": 1.069, "h": 131.33, "h_ring": 125.57, "h_gyro": 131.33, "h_imu": 130.47, "turn": null, "dets": []}
+{"t": 8.604, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.772, "y": 1.077, "h": 129.61, "h_ring": 118.83, "h_gyro": 129.61, "h_imu": 130.47, "turn": null, "dets": []}
+{"t": 8.708, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.766, "y": 1.085, "h": 124.79, "h_ring": 116.91, "h_gyro": 124.79, "h_imu": 125.72, "turn": null, "dets": []}
+{"t": 8.81, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.76, "y": 1.093, "h": 126.99, "h_ring": 121.95, "h_gyro": 126.99, "h_imu": 127.57, "turn": null, "dets": []}
+{"t": 8.913, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.753, "y": 1.101, "h": 131.57, "h_ring": 128.32, "h_gyro": 131.57, "h_imu": 131.82, "turn": null, "dets": []}
+{"t": 9.018, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.746, "y": 1.109, "h": 133.67, "h_ring": 132.27, "h_gyro": 133.67, "h_imu": 134.03, "turn": null, "dets": []}
+{"t": 9.123, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.738, "y": 1.116, "h": 134.88, "h_ring": 135.89, "h_gyro": 134.88, "h_imu": 134.91, "turn": null, "dets": []}
+{"t": 9.228, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.731, "y": 1.123, "h": 136.71, "h_ring": 134.96, "h_gyro": 136.71, "h_imu": 136.4, "turn": null, "dets": []}
+{"t": 9.332, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.724, "y": 1.131, "h": 133.06, "h_ring": 128.06, "h_gyro": 133.06, "h_imu": 133.69, "turn": null, "dets": []}
+{"t": 9.437, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.716, "y": 1.138, "h": 134.3, "h_ring": 129.86, "h_gyro": 134.3, "h_imu": 134.64, "turn": null, "dets": []}
+{"t": 9.541, "state": "explore", "gait": "up", "sent": "up", "x": 1.71, "y": 1.146, "h": 129.92, "h_ring": 124.08, "h_gyro": 129.92, "h_imu": 130.39, "turn": null, "dets": [], "avoid": [{"t": 9.541, "avoid": "right", "drive": 4.295, "min_m": 0.18, "left_m": 0.18, "centre_m": 0.197, "right_m": 0.209, "avoider": "fly"}]}
+{"t": 9.646, "state": "explore", "gait": "up", "sent": "up", "x": 1.71, "y": 1.146, "h": 130.99, "h_ring": 127.07, "h_gyro": 130.99, "h_imu": 131.07, "turn": null, "dets": []}
+{"t": 9.75, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.71, "y": 1.146, "h": 131.8, "h_ring": 129.45, "h_gyro": 131.8, "h_imu": 131.07, "turn": null, "dets": []}
+{"t": 9.855, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.714, "y": 1.142, "h": 132.45, "h_ring": 131.11, "h_gyro": 132.45, "h_imu": 131.07, "turn": null, "dets": []}
+{"t": 9.958, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.718, "y": 1.137, "h": 132.96, "h_ring": 131.38, "h_gyro": 132.96, "h_imu": 131.07, "turn": null, "dets": []}
+{"t": 10.061, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.722, "y": 1.133, "h": 133.35, "h_ring": 118.54, "h_gyro": 133.35, "h_imu": 131.07, "turn": null, "dets": []}
+{"t": 10.166, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.727, "y": 1.128, "h": 133.68, "h_ring": 109.08, "h_gyro": 133.68, "h_imu": 131.07, "turn": null, "dets": []}
+{"t": 10.267, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.731, "y": 1.124, "h": 131.8, "h_ring": 117.99, "h_gyro": 131.8, "h_imu": 129.75, "turn": null, "dets": []}
+{"t": 10.371, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.735, "y": 1.119, "h": 134.98, "h_ring": 122.9, "h_gyro": 134.98, "h_imu": 133.14, "turn": null, "dets": []}
+{"t": 10.476, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.74, "y": 1.115, "h": 138.13, "h_ring": 129.26, "h_gyro": 138.13, "h_imu": 133.14, "turn": null, "dets": []}
+{"t": 10.58, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.745, "y": 1.111, "h": 140.61, "h_ring": 132.51, "h_gyro": 140.61, "h_imu": 133.14, "turn": null, "dets": []}
+{"t": 10.684, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.75, "y": 1.107, "h": 142.3, "h_ring": 138.02, "h_gyro": 142.3, "h_imu": 141.44, "turn": null, "dets": []}
+{"t": 10.789, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.754, "y": 1.103, "h": 138.61, "h_ring": 131.38, "h_gyro": 138.61, "h_imu": 138.59, "turn": null, "dets": []}
+{"t": 10.893, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.748, "y": 1.109, "h": 135.71, "h_ring": 127.21, "h_gyro": 135.71, "h_imu": 138.59, "turn": null, "dets": []}
+{"t": 10.994, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.742, "y": 1.114, "h": 136.45, "h_ring": 129.62, "h_gyro": 136.45, "h_imu": 138.34, "turn": null, "dets": []}
+{"t": 11.097, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.736, "y": 1.12, "h": 136.39, "h_ring": 130.82, "h_gyro": 136.39, "h_imu": 138.34, "turn": null, "dets": []}
+{"t": 11.2, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.731, "y": 1.126, "h": 136.34, "h_ring": 129.78, "h_gyro": 136.34, "h_imu": 138.34, "turn": null, "dets": []}
+{"t": 11.303, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.724, "y": 1.131, "h": 139.03, "h_ring": 137.28, "h_gyro": 139.03, "h_imu": 141.39, "turn": null, "dets": []}
+{"t": 11.406, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.718, "y": 1.136, "h": 144.94, "h_ring": 143.38, "h_gyro": 144.94, "h_imu": 146.03, "turn": null, "dets": []}
+{"t": 11.511, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.711, "y": 1.141, "h": 144.47, "h_ring": 135.04, "h_gyro": 144.47, "h_imu": 145.08, "turn": null, "dets": []}
+{"t": 11.611, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.704, "y": 1.146, "h": 140.89, "h_ring": 130.81, "h_gyro": 140.89, "h_imu": 141.87, "turn": null, "dets": []}
+{"t": 11.714, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.698, "y": 1.151, "h": 137.6, "h_ring": 128.91, "h_gyro": 137.6, "h_imu": 141.87, "turn": null, "dets": []}
+{"t": 11.818, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.692, "y": 1.157, "h": 137.24, "h_ring": 127.59, "h_gyro": 137.24, "h_imu": 139.28, "turn": null, "dets": []}
+{"t": 11.923, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.686, "y": 1.163, "h": 140.07, "h_ring": 134.11, "h_gyro": 140.07, "h_imu": 140.83, "turn": null, "dets": []}
+{"t": 12.028, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 1.68, "y": 1.168, "h": 137.33, "h_ring": 129.89, "h_gyro": 137.33, "h_imu": 138.11, "turn": null, "dets": []}
+{"t": 12.133, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.674, "y": 1.174, "h": 136.02, "h_ring": 125.55, "h_gyro": 136.02, "h_imu": 136.5, "turn": null, "dets": []}
+{"t": 12.233, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.668, "y": 1.179, "h": 138.27, "h_ring": 130.11, "h_gyro": 138.27, "h_imu": 138.31, "turn": null, "dets": []}
+{"t": 12.337, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.661, "y": 1.185, "h": 140.11, "h_ring": 135.57, "h_gyro": 140.11, "h_imu": 138.31, "turn": null, "dets": []}
+{"t": 12.442, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.655, "y": 1.19, "h": 141.57, "h_ring": 139.64, "h_gyro": 141.57, "h_imu": 138.31, "turn": null, "dets": []}
+{"t": 12.546, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.648, "y": 1.195, "h": 143.91, "h_ring": 139.48, "h_gyro": 143.91, "h_imu": 143.23, "turn": null, "dets": []}
+{"t": 12.65, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.641, "y": 1.2, "h": 145.72, "h_ring": 144.6, "h_gyro": 145.72, "h_imu": 144.88, "turn": null, "dets": []}
+{"t": 12.754, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.634, "y": 1.204, "h": 150.78, "h_ring": 148.36, "h_gyro": 150.78, "h_imu": 148.97, "turn": null, "dets": []}
+{"t": 12.858, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.626, "y": 1.207, "h": 152.54, "h_ring": 146.62, "h_gyro": 152.54, "h_imu": 151.22, "turn": null, "dets": []}
+{"t": 12.96, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.619, "y": 1.212, "h": 149.94, "h_ring": 139.14, "h_gyro": 149.94, "h_imu": 149.16, "turn": null, "dets": []}
+{"t": 13.066, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.612, "y": 1.216, "h": 148.22, "h_ring": 134.46, "h_gyro": 148.22, "h_imu": 147.81, "turn": null, "dets": []}
+{"t": 13.169, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.605, "y": 1.22, "h": 147.03, "h_ring": 133.28, "h_gyro": 147.03, "h_imu": 147.81, "turn": null, "dets": []}
+{"t": 13.27, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.598, "y": 1.224, "h": 150.37, "h_ring": 144.12, "h_gyro": 150.37, "h_imu": 151.02, "turn": null, "dets": []}
+{"t": 13.374, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.591, "y": 1.228, "h": 152.78, "h_ring": 144.64, "h_gyro": 152.78, "h_imu": 152.97, "turn": null, "dets": []}
+{"t": 13.479, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.583, "y": 1.232, "h": 152.58, "h_ring": 144.15, "h_gyro": 152.58, "h_imu": 152.62, "turn": null, "dets": []}
+{"t": 13.582, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.576, "y": 1.236, "h": 153.27, "h_ring": 149.32, "h_gyro": 153.27, "h_imu": 153.17, "turn": null, "dets": []}
+{"t": 13.687, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.568, "y": 1.239, "h": 154.68, "h_ring": 146.37, "h_gyro": 154.68, "h_imu": 154.25, "turn": null, "dets": []}
+{"t": 13.791, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.561, "y": 1.243, "h": 155.55, "h_ring": 155.27, "h_gyro": 155.55, "h_imu": 155.2, "turn": null, "dets": []}
+{"t": 13.892, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.553, "y": 1.246, "h": 156.33, "h_ring": 155.38, "h_gyro": 156.33, "h_imu": 155.2, "turn": null, "dets": []}
+{"t": 13.997, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.546, "y": 1.25, "h": 154.06, "h_ring": 141.39, "h_gyro": 154.06, "h_imu": 152.94, "turn": null, "dets": []}
+{"t": 14.101, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.539, "y": 1.254, "h": 152.66, "h_ring": 137.38, "h_gyro": 152.66, "h_imu": 152.94, "turn": null, "dets": []}
+{"t": 14.204, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.531, "y": 1.257, "h": 158.73, "h_ring": 150.29, "h_gyro": 158.73, "h_imu": 158.68, "turn": null, "dets": []}
+{"t": 14.308, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.523, "y": 1.259, "h": 161.47, "h_ring": 151.23, "h_gyro": 161.47, "h_imu": 161.33, "turn": null, "dets": []}
+{"t": 14.412, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.515, "y": 1.262, "h": 163.43, "h_ring": 159.15, "h_gyro": 163.43, "h_imu": 163.28, "turn": null, "dets": []}
+{"t": 14.517, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.507, "y": 1.264, "h": 161.9, "h_ring": 154.28, "h_gyro": 161.9, "h_imu": 161.93, "turn": null, "dets": []}
+{"t": 14.621, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.499, "y": 1.266, "h": 167.03, "h_ring": 150.61, "h_gyro": 167.03, "h_imu": 166.78, "turn": null, "dets": []}
+{"t": 14.725, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.491, "y": 1.267, "h": 171.14, "h_ring": 147.13, "h_gyro": 171.14, "h_imu": 166.78, "turn": null, "dets": []}
+{"t": 14.827, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.483, "y": 1.268, "h": 172.07, "h_ring": 146.98, "h_gyro": 172.07, "h_imu": 170.25, "turn": null, "dets": []}
+{"t": 14.93, "state": "turn", "gait": "up", "sent": "up", "x": 1.474, "y": 1.27, "h": 170.92, "h_ring": 145.52, "h_gyro": 170.92, "h_imu": 170.1, "turn": null, "dets": [], "avoid": [{"t": 14.93, "avoid": "right", "drive": 3.654, "min_m": 0.175, "left_m": 0.175, "centre_m": 0.186, "right_m": 0.201, "avoider": "fly"}]}
+{"t": 15.034, "state": "turn", "gait": "up", "sent": "up", "x": 1.474, "y": 1.27, "h": 162.37, "h_ring": 142.01, "h_gyro": 162.37, "h_imu": 162.55, "turn": null, "dets": []}
+{"t": 15.134, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.474, "y": 1.27, "h": 155.75, "h_ring": 141.74, "h_gyro": 155.75, "h_imu": 162.55, "turn": null, "dets": []}
+{"t": 15.238, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.48, "y": 1.267, "h": 150.25, "h_ring": 141.07, "h_gyro": 150.25, "h_imu": 162.55, "turn": null, "dets": []}
+{"t": 15.343, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.485, "y": 1.263, "h": 145.88, "h_ring": 112.24, "h_gyro": 145.88, "h_imu": 162.55, "turn": null, "dets": []}
+{"t": 15.445, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.49, "y": 1.259, "h": 142.53, "h_ring": 107.45, "h_gyro": 142.53, "h_imu": 162.55, "turn": null, "dets": []}
+{"t": 15.549, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.496, "y": 1.257, "h": 154.21, "h_ring": 151.17, "h_gyro": 154.21, "h_imu": 167.67, "turn": null, "dets": []}
+{"t": 15.653, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.501, "y": 1.254, "h": 158.88, "h_ring": 162.44, "h_gyro": 158.88, "h_imu": 167.67, "turn": null, "dets": []}
+{"t": 15.757, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.507, "y": 1.253, "h": 162.58, "h_ring": 161.84, "h_gyro": 162.58, "h_imu": 167.67, "turn": null, "dets": []}
+{"t": 15.861, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.513, "y": 1.251, "h": 165.52, "h_ring": 155.33, "h_gyro": 165.52, "h_imu": 167.67, "turn": null, "dets": []}
+{"t": 15.967, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.52, "y": 1.25, "h": 167.9, "h_ring": 162.29, "h_gyro": 167.9, "h_imu": 168.85, "turn": null, "dets": []}
+{"t": 16.07, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.526, "y": 1.248, "h": 167.06, "h_ring": 158.43, "h_gyro": 167.06, "h_imu": 167.0, "turn": null, "dets": []}
+{"t": 16.175, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 1.532, "y": 1.247, "h": 171.37, "h_ring": 152.91, "h_gyro": 171.37, "h_imu": 169.88, "turn": null, "dets": []}
+{"t": 16.279, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.524, "y": 1.248, "h": 174.51, "h_ring": 157.82, "h_gyro": 174.51, "h_imu": 172.93, "turn": null, "dets": []}
+{"t": 16.384, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.515, "y": 1.249, "h": 177.53, "h_ring": 154.15, "h_gyro": 177.53, "h_imu": 172.93, "turn": null, "dets": []}
+{"t": 16.486, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.507, "y": 1.25, "h": 171.12, "h_ring": 146.17, "h_gyro": 171.12, "h_imu": 166.09, "turn": null, "dets": []}
+{"t": 16.586, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.499, "y": 1.252, "h": 167.8, "h_ring": 144.45, "h_gyro": 167.8, "h_imu": 166.09, "turn": null, "dets": []}
+{"t": 16.687, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.491, "y": 1.253, "h": 167.47, "h_ring": 144.0, "h_gyro": 167.47, "h_imu": 166.43, "turn": null, "dets": []}
+{"t": 16.789, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.483, "y": 1.255, "h": 167.57, "h_ring": 145.01, "h_gyro": 167.57, "h_imu": 166.43, "turn": null, "dets": []}
+{"t": 16.893, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.475, "y": 1.257, "h": 165.53, "h_ring": 144.26, "h_gyro": 165.53, "h_imu": 164.87, "turn": null, "dets": []}
+{"t": 16.997, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.468, "y": 1.26, "h": 159.14, "h_ring": 139.94, "h_gyro": 159.14, "h_imu": 159.02, "turn": null, "dets": []}
+{"t": 17.103, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.459, "y": 1.261, "h": 170.74, "h_ring": 156.68, "h_gyro": 170.74, "h_imu": 168.11, "turn": null, "dets": []}
+{"t": 17.205, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.451, "y": 1.262, "h": 173.03, "h_ring": 163.1, "h_gyro": 173.03, "h_imu": 171.56, "turn": null, "dets": []}
+{"t": 17.309, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.443, "y": 1.264, "h": 169.39, "h_ring": 162.46, "h_gyro": 169.39, "h_imu": 168.9, "turn": null, "dets": []}
+{"t": 17.412, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.435, "y": 1.266, "h": 164.9, "h_ring": 149.97, "h_gyro": 164.9, "h_imu": 164.51, "turn": null, "dets": []}
+{"t": 17.513, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.427, "y": 1.269, "h": 161.52, "h_ring": 145.02, "h_gyro": 161.52, "h_imu": 164.51, "turn": null, "dets": []}
+{"t": 17.616, "state": "explore", "gait": "up", "sent": "up", "x": 1.418, "y": 1.272, "h": 158.01, "h_ring": 140.53, "h_gyro": 158.01, "h_imu": 160.17, "turn": null, "dets": [], "avoid": [{"t": 17.616, "avoid": "right", "drive": 4.113, "min_m": 0.144, "left_m": 0.144, "centre_m": 0.144, "right_m": 0.145, "avoider": "fly"}]}
+{"t": 17.72, "state": "explore", "gait": "up", "sent": "up", "x": 1.418, "y": 1.272, "h": 154.43, "h_ring": 140.18, "h_gyro": 154.43, "h_imu": 160.17, "turn": null, "dets": []}
+{"t": 17.825, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.418, "y": 1.272, "h": 151.6, "h_ring": 140.06, "h_gyro": 151.6, "h_imu": 160.17, "turn": null, "dets": []}
+{"t": 17.928, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.423, "y": 1.27, "h": 151.89, "h_ring": 137.45, "h_gyro": 151.89, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.032, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.429, "y": 1.267, "h": 151.15, "h_ring": 137.64, "h_gyro": 151.15, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.135, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.434, "y": 1.264, "h": 150.56, "h_ring": 137.24, "h_gyro": 150.56, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.237, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.439, "y": 1.26, "h": 150.1, "h_ring": 111.89, "h_gyro": 150.1, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.341, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.445, "y": 1.257, "h": 149.72, "h_ring": 107.66, "h_gyro": 149.72, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.446, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.45, "y": 1.254, "h": 149.43, "h_ring": 107.03, "h_gyro": 149.43, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.549, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.456, "y": 1.251, "h": 149.19, "h_ring": 107.17, "h_gyro": 149.19, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.654, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.461, "y": 1.248, "h": 149.0, "h_ring": 107.32, "h_gyro": 149.0, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.758, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.466, "y": 1.244, "h": 148.86, "h_ring": 106.69, "h_gyro": 148.86, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.861, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.472, "y": 1.241, "h": 148.74, "h_ring": 107.31, "h_gyro": 148.74, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 18.965, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.464, "y": 1.246, "h": 148.65, "h_ring": 107.41, "h_gyro": 148.65, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 19.07, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.457, "y": 1.25, "h": 148.58, "h_ring": 106.34, "h_gyro": 148.58, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 19.175, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.45, "y": 1.254, "h": 148.52, "h_ring": 107.64, "h_gyro": 148.52, "h_imu": 154.77, "turn": null, "dets": []}
+{"t": 19.278, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.442, "y": 1.257, "h": 161.4, "h_ring": 145.91, "h_gyro": 161.4, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 19.382, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.434, "y": 1.259, "h": 167.11, "h_ring": 151.02, "h_gyro": 167.11, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 19.487, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.426, "y": 1.26, "h": 171.65, "h_ring": 165.6, "h_gyro": 171.65, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 19.589, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.418, "y": 1.261, "h": 175.15, "h_ring": 155.17, "h_gyro": 175.15, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 19.693, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.409, "y": 1.261, "h": 177.99, "h_ring": 134.25, "h_gyro": 177.99, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 19.797, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.401, "y": 1.261, "h": -179.76, "h_ring": 134.84, "h_gyro": -179.76, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 19.902, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.393, "y": 1.261, "h": -177.96, "h_ring": 126.64, "h_gyro": -177.96, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 20.006, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.384, "y": 1.26, "h": -176.57, "h_ring": 125.1, "h_gyro": -176.57, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 20.111, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.376, "y": 1.26, "h": -175.44, "h_ring": 127.48, "h_gyro": -175.44, "h_imu": 174.84, "turn": null, "dets": []}
+{"t": 20.211, "state": "explore", "gait": "up", "sent": "up", "x": 1.368, "y": 1.259, "h": -176.55, "h_ring": 177.79, "h_gyro": -176.55, "h_imu": 179.33, "turn": null, "dets": [], "avoid": [{"t": 20.211, "avoid": "right", "drive": 4.182, "min_m": 0.363, "left_m": 0.363, "centre_m": 0.418, "right_m": 0.396, "avoider": "fly"}]}
+{"t": 20.317, "state": "explore", "gait": "up", "sent": "up", "x": 1.368, "y": 1.259, "h": -176.0, "h_ring": 173.21, "h_gyro": -176.0, "h_imu": 179.33, "turn": null, "dets": []}
+{"t": 20.42, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.368, "y": 1.259, "h": -175.57, "h_ring": 166.76, "h_gyro": -175.57, "h_imu": 179.33, "turn": null, "dets": []}
+{"t": 20.525, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.374, "y": 1.26, "h": -175.22, "h_ring": 144.16, "h_gyro": -175.22, "h_imu": 179.33, "turn": null, "dets": []}
+{"t": 20.625, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.38, "y": 1.26, "h": -176.48, "h_ring": 151.82, "h_gyro": -176.48, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 20.729, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.386, "y": 1.26, "h": -176.33, "h_ring": 158.46, "h_gyro": -176.33, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 20.832, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.393, "y": 1.261, "h": -176.22, "h_ring": 154.24, "h_gyro": -176.22, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 20.936, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.399, "y": 1.261, "h": -176.13, "h_ring": 118.69, "h_gyro": -176.13, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.04, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.405, "y": 1.262, "h": -176.06, "h_ring": 106.7, "h_gyro": -176.06, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.142, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.411, "y": 1.262, "h": -176.0, "h_ring": 102.73, "h_gyro": -176.0, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.246, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.417, "y": 1.263, "h": -175.96, "h_ring": 106.2, "h_gyro": -175.96, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.35, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.424, "y": 1.263, "h": -175.92, "h_ring": 106.94, "h_gyro": -175.92, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.453, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.43, "y": 1.263, "h": -175.89, "h_ring": 105.67, "h_gyro": -175.89, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.557, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.422, "y": 1.263, "h": -175.87, "h_ring": 107.5, "h_gyro": -175.87, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.662, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.413, "y": 1.262, "h": -175.85, "h_ring": 107.06, "h_gyro": -175.85, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.766, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.405, "y": 1.262, "h": -175.84, "h_ring": 105.59, "h_gyro": -175.84, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.868, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.397, "y": 1.261, "h": -175.83, "h_ring": 107.56, "h_gyro": -175.83, "h_imu": -179.8, "turn": null, "dets": []}
+{"t": 21.973, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.388, "y": 1.261, "h": -177.44, "h_ring": 145.08, "h_gyro": -177.44, "h_imu": 179.66, "turn": null, "dets": []}
+{"t": 22.075, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.38, "y": 1.26, "h": -177.72, "h_ring": 149.3, "h_gyro": -177.72, "h_imu": 179.66, "turn": null, "dets": []}
+{"t": 22.177, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.372, "y": 1.26, "h": -178.68, "h_ring": 157.48, "h_gyro": -178.68, "h_imu": 179.59, "turn": null, "dets": []}
+{"t": 22.281, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.364, "y": 1.26, "h": 178.3, "h_ring": 158.44, "h_gyro": 178.3, "h_imu": 177.67, "turn": null, "dets": []}
+{"t": 22.383, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.356, "y": 1.261, "h": 176.18, "h_ring": 151.53, "h_gyro": 176.18, "h_imu": 177.67, "turn": null, "dets": []}
+{"t": 22.487, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.347, "y": 1.262, "h": 171.8, "h_ring": 146.93, "h_gyro": 171.8, "h_imu": 172.72, "turn": null, "dets": []}
+{"t": 22.589, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.339, "y": 1.263, "h": 171.69, "h_ring": 146.91, "h_gyro": 171.69, "h_imu": 172.07, "turn": null, "dets": []}
+{"t": 22.692, "state": "explore", "gait": "wkR", "sent": "wkR", "x": 1.331, "y": 1.264, "h": 174.81, "h_ring": 156.01, "h_gyro": 174.81, "h_imu": 174.72, "turn": null, "dets": []}
+{"t": 22.795, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.323, "y": 1.265, "h": 172.21, "h_ring": 155.05, "h_gyro": 172.21, "h_imu": 172.51, "turn": null, "dets": []}
+{"t": 22.9, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.313, "y": 1.267, "h": 169.37, "h_ring": 148.01, "h_gyro": 169.37, "h_imu": 169.99, "turn": null, "dets": []}
+{"t": 23.004, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.302, "y": 1.269, "h": 166.93, "h_ring": 145.2, "h_gyro": 166.93, "h_imu": 169.99, "turn": null, "dets": []}
+{"t": 23.109, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.292, "y": 1.272, "h": 164.98, "h_ring": 145.23, "h_gyro": 164.98, "h_imu": 169.99, "turn": null, "dets": []}
+{"t": 23.211, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.282, "y": 1.275, "h": 164.12, "h_ring": 143.17, "h_gyro": 164.12, "h_imu": 164.84, "turn": null, "dets": []}
+{"t": 23.314, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.272, "y": 1.277, "h": 166.82, "h_ring": 148.82, "h_gyro": 166.82, "h_imu": 166.53, "turn": null, "dets": []}
+{"t": 23.418, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.262, "y": 1.28, "h": 166.56, "h_ring": 157.27, "h_gyro": 166.56, "h_imu": 166.21, "turn": null, "dets": []}
+{"t": 23.523, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.252, "y": 1.282, "h": 169.38, "h_ring": 161.28, "h_gyro": 169.38, "h_imu": 168.4, "turn": null, "dets": []}
+{"t": 23.625, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.242, "y": 1.283, "h": 170.08, "h_ring": 158.13, "h_gyro": 170.08, "h_imu": 169.18, "turn": null, "dets": []}
+{"t": 23.729, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.232, "y": 1.285, "h": 168.79, "h_ring": 152.99, "h_gyro": 168.79, "h_imu": 168.23, "turn": null, "dets": []}
+{"t": 23.832, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.222, "y": 1.287, "h": 171.07, "h_ring": 149.9, "h_gyro": 171.07, "h_imu": 171.11, "turn": null, "dets": []}
+{"t": 23.936, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.211, "y": 1.288, "h": 175.42, "h_ring": 150.08, "h_gyro": 175.42, "h_imu": 174.49, "turn": null, "dets": []}
+{"t": 24.039, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.201, "y": 1.288, "h": 179.16, "h_ring": 150.29, "h_gyro": 179.16, "h_imu": 174.49, "turn": null, "dets": []}
+{"t": 24.141, "state": "explore", "gait": "up", "sent": "up", "x": 1.191, "y": 1.288, "h": 179.72, "h_ring": 151.21, "h_gyro": 179.72, "h_imu": 177.3, "turn": null, "dets": [], "avoid": [{"t": 24.141, "avoid": "left", "drive": 1.011, "min_m": 0.446, "left_m": 0.446, "centre_m": 0.474, "right_m": 0.457, "avoider": "fly"}]}
+{"t": 24.245, "state": "explore", "gait": "up", "sent": "up", "x": 1.191, "y": 1.288, "h": -174.28, "h_ring": 154.52, "h_gyro": -174.28, "h_imu": -175.85, "turn": null, "dets": []}
+{"t": 24.349, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.191, "y": 1.288, "h": -179.67, "h_ring": 150.56, "h_gyro": -179.67, "h_imu": -179.46, "turn": null, "dets": []}
+{"t": 24.453, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.197, "y": 1.288, "h": 175.98, "h_ring": 150.96, "h_gyro": 175.98, "h_imu": -179.46, "turn": null, "dets": []}
+{"t": 24.553, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.203, "y": 1.287, "h": 172.63, "h_ring": 148.35, "h_gyro": 172.63, "h_imu": -179.46, "turn": null, "dets": []}
+{"t": 24.658, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.209, "y": 1.286, "h": 169.86, "h_ring": 110.33, "h_gyro": 169.86, "h_imu": -179.46, "turn": null, "dets": []}
+{"t": 24.761, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.215, "y": 1.284, "h": 167.7, "h_ring": 105.36, "h_gyro": 167.7, "h_imu": -179.46, "turn": null, "dets": []}
+{"t": 24.866, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.221, "y": 1.284, "h": 174.4, "h_ring": 165.53, "h_gyro": 174.4, "h_imu": -177.45, "turn": null, "dets": []}
+{"t": 24.967, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.227, "y": 1.283, "h": 176.85, "h_ring": -178.05, "h_gyro": 176.85, "h_imu": -177.45, "turn": null, "dets": []}
+{"t": 25.07, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.234, "y": 1.283, "h": 178.86, "h_ring": -176.88, "h_gyro": 178.86, "h_imu": -177.45, "turn": null, "dets": []}
+{"t": 25.175, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.24, "y": 1.284, "h": -178.52, "h_ring": -170.6, "h_gyro": -178.52, "h_imu": -176.46, "turn": null, "dets": []}
+{"t": 25.278, "state": "explore", "gait": "bkF", "sent": "bkF", "x": 1.246, "y": 1.284, "h": -177.17, "h_ring": -166.01, "h_gyro": -177.17, "h_imu": -176.46, "turn": null, "dets": []}
+{"t": 25.382, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.252, "y": 1.285, "h": -172.57, "h_ring": -156.02, "h_gyro": -172.57, "h_imu": -172.35, "turn": null, "dets": []}
+{"t": 25.487, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.244, "y": 1.284, "h": -172.66, "h_ring": -158.06, "h_gyro": -172.66, "h_imu": -172.87, "turn": null, "dets": []}
+{"t": 25.591, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.236, "y": 1.282, "h": -172.65, "h_ring": -155.68, "h_gyro": -172.65, "h_imu": -172.87, "turn": null, "dets": []}
+{"t": 25.695, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.228, "y": 1.281, "h": -172.65, "h_ring": -149.6, "h_gyro": -172.65, "h_imu": -172.87, "turn": null, "dets": []}
+{"t": 25.798, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.219, "y": 1.281, "h": -174.19, "h_ring": -153.35, "h_gyro": -174.19, "h_imu": -175.68, "turn": null, "dets": []}
+{"t": 25.903, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.211, "y": 1.28, "h": -177.15, "h_ring": -155.69, "h_gyro": -177.15, "h_imu": -177.8, "turn": null, "dets": []}
+{"t": 26.006, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.203, "y": 1.279, "h": -174.87, "h_ring": -151.24, "h_gyro": -174.87, "h_imu": -175.65, "turn": null, "dets": []}
+{"t": 26.111, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.194, "y": 1.278, "h": -170.21, "h_ring": -146.7, "h_gyro": -170.21, "h_imu": -170.08, "turn": null, "dets": []}
+{"t": 26.214, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.186, "y": 1.277, "h": -170.9, "h_ring": -151.57, "h_gyro": -170.9, "h_imu": -170.89, "turn": null, "dets": []}
+{"t": 26.318, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.178, "y": 1.275, "h": -171.46, "h_ring": -153.9, "h_gyro": -171.46, "h_imu": -170.89, "turn": null, "dets": []}
+{"t": 26.427, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.169, "y": 1.275, "h": -176.23, "h_ring": -155.51, "h_gyro": -176.23, "h_imu": -176.38, "turn": null, "dets": []}
+{"t": 26.531, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.161, "y": 1.274, "h": -173.77, "h_ring": -150.32, "h_gyro": -173.77, "h_imu": -173.71, "turn": null, "dets": []}
+{"t": 26.633, "state": "explore", "gait": "wkL", "sent": "wkL", "x": 1.153, "y": 1.273, "h": -173.26, "h_ring": -148.94, "h_gyro": -173.26, "h_imu": -173.52, "turn": null, "dets": []}
+{"t": 26.736, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.145, "y": 1.272, "h": -172.75, "h_ring": -149.03, "h_gyro": -172.75, "h_imu": -173.52, "turn": null, "dets": []}
+{"t": 26.841, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.134, "y": 1.271, "h": -177.03, "h_ring": -154.51, "h_gyro": -177.03, "h_imu": -178.79, "turn": null, "dets": []}
+{"t": 26.945, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.124, "y": 1.271, "h": -179.79, "h_ring": -156.05, "h_gyro": -179.79, "h_imu": -178.79, "turn": null, "dets": []}
+{"t": 27.049, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.113, "y": 1.272, "h": 178.0, "h_ring": -156.39, "h_gyro": 178.0, "h_imu": -178.79, "turn": null, "dets": []}
+{"t": 27.153, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.103, "y": 1.272, "h": 176.27, "h_ring": -135.36, "h_gyro": 176.27, "h_imu": -178.79, "turn": null, "dets": []}
+{"t": 27.257, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.093, "y": 1.273, "h": 178.36, "h_ring": -151.29, "h_gyro": 178.36, "h_imu": -179.18, "turn": null, "dets": []}
+{"t": 27.361, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.082, "y": 1.273, "h": 178.85, "h_ring": -149.93, "h_gyro": 178.85, "h_imu": 179.97, "turn": null, "dets": []}
+{"t": 27.464, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.072, "y": 1.273, "h": 178.7, "h_ring": -150.29, "h_gyro": 178.7, "h_imu": 179.02, "turn": null, "dets": []}
+{"t": 27.568, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.062, "y": 1.273, "h": 178.48, "h_ring": -150.37, "h_gyro": 178.48, "h_imu": 179.02, "turn": null, "dets": []}
+{"t": 27.671, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.051, "y": 1.273, "h": -177.5, "h_ring": -149.93, "h_gyro": -177.5, "h_imu": -177.73, "turn": null, "dets": []}
+{"t": 27.776, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.041, "y": 1.273, "h": -177.72, "h_ring": -149.86, "h_gyro": -177.72, "h_imu": -178.19, "turn": null, "dets": []}
+{"t": 27.879, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.031, "y": 1.272, "h": -176.78, "h_ring": -149.66, "h_gyro": -176.78, "h_imu": -177.21, "turn": null, "dets": []}
+{"t": 27.984, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.02, "y": 1.271, "h": -175.86, "h_ring": -149.97, "h_gyro": -175.86, "h_imu": -177.21, "turn": null, "dets": []}
+{"t": 28.088, "state": "explore", "gait": "wkF", "sent": "wkF", "x": 1.01, "y": 1.27, "h": -170.64, "h_ring": -147.08, "h_gyro": -170.64, "h_imu": -171.3, "turn": null, "dets": []}
+{"t": 28.192, "state": "explore", "gait": "up", "sent": "up", "x": 1.0, "y": 1.268, "h": -169.94, "h_ring": -146.48, "h_gyro": -169.94, "h_imu": -170.72, "turn": null, "dets": [], "avoid": [{"t": 28.192, "avoid": "left", "drive": 0.995, "min_m": 0.715, "left_m": 0.817, "centre_m": 0.774, "right_m": 0.715, "avoider": "fly"}]}
+{"t": 28.295, "state": "explore", "gait": "up", "sent": "up", "x": 1.0, "y": 1.268, "h": -170.99, "h_ring": -151.86, "h_gyro": -170.99, "h_imu": -171.7, "turn": null, "dets": []}
+{"t": 28.396, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.0, "y": 1.268, "h": -171.57, "h_ring": -154.19, "h_gyro": -171.57, "h_imu": -171.7, "turn": null, "dets": []}
+{"t": 28.5, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.006, "y": 1.269, "h": -172.05, "h_ring": -152.36, "h_gyro": -172.05, "h_imu": -171.7, "turn": null, "dets": []}
+{"t": 28.605, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.012, "y": 1.269, "h": -172.43, "h_ring": -128.78, "h_gyro": -172.43, "h_imu": -171.7, "turn": null, "dets": []}
+{"t": 28.708, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.018, "y": 1.27, "h": -172.72, "h_ring": -121.2, "h_gyro": -172.72, "h_imu": -171.7, "turn": null, "dets": []}
+{"t": 28.812, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.024, "y": 1.271, "h": -171.51, "h_ring": -144.27, "h_gyro": -171.51, "h_imu": -170.69, "turn": null, "dets": []}
+{"t": 28.912, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.03, "y": 1.272, "h": -170.14, "h_ring": -145.52, "h_gyro": -170.14, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.016, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.036, "y": 1.273, "h": -168.94, "h_ring": -145.97, "h_gyro": -168.94, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.121, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.043, "y": 1.275, "h": -167.98, "h_ring": -146.1, "h_gyro": -167.98, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.224, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.049, "y": 1.276, "h": -167.24, "h_ring": -121.72, "h_gyro": -167.24, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.328, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 1.055, "y": 1.277, "h": -166.64, "h_ring": -108.01, "h_gyro": -166.64, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.432, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.061, "y": 1.279, "h": -166.17, "h_ring": -106.41, "h_gyro": -166.17, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.532, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.053, "y": 1.277, "h": -165.81, "h_ring": -108.73, "h_gyro": -165.81, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.635, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.045, "y": 1.275, "h": -165.51, "h_ring": -110.98, "h_gyro": -165.51, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.738, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.037, "y": 1.273, "h": -165.28, "h_ring": -112.88, "h_gyro": -165.28, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.841, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.029, "y": 1.271, "h": -165.09, "h_ring": -115.04, "h_gyro": -165.09, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 29.943, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.021, "y": 1.269, "h": -164.95, "h_ring": -117.68, "h_gyro": -164.95, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.047, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.013, "y": 1.266, "h": -164.83, "h_ring": -119.9, "h_gyro": -164.83, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.15, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 1.005, "y": 1.264, "h": -164.73, "h_ring": -121.04, "h_gyro": -164.73, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.251, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.997, "y": 1.262, "h": -164.66, "h_ring": -121.5, "h_gyro": -164.66, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.356, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.989, "y": 1.26, "h": -164.6, "h_ring": -121.69, "h_gyro": -164.6, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.461, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.981, "y": 1.258, "h": -164.55, "h_ring": -121.78, "h_gyro": -164.55, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.566, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.973, "y": 1.255, "h": -164.51, "h_ring": -121.82, "h_gyro": -164.51, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.668, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.965, "y": 1.253, "h": -164.49, "h_ring": -121.82, "h_gyro": -164.49, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.772, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.957, "y": 1.251, "h": -164.46, "h_ring": -121.82, "h_gyro": -164.46, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.875, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.949, "y": 1.249, "h": -164.44, "h_ring": -121.81, "h_gyro": -164.44, "h_imu": -170.33, "turn": null, "dets": []}
+{"t": 30.978, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.941, "y": 1.246, "h": -163.48, "h_ring": -139.94, "h_gyro": -163.48, "h_imu": -163.31, "turn": null, "dets": []}
+{"t": 31.079, "state": "turn", "gait": "up", "sent": "up", "x": 0.934, "y": 1.244, "h": -162.79, "h_ring": -141.7, "h_gyro": -162.79, "h_imu": -163.31, "turn": null, "dets": [], "avoid": [{"t": 31.079, "avoid": "right", "drive": 4.315, "min_m": 0.152, "left_m": 0.152, "centre_m": 0.162, "right_m": 0.169, "avoider": "fly"}]}
+{"t": 31.183, "state": "turn", "gait": "up", "sent": "up", "x": 0.934, "y": 1.244, "h": -162.23, "h_ring": -142.27, "h_gyro": -162.23, "h_imu": -163.31, "turn": null, "dets": []}
+{"t": 31.287, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.934, "y": 1.244, "h": -164.64, "h_ring": -148.77, "h_gyro": -164.64, "h_imu": -166.52, "turn": null, "dets": []}
+{"t": 31.391, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.94, "y": 1.246, "h": -165.9, "h_ring": -151.28, "h_gyro": -165.9, "h_imu": -166.52, "turn": null, "dets": []}
+{"t": 31.496, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.946, "y": 1.247, "h": -166.91, "h_ring": -151.8, "h_gyro": -166.91, "h_imu": -166.52, "turn": null, "dets": []}
+{"t": 31.599, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.952, "y": 1.248, "h": -167.69, "h_ring": -134.46, "h_gyro": -167.69, "h_imu": -166.52, "turn": null, "dets": []}
+{"t": 31.704, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.958, "y": 1.25, "h": -168.32, "h_ring": -122.13, "h_gyro": -168.32, "h_imu": -166.52, "turn": null, "dets": []}
+{"t": 31.809, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.964, "y": 1.251, "h": -171.34, "h_ring": -151.42, "h_gyro": -171.34, "h_imu": -173.17, "turn": null, "dets": []}
+{"t": 31.911, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.97, "y": 1.251, "h": -173.05, "h_ring": -153.19, "h_gyro": -173.05, "h_imu": -173.17, "turn": null, "dets": []}
+{"t": 32.016, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.977, "y": 1.252, "h": -173.58, "h_ring": -151.08, "h_gyro": -173.58, "h_imu": -173.81, "turn": null, "dets": []}
+{"t": 32.12, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.983, "y": 1.253, "h": -166.37, "h_ring": -145.48, "h_gyro": -166.37, "h_imu": -166.86, "turn": null, "dets": []}
+{"t": 32.225, "state": "turn", "gait": "bkF", "sent": "bkF", "x": 0.989, "y": 1.256, "h": -159.88, "h_ring": -141.63, "h_gyro": -159.88, "h_imu": -161.47, "turn": null, "dets": []}
+{"t": 32.327, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.994, "y": 1.258, "h": -154.84, "h_ring": -137.07, "h_gyro": -154.84, "h_imu": -156.78, "turn": null, "dets": []}
+{"t": 32.432, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.986, "y": 1.255, "h": -160.57, "h_ring": -145.58, "h_gyro": -160.57, "h_imu": -161.14, "turn": null, "dets": []}
+{"t": 32.535, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.978, "y": 1.253, "h": -164.8, "h_ring": -148.48, "h_gyro": -164.8, "h_imu": -161.14, "turn": null, "dets": []}
+{"t": 32.637, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.97, "y": 1.252, "h": -168.17, "h_ring": -148.98, "h_gyro": -168.17, "h_imu": -161.14, "turn": null, "dets": []}
+{"t": 32.741, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.962, "y": 1.25, "h": -167.12, "h_ring": -147.0, "h_gyro": -167.12, "h_imu": -163.72, "turn": null, "dets": []}
+{"t": 32.841, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.954, "y": 1.248, "h": -168.03, "h_ring": -149.77, "h_gyro": -168.03, "h_imu": -165.97, "turn": null, "dets": []}
+{"t": 32.945, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.946, "y": 1.247, "h": -169.51, "h_ring": -151.18, "h_gyro": -169.51, "h_imu": -165.97, "turn": null, "dets": []}
+{"t": 33.05, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.938, "y": 1.244, "h": -165.28, "h_ring": -144.6, "h_gyro": -165.28, "h_imu": -163.52, "turn": null, "dets": []}
+{"t": 33.154, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.93, "y": 1.243, "h": -168.14, "h_ring": -149.44, "h_gyro": -168.14, "h_imu": -167.61, "turn": null, "dets": []}
+{"t": 33.256, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.922, "y": 1.241, "h": -170.99, "h_ring": -152.38, "h_gyro": -170.99, "h_imu": -170.22, "turn": null, "dets": []}
+{"t": 33.358, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.914, "y": 1.24, "h": -170.57, "h_ring": -149.09, "h_gyro": -170.57, "h_imu": -170.34, "turn": null, "dets": []}
+{"t": 33.462, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.906, "y": 1.238, "h": -166.57, "h_ring": -144.69, "h_gyro": -166.57, "h_imu": -166.42, "turn": null, "dets": []}
+{"t": 33.566, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.897, "y": 1.237, "h": -170.54, "h_ring": -150.56, "h_gyro": -170.54, "h_imu": -170.48, "turn": null, "dets": []}
+{"t": 33.67, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.889, "y": 1.236, "h": -172.52, "h_ring": -153.36, "h_gyro": -172.52, "h_imu": -172.29, "turn": null, "dets": []}
+{"t": 33.775, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.881, "y": 1.235, "h": -171.36, "h_ring": -148.98, "h_gyro": -171.36, "h_imu": -171.54, "turn": null, "dets": []}
+{"t": 33.877, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.873, "y": 1.233, "h": -170.41, "h_ring": -147.32, "h_gyro": -170.41, "h_imu": -171.54, "turn": null, "dets": []}
+{"t": 33.981, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.865, "y": 1.231, "h": -168.32, "h_ring": -145.66, "h_gyro": -168.32, "h_imu": -169.3, "turn": null, "dets": []}
+{"t": 34.083, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.857, "y": 1.23, "h": -171.44, "h_ring": -151.29, "h_gyro": -171.44, "h_imu": -172.05, "turn": null, "dets": []}
+{"t": 34.186, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.848, "y": 1.229, "h": -174.27, "h_ring": -154.08, "h_gyro": -174.27, "h_imu": -174.26, "turn": null, "dets": []}
+{"t": 34.289, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.84, "y": 1.229, "h": -175.86, "h_ring": -155.3, "h_gyro": -175.86, "h_imu": -175.91, "turn": null, "dets": []}
+{"t": 34.393, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.832, "y": 1.228, "h": -174.19, "h_ring": -150.77, "h_gyro": -174.19, "h_imu": -174.46, "turn": null, "dets": []}
+{"t": 34.498, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.824, "y": 1.227, "h": -174.65, "h_ring": -150.33, "h_gyro": -174.65, "h_imu": -174.91, "turn": null, "dets": []}
+{"t": 34.602, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.815, "y": 1.227, "h": 179.91, "h_ring": -154.67, "h_gyro": 179.91, "h_imu": 179.93, "turn": null, "dets": []}
+{"t": 34.707, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.807, "y": 1.227, "h": -177.67, "h_ring": -151.75, "h_gyro": -177.67, "h_imu": -177.92, "turn": null, "dets": []}
+{"t": 34.811, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.799, "y": 1.226, "h": -175.6, "h_ring": -150.02, "h_gyro": -175.6, "h_imu": -176.23, "turn": null, "dets": []}
+{"t": 34.915, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.79, "y": 1.226, "h": -176.29, "h_ring": -154.61, "h_gyro": -176.29, "h_imu": -176.68, "turn": null, "dets": []}
+{"t": 35.018, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.782, "y": 1.226, "h": 178.64, "h_ring": -157.0, "h_gyro": 178.64, "h_imu": 178.57, "turn": null, "dets": []}
+{"t": 35.12, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 1.226, "h": 178.0, "h_ring": -158.05, "h_gyro": 178.0, "h_imu": 178.05, "turn": null, "dets": []}
+{"t": 35.221, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.766, "y": 1.227, "h": 177.49, "h_ring": -159.07, "h_gyro": 177.49, "h_imu": 178.05, "turn": null, "dets": []}
+{"t": 35.325, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.757, "y": 1.227, "h": 179.23, "h_ring": -154.35, "h_gyro": 179.23, "h_imu": 179.89, "turn": null, "dets": []}
+{"t": 35.43, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.749, "y": 1.227, "h": -179.61, "h_ring": -152.2, "h_gyro": -179.61, "h_imu": 179.89, "turn": null, "dets": []}
+{"t": 35.534, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.741, "y": 1.227, "h": 176.94, "h_ring": -156.52, "h_gyro": 176.94, "h_imu": 175.72, "turn": null, "dets": []}
+{"t": 35.637, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.733, "y": 1.228, "h": 174.65, "h_ring": -158.29, "h_gyro": 174.65, "h_imu": 175.72, "turn": null, "dets": []}
+{"t": 35.741, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.724, "y": 1.228, "h": 176.03, "h_ring": -153.82, "h_gyro": 176.03, "h_imu": 176.86, "turn": null, "dets": []}
+{"t": 35.845, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.716, "y": 1.229, "h": 176.83, "h_ring": -152.62, "h_gyro": 176.83, "h_imu": 176.86, "turn": null, "dets": []}
+{"t": 35.95, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.708, "y": 1.229, "h": 179.29, "h_ring": -151.76, "h_gyro": 179.29, "h_imu": 179.11, "turn": null, "dets": []}
+{"t": 36.055, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.699, "y": 1.23, "h": 174.88, "h_ring": -156.69, "h_gyro": 174.88, "h_imu": 174.95, "turn": null, "dets": []}
+{"t": 36.159, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.691, "y": 1.231, "h": 172.9, "h_ring": -159.77, "h_gyro": 172.9, "h_imu": 173.0, "turn": null, "dets": []}
+{"t": 36.263, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.683, "y": 1.232, "h": 172.35, "h_ring": -161.6, "h_gyro": 172.35, "h_imu": 172.49, "turn": null, "dets": []}
+{"t": 36.367, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.674, "y": 1.232, "h": 178.69, "h_ring": -154.38, "h_gyro": 178.69, "h_imu": 179.76, "turn": null, "dets": []}
+{"t": 36.467, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.666, "y": 1.233, "h": 172.47, "h_ring": -157.65, "h_gyro": 172.47, "h_imu": 174.15, "turn": null, "dets": []}
+{"t": 36.569, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.659, "y": 1.235, "h": 166.89, "h_ring": -158.95, "h_gyro": 166.89, "h_imu": 174.15, "turn": null, "dets": []}
+{"t": 36.67, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.651, "y": 1.237, "h": 168.51, "h_ring": -155.34, "h_gyro": 168.51, "h_imu": 172.39, "turn": null, "dets": []}
+{"t": 36.775, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.642, "y": 1.238, "h": 171.5, "h_ring": -152.79, "h_gyro": 171.5, "h_imu": 173.14, "turn": null, "dets": []}
+{"t": 36.875, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.634, "y": 1.239, "h": 173.14, "h_ring": -152.88, "h_gyro": 173.14, "h_imu": 173.49, "turn": null, "dets": []}
+{"t": 36.975, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.626, "y": 1.24, "h": 169.92, "h_ring": -159.42, "h_gyro": 169.92, "h_imu": 169.64, "turn": null, "dets": []}
+{"t": 37.08, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.618, "y": 1.242, "h": 167.32, "h_ring": -161.53, "h_gyro": 167.32, "h_imu": 169.64, "turn": null, "dets": []}
+{"t": 37.184, "state": "turn", "gait": "wkR", "sent": "wkR", "x": 0.61, "y": 1.244, "h": 165.13, "h_ring": -163.52, "h_gyro": 165.13, "h_imu": 165.55, "turn": null, "dets": []}
+{"t": 37.288, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.602, "y": 1.246, "h": 167.02, "h_ring": -158.76, "h_gyro": 167.02, "h_imu": 166.6, "turn": 51.4, "dets": [{"kind": "extinguisher", "bearing_deg": 14.56, "range_m": 1.306, "confidence": 0.494}], "events": [{"kind": "extinguisher", "x": 0.0, "y": 1.2099061732308771, "bearing_deg": 14.56, "range_m": 1.306, "confidence": 0.173, "confirmed": false}]}
+{"t": 37.391, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.594, "y": 1.248, "h": 166.21, "h_ring": -162.11, "h_gyro": 166.21, "h_imu": 165.45, "turn": 65.8, "dets": []}
+{"t": 37.495, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.586, "y": 1.25, "h": 165.82, "h_ring": -161.21, "h_gyro": 165.82, "h_imu": 165.45, "turn": 67.0, "dets": []}
+{"t": 37.599, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.578, "y": 1.253, "h": 160.3, "h_ring": -164.18, "h_gyro": 160.3, "h_imu": 157.21, "turn": 67.0, "dets": []}
+{"t": 37.703, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.571, "y": 1.256, "h": 156.95, "h_ring": -165.96, "h_gyro": 156.95, "h_imu": 157.21, "turn": 67.0, "dets": []}
+{"t": 37.806, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.563, "y": 1.259, "h": 155.98, "h_ring": -168.27, "h_gyro": 155.98, "h_imu": 155.86, "turn": 67.0, "dets": []}
+{"t": 37.908, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.555, "y": 1.263, "h": 157.4, "h_ring": -163.87, "h_gyro": 157.4, "h_imu": 157.23, "turn": -9.7, "dets": [{"kind": "extinguisher", "bearing_deg": -5.97, "range_m": 3.048, "confidence": 0.346}]}
+{"t": 38.011, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.548, "y": 1.265, "h": 160.64, "h_ring": -160.6, "h_gyro": 160.64, "h_imu": 159.61, "turn": -27.3, "dets": [{"kind": "extinguisher", "bearing_deg": -5.97, "range_m": 3.048, "confidence": 0.346}]}
+{"t": 38.115, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.54, "y": 1.268, "h": 163.58, "h_ring": -159.54, "h_gyro": 163.58, "h_imu": 159.61, "turn": 49.2, "dets": []}
+{"t": 38.216, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.532, "y": 1.27, "h": 162.09, "h_ring": -162.31, "h_gyro": 162.09, "h_imu": 159.62, "turn": 66.4, "dets": []}
+{"t": 38.321, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.524, "y": 1.273, "h": 160.83, "h_ring": -165.6, "h_gyro": 160.83, "h_imu": 159.41, "turn": null, "dets": []}
+{"t": 38.425, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.516, "y": 1.275, "h": 163.75, "h_ring": -161.29, "h_gyro": 163.75, "h_imu": 163.22, "turn": null, "dets": []}
+{"t": 38.528, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.508, "y": 1.277, "h": 164.29, "h_ring": -158.85, "h_gyro": 164.29, "h_imu": 163.97, "turn": null, "dets": []}
+{"t": 38.633, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.5, "y": 1.28, "h": 163.21, "h_ring": -163.51, "h_gyro": 163.21, "h_imu": 163.25, "turn": 10.5, "dets": [{"kind": "extinguisher", "bearing_deg": 1.65, "range_m": 0.381, "confidence": 0.818}]}
+{"t": 38.737, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.495, "y": 1.282, "h": 157.34, "h_ring": -166.15, "h_gyro": 157.34, "h_imu": 157.7, "turn": 39.2, "dets": [{"kind": "extinguisher", "bearing_deg": 12.12, "range_m": 2.613, "confidence": 0.452}, {"kind": "extinguisher", "bearing_deg": 8.31, "range_m": 1.076, "confidence": 0.385}]}
+{"t": 38.842, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.49, "y": 1.283, "h": 162.18, "h_ring": -161.38, "h_gyro": 162.18, "h_imu": 161.39, "turn": 23.7, "dets": []}
+{"t": 38.946, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.485, "y": 1.285, "h": 166.23, "h_ring": -159.12, "h_gyro": 166.23, "h_imu": 161.39, "turn": 19.2, "dets": []}
+{"t": 39.051, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.48, "y": 1.286, "h": 169.45, "h_ring": -158.49, "h_gyro": 169.45, "h_imu": 161.39, "turn": 19.0, "dets": []}
+{"t": 39.154, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.475, "y": 1.286, "h": 171.98, "h_ring": -122.67, "h_gyro": 171.98, "h_imu": 161.39, "turn": 19.0, "dets": []}
+{"t": 39.258, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.47, "y": 1.287, "h": 169.28, "h_ring": -158.36, "h_gyro": 169.28, "h_imu": 164.76, "turn": 19.0, "dets": []}
+{"t": 39.362, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.465, "y": 1.289, "h": 166.76, "h_ring": -161.89, "h_gyro": 166.76, "h_imu": 164.6, "turn": 19.0, "dets": []}
+{"t": 39.466, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.46, "y": 1.29, "h": 162.58, "h_ring": -163.62, "h_gyro": 162.58, "h_imu": 162.5, "turn": 19.0, "dets": []}
+{"t": 39.571, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.455, "y": 1.292, "h": 161.66, "h_ring": -164.96, "h_gyro": 161.66, "h_imu": 162.18, "turn": 19.0, "dets": []}
+{"t": 39.675, "state": "approach", "gait": "crF", "sent": "crF", "x": 0.45, "y": 1.293, "h": 162.93, "h_ring": -160.95, "h_gyro": 162.93, "h_imu": 163.79, "turn": 19.0, "dets": []}
+{"t": 39.78, "state": "search", "gait": "crF", "sent": "crF", "x": 0.445, "y": 1.295, "h": 163.28, "h_ring": -158.14, "h_gyro": 163.28, "h_imu": 164.08, "turn": null, "dets": []}
+{"t": 39.883, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.44, "y": 1.296, "h": 163.28, "h_ring": -157.01, "h_gyro": 163.28, "h_imu": 164.08, "turn": null, "dets": []}
+{"t": 39.986, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.432, "y": 1.299, "h": 163.58, "h_ring": -156.64, "h_gyro": 163.58, "h_imu": 164.39, "turn": null, "dets": []}
+{"t": 40.091, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.424, "y": 1.301, "h": 163.54, "h_ring": -156.56, "h_gyro": 163.54, "h_imu": 164.39, "turn": null, "dets": []}
+{"t": 40.195, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.416, "y": 1.303, "h": 163.5, "h_ring": -156.55, "h_gyro": 163.5, "h_imu": 164.39, "turn": null, "dets": []}
+{"t": 40.296, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.408, "y": 1.306, "h": 163.48, "h_ring": -128.11, "h_gyro": 163.48, "h_imu": 164.39, "turn": null, "dets": []}
+{"t": 40.399, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.4, "y": 1.308, "h": 161.62, "h_ring": -159.07, "h_gyro": 161.62, "h_imu": 161.08, "turn": null, "dets": []}
+{"t": 40.502, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.393, "y": 1.311, "h": 160.34, "h_ring": -162.9, "h_gyro": 160.34, "h_imu": 161.08, "turn": null, "dets": []}
+{"t": 40.605, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.385, "y": 1.313, "h": 163.59, "h_ring": -158.94, "h_gyro": 163.59, "h_imu": 164.22, "turn": null, "dets": []}
+{"t": 40.706, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.377, "y": 1.316, "h": 163.44, "h_ring": -160.74, "h_gyro": 163.44, "h_imu": 164.08, "turn": null, "dets": []}
+{"t": 40.81, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.369, "y": 1.318, "h": 164.09, "h_ring": -159.33, "h_gyro": 164.09, "h_imu": 164.57, "turn": null, "dets": []}
+{"t": 40.916, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.361, "y": 1.32, "h": 163.6, "h_ring": -164.42, "h_gyro": 163.6, "h_imu": 164.11, "turn": null, "dets": []}
+{"t": 41.02, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.353, "y": 1.322, "h": 164.68, "h_ring": -161.2, "h_gyro": 164.68, "h_imu": 165.22, "turn": null, "dets": []}
+{"t": 41.122, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.345, "y": 1.325, "h": 161.19, "h_ring": -163.75, "h_gyro": 161.19, "h_imu": 161.77, "turn": null, "dets": []}
+{"t": 41.225, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.338, "y": 1.328, "h": 158.2, "h_ring": -164.62, "h_gyro": 158.2, "h_imu": 161.77, "turn": null, "dets": []}
+{"t": 41.329, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.33, "y": 1.331, "h": 162.71, "h_ring": -159.54, "h_gyro": 162.71, "h_imu": 164.62, "turn": null, "dets": []}
+{"t": 41.433, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.322, "y": 1.333, "h": 161.72, "h_ring": -163.44, "h_gyro": 161.72, "h_imu": 162.87, "turn": null, "dets": []}
+{"t": 41.538, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.314, "y": 1.335, "h": 165.83, "h_ring": -158.75, "h_gyro": 165.83, "h_imu": 167.04, "turn": null, "dets": []}
+{"t": 41.641, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.305, "y": 1.337, "h": 168.67, "h_ring": -156.96, "h_gyro": 168.67, "h_imu": 167.04, "turn": null, "dets": []}
+{"t": 41.745, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.297, "y": 1.338, "h": 172.44, "h_ring": -154.81, "h_gyro": 172.44, "h_imu": 171.19, "turn": null, "dets": []}
+{"t": 41.849, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.289, "y": 1.34, "h": 168.05, "h_ring": -160.68, "h_gyro": 168.05, "h_imu": 167.54, "turn": null, "dets": []}
+{"t": 41.954, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.281, "y": 1.342, "h": 163.68, "h_ring": -163.36, "h_gyro": 163.68, "h_imu": 164.12, "turn": null, "dets": []}
+{"t": 42.059, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.273, "y": 1.344, "h": 167.93, "h_ring": -157.71, "h_gyro": 167.93, "h_imu": 168.33, "turn": null, "dets": []}
+{"t": 42.162, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.265, "y": 1.345, "h": 173.41, "h_ring": -154.34, "h_gyro": 173.41, "h_imu": 172.52, "turn": null, "dets": []}
+{"t": 42.266, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.256, "y": 1.346, "h": 173.66, "h_ring": -153.77, "h_gyro": 173.66, "h_imu": 173.01, "turn": null, "dets": []}
+{"t": 42.369, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.248, "y": 1.346, "h": 174.84, "h_ring": -152.93, "h_gyro": 174.84, "h_imu": 174.19, "turn": null, "dets": []}
+{"t": 42.474, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.24, "y": 1.347, "h": 173.92, "h_ring": -158.55, "h_gyro": 173.92, "h_imu": 173.64, "turn": null, "dets": [{"kind": "extinguisher", "bearing_deg": -17.62, "range_m": 1.143, "confidence": 0.533}], "events": [{"kind": "extinguisher", "x": 0.0, "y": 1.806762546458987, "bearing_deg": -17.62, "range_m": 1.143, "confidence": 0.187, "confirmed": false}]}
+{"t": 42.575, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.246, "y": 1.347, "h": 179.83, "h_ring": -154.05, "h_gyro": 179.83, "h_imu": 178.63, "turn": null, "dets": []}
+{"t": 42.679, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.252, "y": 1.348, "h": -174.94, "h_ring": -152.33, "h_gyro": -174.94, "h_imu": 178.63, "turn": null, "dets": []}
+{"t": 42.783, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.258, "y": 1.349, "h": -170.8, "h_ring": -151.86, "h_gyro": -170.8, "h_imu": 178.63, "turn": null, "dets": []}
+{"t": 42.885, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.264, "y": 1.35, "h": -172.99, "h_ring": -150.74, "h_gyro": -172.99, "h_imu": -177.39, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -26.06, "range_m": 3.695, "confidence": 0.276}]}
+{"t": 42.989, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.271, "y": 1.351, "h": -171.76, "h_ring": -148.99, "h_gyro": -171.76, "h_imu": -174.5, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -26.06, "range_m": 3.695, "confidence": 0.276}]}
+{"t": 43.094, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.277, "y": 1.352, "h": -169.24, "h_ring": -146.14, "h_gyro": -169.24, "h_imu": -169.89, "turn": null, "dets": []}
+{"t": 43.2, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.283, "y": 1.353, "h": -172.7, "h_ring": -151.36, "h_gyro": -172.7, "h_imu": -171.91, "turn": null, "dets": [{"kind": "extinguisher", "bearing_deg": -0.52, "range_m": 0.732, "confidence": 0.446}]}
+{"t": 43.304, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.289, "y": 1.353, "h": -172.44, "h_ring": -148.88, "h_gyro": -172.44, "h_imu": -171.46, "turn": null, "dets": [{"kind": "extinguisher", "bearing_deg": -0.52, "range_m": 0.732, "confidence": 0.446}]}
+{"t": 43.408, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.295, "y": 1.354, "h": -175.03, "h_ring": -152.21, "h_gyro": -175.03, "h_imu": -173.47, "turn": null, "dets": []}
+{"t": 43.512, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.302, "y": 1.355, "h": -170.09, "h_ring": -147.33, "h_gyro": -170.09, "h_imu": -169.02, "turn": null, "dets": []}
+{"t": 43.617, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.308, "y": 1.356, "h": -169.17, "h_ring": -145.67, "h_gyro": -169.17, "h_imu": -168.27, "turn": null, "dets": []}
+{"t": 43.722, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.314, "y": 1.357, "h": -173.77, "h_ring": -151.38, "h_gyro": -173.77, "h_imu": -171.99, "turn": null, "dets": []}
+{"t": 43.825, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.32, "y": 1.358, "h": -169.85, "h_ring": -147.48, "h_gyro": -169.85, "h_imu": -169.3, "turn": null, "dets": []}
+{"t": 43.928, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.326, "y": 1.359, "h": -166.87, "h_ring": -144.4, "h_gyro": -166.87, "h_imu": -166.55, "turn": null, "dets": []}
+{"t": 44.033, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.332, "y": 1.361, "h": -167.55, "h_ring": -149.7, "h_gyro": -167.55, "h_imu": -167.21, "turn": null, "dets": []}
+{"t": 44.136, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.324, "y": 1.359, "h": -168.19, "h_ring": -152.05, "h_gyro": -168.19, "h_imu": -167.21, "turn": null, "dets": []}
+{"t": 44.241, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.316, "y": 1.357, "h": -169.18, "h_ring": -152.86, "h_gyro": -169.18, "h_imu": -168.87, "turn": null, "dets": []}
+{"t": 44.345, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.308, "y": 1.356, "h": -170.07, "h_ring": -153.0, "h_gyro": -170.07, "h_imu": -168.87, "turn": null, "dets": []}
+{"t": 44.448, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.3, "y": 1.355, "h": -170.76, "h_ring": -153.17, "h_gyro": -170.76, "h_imu": -168.87, "turn": null, "dets": []}
+{"t": 44.553, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.291, "y": 1.353, "h": -166.8, "h_ring": -145.53, "h_gyro": -166.8, "h_imu": -164.41, "turn": null, "dets": []}
+{"t": 44.658, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.283, "y": 1.351, "h": -168.74, "h_ring": -149.37, "h_gyro": -168.74, "h_imu": -166.82, "turn": null, "dets": []}
+{"t": 44.759, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.275, "y": 1.349, "h": -164.49, "h_ring": -144.49, "h_gyro": -164.49, "h_imu": -163.68, "turn": null, "dets": []}
+{"t": 44.863, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.268, "y": 1.346, "h": -160.88, "h_ring": -141.13, "h_gyro": -160.88, "h_imu": -160.83, "turn": null, "dets": []}
+{"t": 44.967, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.26, "y": 1.343, "h": -154.87, "h_ring": -136.55, "h_gyro": -154.87, "h_imu": -156.24, "turn": null, "dets": []}
+{"t": 45.07, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.253, "y": 1.339, "h": -154.73, "h_ring": -135.5, "h_gyro": -154.73, "h_imu": -155.76, "turn": null, "dets": []}
+{"t": 45.172, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.245, "y": 1.336, "h": -158.41, "h_ring": -144.28, "h_gyro": -158.41, "h_imu": -159.34, "turn": null, "dets": []}
+{"t": 45.276, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.238, "y": 1.332, "h": -153.03, "h_ring": -138.01, "h_gyro": -153.03, "h_imu": -154.76, "turn": null, "dets": []}
+{"t": 45.381, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.23, "y": 1.328, "h": -151.27, "h_ring": -133.0, "h_gyro": -151.27, "h_imu": -152.67, "turn": null, "dets": []}
+{"t": 45.485, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.223, "y": 1.324, "h": -150.85, "h_ring": -131.41, "h_gyro": -150.85, "h_imu": -151.52, "turn": null, "dets": []}
+{"t": 45.587, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.216, "y": 1.321, "h": -155.02, "h_ring": -141.07, "h_gyro": -155.02, "h_imu": -155.08, "turn": null, "dets": []}
+{"t": 45.692, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.208, "y": 1.318, "h": -158.39, "h_ring": -145.16, "h_gyro": -158.39, "h_imu": -155.08, "turn": null, "dets": []}
+{"t": 45.796, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.2, "y": 1.314, "h": -152.3, "h_ring": -134.58, "h_gyro": -152.3, "h_imu": -150.43, "turn": null, "dets": []}
+{"t": 45.9, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.193, "y": 1.31, "h": -148.73, "h_ring": -128.95, "h_gyro": -148.73, "h_imu": -147.78, "turn": null, "dets": []}
+{"t": 46.003, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.186, "y": 1.305, "h": -147.46, "h_ring": -128.15, "h_gyro": -147.46, "h_imu": -146.93, "turn": null, "dets": []}
+{"t": 46.107, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.18, "y": 1.3, "h": -144.59, "h_ring": -127.47, "h_gyro": -144.59, "h_imu": -144.85, "turn": null, "dets": []}
+{"t": 46.209, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.173, "y": 1.295, "h": -142.6, "h_ring": -127.15, "h_gyro": -142.6, "h_imu": -142.8, "turn": null, "dets": []}
+{"t": 46.312, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.167, "y": 1.29, "h": -141.87, "h_ring": -127.03, "h_gyro": -141.87, "h_imu": -142.11, "turn": null, "dets": []}
+{"t": 46.416, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.16, "y": 1.285, "h": -140.55, "h_ring": -126.87, "h_gyro": -140.55, "h_imu": -140.93, "turn": null, "dets": []}
+{"t": 46.521, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.154, "y": 1.279, "h": -138.38, "h_ring": -126.58, "h_gyro": -138.38, "h_imu": -138.67, "turn": null, "dets": []}
+{"t": 46.625, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.147, "y": 1.274, "h": -141.91, "h_ring": -129.95, "h_gyro": -141.91, "h_imu": -141.83, "turn": null, "dets": []}
+{"t": 46.725, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.142, "y": 1.269, "h": -134.71, "h_ring": -126.7, "h_gyro": -134.71, "h_imu": -135.94, "turn": null, "dets": []}
+{"t": 46.828, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.136, "y": 1.263, "h": -134.32, "h_ring": -126.15, "h_gyro": -134.32, "h_imu": -135.05, "turn": null, "dets": []}
+{"t": 46.931, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.13, "y": 1.257, "h": -131.58, "h_ring": -125.67, "h_gyro": -131.58, "h_imu": -131.18, "turn": null, "dets": []}
+{"t": 47.033, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.125, "y": 1.251, "h": -135.43, "h_ring": -127.18, "h_gyro": -135.43, "h_imu": -134.29, "turn": null, "dets": []}
+{"t": 47.133, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.119, "y": 1.245, "h": -130.09, "h_ring": -125.8, "h_gyro": -130.09, "h_imu": -130.21, "turn": null, "dets": []}
+{"t": 47.236, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.114, "y": 1.238, "h": -128.89, "h_ring": -125.41, "h_gyro": -128.89, "h_imu": -129.12, "turn": null, "dets": []}
+{"t": 47.337, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.11, "y": 1.232, "h": -125.83, "h_ring": -125.05, "h_gyro": -125.83, "h_imu": -126.44, "turn": null, "dets": []}
+{"t": 47.44, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.105, "y": 1.225, "h": -125.18, "h_ring": -124.9, "h_gyro": -125.18, "h_imu": -125.55, "turn": null, "dets": []}
+{"t": 47.545, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.1, "y": 1.218, "h": -126.55, "h_ring": -125.55, "h_gyro": -126.55, "h_imu": -126.5, "turn": null, "dets": []}
+{"t": 47.648, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.095, "y": 1.211, "h": -123.11, "h_ring": -124.88, "h_gyro": -123.11, "h_imu": -123.61, "turn": null, "dets": []}
+{"t": 47.749, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.091, "y": 1.204, "h": -121.15, "h_ring": -124.43, "h_gyro": -121.15, "h_imu": -121.63, "turn": null, "dets": []}
+{"t": 47.854, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.087, "y": 1.197, "h": -118.71, "h_ring": -123.25, "h_gyro": -118.71, "h_imu": -118.88, "turn": null, "dets": []}
+{"t": 47.958, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.084, "y": 1.189, "h": -114.96, "h_ring": -121.62, "h_gyro": -114.96, "h_imu": -115.03, "turn": null, "dets": []}
+{"t": 48.061, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.08, "y": 1.182, "h": -117.59, "h_ring": -123.76, "h_gyro": -117.59, "h_imu": -116.95, "turn": null, "dets": []}
+{"t": 48.166, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.077, "y": 1.174, "h": -112.1, "h_ring": -121.62, "h_gyro": -112.1, "h_imu": -112.76, "turn": null, "dets": []}
+{"t": 48.271, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.074, "y": 1.167, "h": -111.3, "h_ring": -120.15, "h_gyro": -111.3, "h_imu": -111.67, "turn": null, "dets": []}
+{"t": 48.375, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.071, "y": 1.159, "h": -107.22, "h_ring": -115.99, "h_gyro": -107.22, "h_imu": -107.33, "turn": null, "dets": []}
+{"t": 48.48, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.069, "y": 1.15, "h": -103.19, "h_ring": -111.09, "h_gyro": -103.19, "h_imu": -103.18, "turn": null, "dets": []}
+{"t": 48.585, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.067, "y": 1.142, "h": -104.71, "h_ring": -115.67, "h_gyro": -104.71, "h_imu": -104.33, "turn": null, "dets": []}
+{"t": 48.688, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.065, "y": 1.134, "h": -102.24, "h_ring": -112.39, "h_gyro": -102.24, "h_imu": -101.88, "turn": null, "dets": []}
+{"t": 48.792, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.064, "y": 1.126, "h": -98.59, "h_ring": -107.84, "h_gyro": -98.59, "h_imu": -98.89, "turn": null, "dets": []}
+{"t": 48.894, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.063, "y": 1.118, "h": -95.17, "h_ring": -103.62, "h_gyro": -95.17, "h_imu": -95.81, "turn": null, "dets": []}
+{"t": 48.999, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.062, "y": 1.11, "h": -96.56, "h_ring": -106.93, "h_gyro": -96.56, "h_imu": -96.56, "turn": null, "dets": []}
+{"t": 49.102, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.062, "y": 1.101, "h": -91.91, "h_ring": -103.26, "h_gyro": -91.91, "h_imu": -91.81, "turn": null, "dets": []}
+{"t": 49.203, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.062, "y": 1.093, "h": -88.32, "h_ring": -94.37, "h_gyro": -88.32, "h_imu": -91.81, "turn": null, "dets": []}
+{"t": 49.307, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.063, "y": 1.085, "h": -86.59, "h_ring": -89.43, "h_gyro": -86.59, "h_imu": -88.37, "turn": null, "dets": []}
+{"t": 49.411, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.064, "y": 1.077, "h": -83.18, "h_ring": -86.87, "h_gyro": -83.18, "h_imu": -83.45, "turn": null, "dets": []}
+{"t": 49.516, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.064, "y": 1.068, "h": -88.03, "h_ring": -95.0, "h_gyro": -88.03, "h_imu": -86.87, "turn": null, "dets": []}
+{"t": 49.62, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.065, "y": 1.06, "h": -82.35, "h_ring": -87.63, "h_gyro": -82.35, "h_imu": -81.62, "turn": null, "dets": []}
+{"t": 49.724, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.067, "y": 1.052, "h": -80.69, "h_ring": -84.64, "h_gyro": -80.69, "h_imu": -80.07, "turn": null, "dets": []}
+{"t": 49.829, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.068, "y": 1.044, "h": -79.97, "h_ring": -83.68, "h_gyro": -79.97, "h_imu": -79.48, "turn": null, "dets": []}
+{"t": 49.934, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.07, "y": 1.035, "h": -77.91, "h_ring": -80.67, "h_gyro": -77.91, "h_imu": -77.27, "turn": null, "dets": []}
+{"t": 50.037, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.072, "y": 1.027, "h": -73.53, "h_ring": -75.88, "h_gyro": -73.53, "h_imu": -73.79, "turn": null, "dets": []}
+{"t": 50.141, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.075, "y": 1.02, "h": -72.38, "h_ring": -72.85, "h_gyro": -72.38, "h_imu": -72.6, "turn": 46.5, "dets": [{"kind": "exit", "bearing_deg": 14.56, "range_m": 1.848, "confidence": 0.507}, {"kind": "exit", "bearing_deg": 12.91, "range_m": 6.158, "confidence": 0.356}], "events": [{"kind": "exit", "x": 1.0588187031004137, "y": 0.0, "bearing_deg": 14.56, "range_m": 1.848, "confidence": 0.177, "confirmed": false}]}
+{"t": 50.245, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.077, "y": 1.012, "h": -70.98, "h_ring": -70.27, "h_gyro": -70.98, "h_imu": -70.95, "turn": 56.0, "dets": [{"kind": "exit", "bearing_deg": 14.56, "range_m": 1.848, "confidence": 0.507}, {"kind": "exit", "bearing_deg": 12.91, "range_m": 6.158, "confidence": 0.356}]}
+{"t": 50.349, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.081, "y": 1.004, "h": -67.82, "h_ring": -62.47, "h_gyro": -67.82, "h_imu": -68.27, "turn": 65.0, "dets": []}
+{"t": 50.45, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.083, "y": 0.996, "h": -71.09, "h_ring": -71.65, "h_gyro": -71.09, "h_imu": -71.02, "turn": 66.9, "dets": []}
+{"t": 50.553, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.085, "y": 0.988, "h": -73.82, "h_ring": -81.95, "h_gyro": -73.82, "h_imu": -71.02, "turn": 67.0, "dets": []}
+{"t": 50.654, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.088, "y": 0.981, "h": -68.93, "h_ring": -74.74, "h_gyro": -68.93, "h_imu": -67.08, "turn": 67.0, "dets": []}
+{"t": 50.758, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.092, "y": 0.973, "h": -65.77, "h_ring": -66.82, "h_gyro": -65.77, "h_imu": -64.82, "turn": 67.0, "dets": []}
+{"t": 50.862, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.096, "y": 0.966, "h": -63.09, "h_ring": -63.53, "h_gyro": -63.09, "h_imu": -62.31, "turn": 67.0, "dets": []}
+{"t": 50.966, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.099, "y": 0.958, "h": -63.67, "h_ring": -72.65, "h_gyro": -63.67, "h_imu": -63.16, "turn": 67.0, "dets": []}
+{"t": 51.071, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.104, "y": 0.951, "h": -57.57, "h_ring": -63.51, "h_gyro": -57.57, "h_imu": -57.61, "turn": 67.0, "dets": []}
+{"t": 51.175, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.109, "y": 0.945, "h": -54.35, "h_ring": -57.81, "h_gyro": -54.35, "h_imu": -55.03, "turn": 67.0, "dets": []}
+{"t": 51.28, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.113, "y": 0.938, "h": -53.81, "h_ring": -54.17, "h_gyro": -53.81, "h_imu": -54.18, "turn": null, "dets": []}
+{"t": 51.384, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.119, "y": 0.931, "h": -53.25, "h_ring": -53.5, "h_gyro": -53.25, "h_imu": -54.18, "turn": null, "dets": []}
+{"t": 51.487, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.123, "y": 0.924, "h": -55.22, "h_ring": -64.33, "h_gyro": -55.22, "h_imu": -55.63, "turn": null, "dets": []}
+{"t": 51.59, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.128, "y": 0.918, "h": -51.54, "h_ring": -58.72, "h_gyro": -51.54, "h_imu": -51.89, "turn": null, "dets": []}
+{"t": 51.691, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.134, "y": 0.912, "h": -47.4, "h_ring": -51.08, "h_gyro": -47.4, "h_imu": -47.63, "turn": 42.4, "dets": [{"kind": "exit", "bearing_deg": 11.42, "range_m": 3.959, "confidence": 0.457}]}
+{"t": 51.792, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.14, "y": 0.906, "h": -42.85, "h_ring": -47.31, "h_gyro": -42.85, "h_imu": -43.75, "turn": 52.2, "dets": [{"kind": "exit", "bearing_deg": 11.42, "range_m": 3.959, "confidence": 0.457}]}
+{"t": 51.895, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.145, "y": 0.9, "h": -48.84, "h_ring": -57.87, "h_gyro": -48.84, "h_imu": -48.9, "turn": 52.6, "dets": [{"kind": "exit", "bearing_deg": 11.42, "range_m": 3.959, "confidence": 0.457}]}
+{"t": 51.999, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.151, "y": 0.894, "h": -44.22, "h_ring": -52.14, "h_gyro": -44.22, "h_imu": -43.69, "turn": -11.8, "dets": [{"kind": "exit", "bearing_deg": -6.38, "range_m": 1.848, "confidence": 0.654}]}
+{"t": 52.104, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.159, "y": 0.888, "h": -40.7, "h_ring": -47.6, "h_gyro": -40.7, "h_imu": -43.69, "turn": -25.8, "dets": [{"kind": "exit", "bearing_deg": -6.38, "range_m": 1.848, "confidence": 0.654}]}
+{"t": 52.208, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.167, "y": 0.881, "h": -36.22, "h_ring": -44.67, "h_gyro": -36.22, "h_imu": -37.94, "turn": 21.4, "dets": [{"kind": "exit", "bearing_deg": 4.64, "range_m": 1.911, "confidence": 0.476}]}
+{"t": 52.312, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.176, "y": 0.876, "h": -32.03, "h_ring": -44.28, "h_gyro": -32.03, "h_imu": -37.94, "turn": 19.5, "dets": [{"kind": "exit", "bearing_deg": 2.58, "range_m": 2.053, "confidence": 0.521}]}
+{"t": 52.414, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.185, "y": 0.871, "h": -28.83, "h_ring": -44.24, "h_gyro": -28.83, "h_imu": -37.94, "turn": -45.2, "dets": [{"kind": "exit", "bearing_deg": -12.61, "range_m": 1.54, "confidence": 0.581}]}
+{"t": 52.516, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.194, "y": 0.866, "h": -30.3, "h_ring": -46.97, "h_gyro": -30.3, "h_imu": -33.66, "turn": -14.4, "dets": []}
+{"t": 52.621, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.203, "y": 0.86, "h": -34.43, "h_ring": -54.0, "h_gyro": -34.43, "h_imu": -35.71, "turn": 50.2, "dets": []}
+{"t": 52.726, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.211, "y": 0.854, "h": -35.7, "h_ring": -58.35, "h_gyro": -35.7, "h_imu": -35.82, "turn": 62.5, "dets": []}
+{"t": 52.829, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.219, "y": 0.847, "h": -40.21, "h_ring": -61.0, "h_gyro": -40.21, "h_imu": -38.94, "turn": 62.9, "dets": [{"kind": "exit", "bearing_deg": 14.47, "range_m": 3.26, "confidence": 0.422}]}
+{"t": 52.931, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.227, "y": 0.841, "h": -38.52, "h_ring": -50.5, "h_gyro": -38.52, "h_imu": -37.39, "turn": 62.9, "dets": [{"kind": "exit", "bearing_deg": 14.47, "range_m": 3.26, "confidence": 0.422}]}
+{"t": 53.035, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.235, "y": 0.834, "h": -38.51, "h_ring": -40.82, "h_gyro": -38.51, "h_imu": -37.48, "turn": 73.6, "dets": []}
+{"t": 53.139, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.243, "y": 0.828, "h": -36.92, "h_ring": -32.56, "h_gyro": -36.92, "h_imu": -36.29, "turn": 155.1, "dets": [{"kind": "exit", "bearing_deg": 24.19, "range_m": 1.008, "confidence": 0.78}]}
+{"t": 53.241, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.252, "y": 0.823, "h": -32.87, "h_ring": -23.81, "h_gyro": -32.87, "h_imu": -33.0, "turn": 185.2, "dets": [{"kind": "exit", "bearing_deg": 26.8, "range_m": 1.386, "confidence": 0.481}]}
+{"t": 53.347, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.259, "y": 0.818, "h": -28.53, "h_ring": -17.1, "h_gyro": -28.53, "h_imu": -28.56, "turn": 188.3, "dets": [{"kind": "exit", "bearing_deg": 26.8, "range_m": 1.386, "confidence": 0.481}]}
+{"t": 53.449, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.267, "y": 0.815, "h": -25.19, "h_ring": -10.18, "h_gyro": -25.19, "h_imu": -28.56, "turn": 215.9, "dets": []}
+{"t": 53.55, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.274, "y": 0.812, "h": -22.57, "h_ring": -7.35, "h_gyro": -22.57, "h_imu": -28.56, "turn": 168.2, "dets": []}
+{"t": 53.654, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.282, "y": 0.809, "h": -20.39, "h_ring": 30.46, "h_gyro": -20.39, "h_imu": -28.56, "turn": 157.4, "dets": []}
+{"t": 53.759, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.29, "y": 0.805, "h": -25.11, "h_ring": -23.68, "h_gyro": -25.11, "h_imu": -29.75, "turn": 6.8, "dets": [{"kind": "exit", "bearing_deg": -4.13, "range_m": 2.309, "confidence": 0.524}], "events": [{"kind": "exit", "x": 2.3045486146447045, "y": 0.0, "bearing_deg": -4.13, "range_m": 2.309, "confidence": 0.183, "confirmed": false}]}
+{"t": 53.862, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.297, "y": 0.801, "h": -29.1, "h_ring": -33.52, "h_gyro": -29.1, "h_imu": -31.0, "turn": -22.6, "dets": [{"kind": "exit", "bearing_deg": -4.13, "range_m": 2.309, "confidence": 0.524}]}
+{"t": 53.967, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.304, "y": 0.798, "h": -26.96, "h_ring": -26.03, "h_gyro": -26.96, "h_imu": -27.45, "turn": -41.0, "dets": [{"kind": "exit", "bearing_deg": -9.63, "range_m": 1.63, "confidence": 0.686}]}
+{"t": 54.072, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.312, "y": 0.794, "h": -25.09, "h_ring": -18.91, "h_gyro": -25.09, "h_imu": -27.45, "turn": -24.1, "dets": [{"kind": "exit", "bearing_deg": -4.54, "range_m": 1.979, "confidence": 0.74}]}
+{"t": 54.175, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.319, "y": 0.79, "h": -27.54, "h_ring": -29.1, "h_gyro": -27.54, "h_imu": -28.14, "turn": -19.4, "dets": [{"kind": "exit", "bearing_deg": -4.54, "range_m": 1.979, "confidence": 0.74}]}
+{"t": 54.28, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.327, "y": 0.786, "h": -29.09, "h_ring": -33.84, "h_gyro": -29.09, "h_imu": -28.59, "turn": -19.2, "dets": [{"kind": "exit", "bearing_deg": -4.54, "range_m": 1.979, "confidence": 0.74}]}
+{"t": 54.381, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.334, "y": 0.782, "h": -30.0, "h_ring": -34.5, "h_gyro": -30.0, "h_imu": -28.91, "turn": -19.2, "dets": [{"kind": "exit", "bearing_deg": -4.54, "range_m": 1.979, "confidence": 0.74}]}
+{"t": 54.483, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.341, "y": 0.778, "h": -27.49, "h_ring": -26.11, "h_gyro": -27.49, "h_imu": -26.72, "turn": -22.7, "dets": [{"kind": "exit", "bearing_deg": -4.95, "range_m": 2.309, "confidence": 0.49}]}
+{"t": 54.587, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.35, "y": 0.774, "h": -27.68, "h_ring": -31.24, "h_gyro": -27.68, "h_imu": -26.63, "turn": 10.5, "dets": []}
+{"t": 54.691, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.36, "y": 0.769, "h": -25.75, "h_ring": -23.87, "h_gyro": -25.75, "h_imu": -24.69, "turn": 18.1, "dets": []}
+{"t": 54.791, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.369, "y": 0.765, "h": -24.62, "h_ring": -16.5, "h_gyro": -24.62, "h_imu": -24.69, "turn": 22.1, "dets": [{"kind": "exit", "bearing_deg": 6.38, "range_m": 1.732, "confidence": 0.489}]}
+{"t": 54.896, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.378, "y": 0.761, "h": -23.68, "h_ring": -9.22, "h_gyro": -23.68, "h_imu": -24.69, "turn": 93.3, "dets": [{"kind": "exit", "bearing_deg": 20.02, "range_m": 1.026, "confidence": 0.829}]}
+{"t": 54.999, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.387, "y": 0.756, "h": -26.27, "h_ring": -25.43, "h_gyro": -26.27, "h_imu": -27.07, "turn": 108.0, "dets": [{"kind": "exit", "bearing_deg": 20.02, "range_m": 1.026, "confidence": 0.829}]}
+{"t": 55.103, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.396, "y": 0.751, "h": -30.52, "h_ring": -33.68, "h_gyro": -30.52, "h_imu": -30.22, "turn": 108.4, "dets": [{"kind": "exit", "bearing_deg": 20.02, "range_m": 1.026, "confidence": 0.829}]}
+{"t": 55.207, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.405, "y": 0.745, "h": -30.67, "h_ring": -33.33, "h_gyro": -30.67, "h_imu": -29.97, "turn": 64.3, "dets": []}
+{"t": 55.312, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.414, "y": 0.74, "h": -29.76, "h_ring": -26.12, "h_gyro": -29.76, "h_imu": -28.92, "turn": 55.5, "dets": []}
+{"t": 55.416, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.423, "y": 0.735, "h": -30.99, "h_ring": -32.37, "h_gyro": -30.99, "h_imu": -29.83, "turn": 55.3, "dets": []}
+{"t": 55.519, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.432, "y": 0.73, "h": -28.17, "h_ring": -25.71, "h_gyro": -28.17, "h_imu": -27.28, "turn": 55.3, "dets": []}
+{"t": 55.622, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.441, "y": 0.725, "h": -28.85, "h_ring": -31.56, "h_gyro": -28.85, "h_imu": -27.9, "turn": 55.3, "dets": []}
+{"t": 55.726, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.451, "y": 0.721, "h": -23.18, "h_ring": -22.7, "h_gyro": -23.18, "h_imu": -22.65, "turn": 55.3, "dets": []}
+{"t": 55.83, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.459, "y": 0.718, "h": -22.18, "h_ring": -12.68, "h_gyro": -22.18, "h_imu": -21.86, "turn": 55.3, "dets": []}
+{"t": 55.935, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.467, "y": 0.715, "h": -21.5, "h_ring": -6.09, "h_gyro": -21.5, "h_imu": -21.86, "turn": 55.3, "dets": []}
+{"t": 56.039, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.474, "y": 0.712, "h": -20.96, "h_ring": -2.37, "h_gyro": -20.96, "h_imu": -21.86, "turn": 55.3, "dets": []}
+{"t": 56.142, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.482, "y": 0.709, "h": -20.54, "h_ring": 20.39, "h_gyro": -20.54, "h_imu": -21.86, "turn": null, "dets": []}
+{"t": 56.246, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.49, "y": 0.706, "h": -22.04, "h_ring": -18.75, "h_gyro": -22.04, "h_imu": -22.99, "turn": null, "dets": []}
+{"t": 56.349, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.497, "y": 0.703, "h": -20.16, "h_ring": -14.57, "h_gyro": -20.16, "h_imu": -20.91, "turn": null, "dets": []}
+{"t": 56.453, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.505, "y": 0.7, "h": -18.55, "h_ring": -5.39, "h_gyro": -18.55, "h_imu": -18.76, "turn": null, "dets": []}
+{"t": 56.558, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.513, "y": 0.697, "h": -20.09, "h_ring": -14.76, "h_gyro": -20.09, "h_imu": -19.81, "turn": null, "dets": []}
+{"t": 56.663, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.521, "y": 0.694, "h": -21.4, "h_ring": -26.32, "h_gyro": -21.4, "h_imu": -19.81, "turn": null, "dets": []}
+{"t": 56.767, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.529, "y": 0.691, "h": -20.81, "h_ring": -25.34, "h_gyro": -20.81, "h_imu": -19.6, "turn": null, "dets": []}
+{"t": 56.872, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.537, "y": 0.689, "h": -19.2, "h_ring": -15.25, "h_gyro": -19.2, "h_imu": -18.35, "turn": null, "dets": []}
+{"t": 56.975, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.545, "y": 0.686, "h": -17.91, "h_ring": -3.64, "h_gyro": -17.91, "h_imu": -17.3, "turn": null, "dets": []}
+{"t": 57.077, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.552, "y": 0.684, "h": -15.37, "h_ring": 4.32, "h_gyro": -15.37, "h_imu": -14.96, "turn": null, "dets": []}
+{"t": 57.18, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.561, "y": 0.682, "h": -14.73, "h_ring": 3.64, "h_gyro": -14.73, "h_imu": -14.41, "turn": null, "dets": []}
+{"t": 57.283, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.568, "y": 0.679, "h": -16.83, "h_ring": -9.25, "h_gyro": -16.83, "h_imu": -16.46, "turn": null, "dets": []}
+{"t": 57.388, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.576, "y": 0.677, "h": -18.66, "h_ring": -17.07, "h_gyro": -18.66, "h_imu": -16.46, "turn": null, "dets": []}
+{"t": 57.491, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.584, "y": 0.675, "h": -14.34, "h_ring": -6.13, "h_gyro": -14.34, "h_imu": -13.21, "turn": null, "dets": []}
+{"t": 57.596, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.593, "y": 0.673, "h": -11.89, "h_ring": 3.97, "h_gyro": -11.89, "h_imu": -11.54, "turn": null, "dets": []}
+{"t": 57.699, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.601, "y": 0.672, "h": -8.15, "h_ring": 12.19, "h_gyro": -8.15, "h_imu": -8.28, "turn": null, "dets": []}
+{"t": 57.804, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.609, "y": 0.67, "h": -10.93, "h_ring": -1.0, "h_gyro": -10.93, "h_imu": -10.83, "turn": null, "dets": []}
+{"t": 57.91, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.617, "y": 0.669, "h": -11.57, "h_ring": -7.75, "h_gyro": -11.57, "h_imu": -11.48, "turn": null, "dets": []}
+{"t": 58.015, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.625, "y": 0.667, "h": -9.91, "h_ring": 1.38, "h_gyro": -9.91, "h_imu": -9.77, "turn": null, "dets": []}
+{"t": 58.119, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.634, "y": 0.666, "h": -5.95, "h_ring": 10.5, "h_gyro": -5.95, "h_imu": -6.12, "turn": null, "dets": []}
+{"t": 58.224, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.642, "y": 0.666, "h": -2.75, "h_ring": 15.62, "h_gyro": -2.75, "h_imu": -6.12, "turn": null, "dets": []}
+{"t": 58.328, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.65, "y": 0.665, "h": -7.02, "h_ring": 1.84, "h_gyro": -7.02, "h_imu": -9.11, "turn": null, "dets": []}
+{"t": 58.433, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.659, "y": 0.664, "h": -7.38, "h_ring": 2.41, "h_gyro": -7.38, "h_imu": -8.46, "turn": null, "dets": []}
+{"t": 58.534, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.667, "y": 0.663, "h": -4.63, "h_ring": 8.73, "h_gyro": -4.63, "h_imu": -5.12, "turn": null, "dets": []}
+{"t": 58.636, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.675, "y": 0.663, "h": -3.96, "h_ring": 15.02, "h_gyro": -3.96, "h_imu": -4.07, "turn": null, "dets": []}
+{"t": 58.737, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.683, "y": 0.662, "h": -3.38, "h_ring": 19.42, "h_gyro": -3.38, "h_imu": -4.07, "turn": null, "dets": []}
+{"t": 58.841, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.691, "y": 0.662, "h": 0.0, "h_ring": 25.95, "h_gyro": 0.0, "h_imu": 0.87, "turn": null, "dets": []}
+{"t": 58.945, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.7, "y": 0.662, "h": 1.96, "h_ring": 28.87, "h_gyro": 1.96, "h_imu": 2.26, "turn": null, "dets": []}
+{"t": 59.05, "state": "search", "gait": "wkL", "sent": "wkL", "x": 0.708, "y": 0.663, "h": 6.85, "h_ring": 32.04, "h_gyro": 6.85, "h_imu": 6.14, "turn": null, "dets": []}
+{"t": 59.153, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.716, "y": 0.665, "h": 9.32, "h_ring": 34.28, "h_gyro": 9.32, "h_imu": 8.53, "turn": null, "dets": []}
+{"t": 59.257, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.724, "y": 0.666, "h": 11.57, "h_ring": 34.53, "h_gyro": 11.57, "h_imu": 8.53, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 27.46, "range_m": 1.732, "confidence": 0.327}, {"kind": "exit", "bearing_deg": 28.98, "range_m": 4.264, "confidence": 0.176}]}
+{"t": 59.362, "state": "turn", "gait": "wkL", "sent": "wkL", "x": 0.732, "y": 0.669, "h": 17.34, "h_ring": 38.94, "h_gyro": 17.34, "h_imu": 16.44, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 27.46, "range_m": 1.732, "confidence": 0.327}, {"kind": "exit", "bearing_deg": 28.98, "range_m": 4.264, "confidence": 0.176}]}
+{"t": 59.466, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.74, "y": 0.673, "h": 27.12, "h_ring": 41.15, "h_gyro": 27.12, "h_imu": 26.29, "turn": 169.9, "dets": [{"kind": "exit", "bearing_deg": 27.46, "range_m": 3.464, "confidence": 0.468}, {"kind": "exit", "bearing_deg": 28.43, "range_m": 2.771, "confidence": 0.236}], "events": [{"kind": "exit", "x": 2.74717918804395, "y": 3.0, "bearing_deg": 27.46, "range_m": 3.464, "confidence": 0.164, "confirmed": false}]}
+{"t": 59.571, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.746, "y": 0.678, "h": 37.64, "h_ring": 44.64, "h_gyro": 37.64, "h_imu": 36.94, "turn": 182.3, "dets": []}
+{"t": 59.675, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.752, "y": 0.683, "h": 42.95, "h_ring": 48.52, "h_gyro": 42.95, "h_imu": 42.68, "turn": 180.1, "dets": []}
+{"t": 59.778, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.757, "y": 0.69, "h": 54.16, "h_ring": 53.64, "h_gyro": 54.16, "h_imu": 53.93, "turn": 180.0, "dets": []}
+{"t": 59.882, "state": "approach", "gait": "wkL", "sent": "wkL", "x": 0.761, "y": 0.698, "h": 65.17, "h_ring": 58.0, "h_gyro": 65.17, "h_imu": 63.12, "turn": 188.6, "dets": []}
+{"t": 59.986, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.764, "y": 0.705, "h": 69.22, "h_ring": 64.16, "h_gyro": 69.22, "h_imu": 68.37, "turn": -9.3, "dets": [{"kind": "exit", "bearing_deg": -10.93, "range_m": 2.917, "confidence": 0.293}]}
+{"t": 60.089, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.766, "y": 0.715, "h": 76.56, "h_ring": 70.22, "h_gyro": 76.56, "h_imu": 76.32, "turn": -48.0, "dets": [{"kind": "exit", "bearing_deg": -10.93, "range_m": 2.917, "confidence": 0.293}]}
+{"t": 60.193, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.767, "y": 0.726, "h": 82.49, "h_ring": 71.84, "h_gyro": 82.49, "h_imu": 76.32, "turn": -181.5, "dets": [{"kind": "exit", "bearing_deg": -27.38, "range_m": 1.68, "confidence": 0.41}]}
+{"t": 60.293, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.768, "y": 0.736, "h": 87.02, "h_ring": 72.65, "h_gyro": 87.02, "h_imu": 76.32, "turn": -206.9, "dets": [{"kind": "exit", "bearing_deg": -27.38, "range_m": 1.68, "confidence": 0.41}]}
+{"t": 60.397, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.768, "y": 0.746, "h": 90.77, "h_ring": 84.9, "h_gyro": 90.77, "h_imu": 76.32, "turn": -207.5, "dets": [{"kind": "exit", "bearing_deg": -27.38, "range_m": 1.68, "confidence": 0.41}]}
+{"t": 60.502, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.768, "y": 0.757, "h": 89.22, "h_ring": 79.69, "h_gyro": 89.22, "h_imu": 85.02, "turn": -217.7, "dets": [{"kind": "exit", "bearing_deg": -27.7, "range_m": 1.911, "confidence": 0.458}]}
+{"t": 60.603, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.769, "y": 0.767, "h": 83.52, "h_ring": 69.84, "h_gyro": 83.52, "h_imu": 82.61, "turn": -80.2, "dets": []}
+{"t": 60.708, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.77, "y": 0.777, "h": 82.75, "h_ring": 66.16, "h_gyro": 82.75, "h_imu": 83.16, "turn": -52.8, "dets": []}
+{"t": 60.813, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.772, "y": 0.787, "h": 79.98, "h_ring": 63.3, "h_gyro": 79.98, "h_imu": 81.54, "turn": -71.5, "dets": [{"kind": "exit", "bearing_deg": -14.95, "range_m": 2.309, "confidence": 0.509}]}
+{"t": 60.918, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.774, "y": 0.798, "h": 79.8, "h_ring": 61.77, "h_gyro": 79.8, "h_imu": 81.49, "turn": -37.6, "dets": [{"kind": "exit", "bearing_deg": -6.99, "range_m": 0.815, "confidence": 0.779}]}
+{"t": 61.02, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.776, "y": 0.808, "h": 79.9, "h_ring": 60.88, "h_gyro": 79.9, "h_imu": 81.54, "turn": -29.5, "dets": [{"kind": "exit", "bearing_deg": -6.99, "range_m": 0.815, "confidence": 0.779}]}
+{"t": 61.125, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.777, "y": 0.818, "h": 82.63, "h_ring": 71.59, "h_gyro": 82.63, "h_imu": 83.63, "turn": -29.2, "dets": [{"kind": "exit", "bearing_deg": -6.99, "range_m": 0.815, "confidence": 0.779}]}
+{"t": 61.23, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.779, "y": 0.829, "h": 82.76, "h_ring": 73.47, "h_gyro": 82.76, "h_imu": 83.81, "turn": -18.4, "dets": [{"kind": "exit", "bearing_deg": -2.89, "range_m": 0.77, "confidence": 0.848}, {"kind": "exit", "bearing_deg": -5.15, "range_m": 3.959, "confidence": 0.377}]}
+{"t": 61.331, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.78, "y": 0.839, "h": 83.32, "h_ring": 74.63, "h_gyro": 83.32, "h_imu": 84.36, "turn": 6.1, "dets": [{"kind": "exit", "bearing_deg": 4.95, "range_m": 0.711, "confidence": 0.855}, {"kind": "exit", "bearing_deg": 0.41, "range_m": 1.979, "confidence": 0.381}]}
+{"t": 61.436, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.781, "y": 0.849, "h": 83.41, "h_ring": 74.91, "h_gyro": 83.41, "h_imu": 84.36, "turn": 11.8, "dets": [{"kind": "exit", "bearing_deg": 4.95, "range_m": 0.711, "confidence": 0.855}, {"kind": "exit", "bearing_deg": 0.41, "range_m": 1.979, "confidence": 0.381}]}
+{"t": 61.541, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.782, "y": 0.86, "h": 83.52, "h_ring": 74.27, "h_gyro": 83.52, "h_imu": 84.47, "turn": 22.3, "dets": [{"kind": "exit", "bearing_deg": 6.18, "range_m": 0.602, "confidence": 0.798}]}
+{"t": 61.643, "state": "approach", "gait": "wkF", "sent": "wkF", "x": 0.783, "y": 0.87, "h": 82.6, "h_ring": 69.17, "h_gyro": 82.6, "h_imu": 83.52, "turn": 24.4, "dets": [{"kind": "exit", "bearing_deg": 6.18, "range_m": 0.602, "confidence": 0.798}]}
+{"t": 61.748, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.785, "y": 0.88, "h": 82.77, "h_ring": 72.52, "h_gyro": 82.77, "h_imu": 83.57, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 6.18, "range_m": 0.602, "confidence": 0.798}], "events": [{"kind": "exit", "x": 0.8978708054480126, "y": 1.5310119176365422, "bearing_deg": 1.96, "range_m": 0.77, "confidence": 0.919, "confirmed": true}]}
+{"t": 61.849, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.784, "y": 0.874, "h": 83.35, "h_ring": 74.69, "h_gyro": 83.35, "h_imu": 83.95, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -3.2, "range_m": 0.88, "confidence": 0.737}, {"kind": "exit", "bearing_deg": -0.1, "range_m": 0.853, "confidence": 0.578}]}
+{"t": 61.95, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.783, "y": 0.868, "h": 83.6, "h_ring": 75.05, "h_gyro": 83.6, "h_imu": 83.95, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -4.85, "range_m": 0.88, "confidence": 0.703}]}
+{"t": 62.054, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.783, "y": 0.862, "h": 83.81, "h_ring": 74.97, "h_gyro": 83.81, "h_imu": 83.95, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -4.85, "range_m": 0.88, "confidence": 0.703}]}
+{"t": 62.158, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.782, "y": 0.856, "h": 84.21, "h_ring": 75.44, "h_gyro": 84.21, "h_imu": 84.8, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -5.77, "range_m": 0.99, "confidence": 0.862}, {"kind": "exit", "bearing_deg": -9.12, "range_m": 1.788, "confidence": 0.389}]}
+{"t": 62.261, "state": "backoff", "gait": "bkF", "sent": "bkF", "x": 0.782, "y": 0.849, "h": 84.87, "h_ring": 76.46, "h_gyro": 84.87, "h_imu": 85.35, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -5.77, "range_m": 0.99, "confidence": 0.862}, {"kind": "exit", "bearing_deg": -9.12, "range_m": 1.788, "confidence": 0.389}]}
+{"t": 62.362, "state": "wait", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 85.23, "h_ring": 76.58, "h_gyro": 85.23, "h_imu": 85.35, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -4.02, "range_m": 0.972, "confidence": 0.898}, {"kind": "exit", "bearing_deg": -4.85, "range_m": 1.179, "confidence": 0.482}]}
+{"t": 62.466, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 89.17, "h_ring": 80.36, "h_gyro": 89.17, "h_imu": 89.2, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -4.02, "range_m": 0.972, "confidence": 0.898}, {"kind": "exit", "bearing_deg": -4.85, "range_m": 1.179, "confidence": 0.482}]}
+{"t": 62.569, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 92.24, "h_ring": 80.47, "h_gyro": 92.24, "h_imu": 89.2, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 1.24, "range_m": 0.99, "confidence": 0.796}]}
+{"t": 62.669, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 94.63, "h_ring": 80.41, "h_gyro": 94.63, "h_imu": 89.2, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -3.1, "range_m": 0.956, "confidence": 0.838}]}
+{"t": 62.773, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 96.6, "h_ring": 89.61, "h_gyro": 96.6, "h_imu": 89.2, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -3.1, "range_m": 0.956, "confidence": 0.838}]}
+{"t": 62.877, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 98.17, "h_ring": 99.29, "h_gyro": 98.17, "h_imu": 89.2, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -5.77, "range_m": 0.99, "confidence": 0.9}]}
+{"t": 62.979, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 97.24, "h_ring": 95.66, "h_gyro": 97.24, "h_imu": 94.65, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -7.4, "range_m": 0.866, "confidence": 0.86}]}
+{"t": 63.083, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 96.25, "h_ring": 85.46, "h_gyro": 96.25, "h_imu": 95.1, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -7.4, "range_m": 0.866, "confidence": 0.86}]}
+{"t": 63.187, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 95.6, "h_ring": 75.65, "h_gyro": 95.6, "h_imu": 95.29, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -6.59, "range_m": 0.866, "confidence": 0.706}]}
+{"t": 63.291, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 95.01, "h_ring": 70.73, "h_gyro": 95.01, "h_imu": 95.24, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -6.59, "range_m": 0.866, "confidence": 0.706}]}
+{"t": 63.393, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 94.79, "h_ring": 77.18, "h_gyro": 94.79, "h_imu": 95.28, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -6.59, "range_m": 0.866, "confidence": 0.706}]}
+{"t": 63.497, "state": "go", "gait": "up", "sent": "up", "x": 0.781, "y": 0.843, "h": 94.71, "h_ring": 82.28, "h_gyro": 94.71, "h_imu": 95.33, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -9.22, "range_m": 0.956, "confidence": 0.678}, {"kind": "exit", "bearing_deg": -6.69, "range_m": 0.88, "confidence": 0.601}]}
+{"t": 63.602, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.781, "y": 0.843, "h": 94.62, "h_ring": 84.21, "h_gyro": 94.62, "h_imu": 95.28, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -5.15, "range_m": 1.155, "confidence": 0.706}]}
+{"t": 63.707, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.78, "y": 0.852, "h": 94.7, "h_ring": 85.12, "h_gyro": 94.7, "h_imu": 95.33, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -6.69, "range_m": 0.88, "confidence": 0.675}, {"kind": "exit", "bearing_deg": -9.32, "range_m": 0.939, "confidence": 0.645}]}
+{"t": 63.808, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.78, "y": 0.86, "h": 94.55, "h_ring": 85.02, "h_gyro": 94.55, "h_imu": 95.33, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -6.69, "range_m": 0.88, "confidence": 0.675}, {"kind": "exit", "bearing_deg": -9.32, "range_m": 0.939, "confidence": 0.645}]}
+{"t": 63.912, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.779, "y": 0.868, "h": 94.42, "h_ring": 84.74, "h_gyro": 94.42, "h_imu": 95.33, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -8.82, "range_m": 1.026, "confidence": 0.671}, {"kind": "exit", "bearing_deg": -6.69, "range_m": 0.88, "confidence": 0.574}]}
+{"t": 64.015, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.778, "y": 0.876, "h": 94.33, "h_ring": 79.97, "h_gyro": 94.33, "h_imu": 95.33, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -8.82, "range_m": 1.026, "confidence": 0.671}, {"kind": "exit", "bearing_deg": -6.69, "range_m": 0.88, "confidence": 0.574}]}
+{"t": 64.12, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.778, "y": 0.885, "h": 95.42, "h_ring": 95.51, "h_gyro": 95.42, "h_imu": 96.68, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -8.82, "range_m": 1.026, "confidence": 0.671}, {"kind": "exit", "bearing_deg": -6.69, "range_m": 0.88, "confidence": 0.574}]}
+{"t": 64.225, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.777, "y": 0.893, "h": 97.56, "h_ring": 101.55, "h_gyro": 97.56, "h_imu": 98.06, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 12.91, "range_m": 0.909, "confidence": 0.757}]}
+{"t": 64.329, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.775, "y": 0.901, "h": 98.87, "h_ring": 104.85, "h_gyro": 98.87, "h_imu": 99.21, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 12.91, "range_m": 0.909, "confidence": 0.757}]}
+{"t": 64.432, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.775, "y": 0.909, "h": 94.83, "h_ring": 89.45, "h_gyro": 94.83, "h_imu": 95.25, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 25.3, "range_m": 0.956, "confidence": 0.459}, {"kind": "exit", "bearing_deg": 17.71, "range_m": 3.695, "confidence": 0.309}]}
+{"t": 64.536, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 0.918, "h": 92.23, "h_ring": 75.23, "h_gyro": 92.23, "h_imu": 92.71, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 25.3, "range_m": 0.956, "confidence": 0.459}, {"kind": "exit", "bearing_deg": 17.71, "range_m": 3.695, "confidence": 0.309}]}
+{"t": 64.638, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 0.926, "h": 91.52, "h_ring": 67.69, "h_gyro": 91.52, "h_imu": 91.85, "turn": null, "dets": []}
+{"t": 64.741, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 0.934, "h": 90.82, "h_ring": 65.82, "h_gyro": 90.82, "h_imu": 91.85, "turn": null, "dets": []}
+{"t": 64.846, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 0.943, "h": 91.62, "h_ring": 75.84, "h_gyro": 91.62, "h_imu": 92.2, "turn": null, "dets": []}
+{"t": 64.951, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 86.94, "h_ring": 71.99, "h_gyro": 86.94, "h_imu": 87.55, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 24.71, "range_m": 0.853, "confidence": 0.447}]}
+{"t": 65.054, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 83.84, "h_ring": 66.03, "h_gyro": 83.84, "h_imu": 84.3, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 28.74, "range_m": 3.464, "confidence": 0.235}]}
+{"t": 65.157, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 81.22, "h_ring": 64.85, "h_gyro": 81.22, "h_imu": 84.3, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 28.74, "range_m": 3.464, "confidence": 0.235}]}
+{"t": 65.261, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 79.14, "h_ring": 64.07, "h_gyro": 79.14, "h_imu": 84.3, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 26.97, "range_m": 1.459, "confidence": 0.479}]}
+{"t": 65.365, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 77.47, "h_ring": 41.49, "h_gyro": 77.47, "h_imu": 84.3, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 26.97, "range_m": 1.459, "confidence": 0.479}]}
+{"t": 65.469, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 76.16, "h_ring": 41.49, "h_gyro": 76.16, "h_imu": 84.3, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 20.02, "range_m": 1.026, "confidence": 0.806}]}
+{"t": 65.57, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 81.55, "h_ring": 83.71, "h_gyro": 81.55, "h_imu": 87.25, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 18.36, "range_m": 0.866, "confidence": 0.809}]}
+{"t": 65.675, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 85.01, "h_ring": 84.4, "h_gyro": 85.01, "h_imu": 87.7, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 18.36, "range_m": 0.866, "confidence": 0.809}]}
+{"t": 65.777, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 86.91, "h_ring": 81.2, "h_gyro": 86.91, "h_imu": 87.79, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 18.36, "range_m": 0.866, "confidence": 0.809}]}
+{"t": 65.882, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 87.95, "h_ring": 79.85, "h_gyro": 87.95, "h_imu": 87.78, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 18.36, "range_m": 0.866, "confidence": 0.809}]}
+{"t": 65.987, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 88.5, "h_ring": 79.53, "h_gyro": 88.5, "h_imu": 87.76, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 16.1, "range_m": 0.866, "confidence": 0.815}]}
+{"t": 66.092, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 88.83, "h_ring": 79.53, "h_gyro": 88.83, "h_imu": 87.81, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 14.27, "range_m": 0.596, "confidence": 0.79}]}
+{"t": 66.199, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 89.03, "h_ring": 79.6, "h_gyro": 89.03, "h_imu": 87.92, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 14.27, "range_m": 0.596, "confidence": 0.79}]}
+{"t": 66.303, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 88.99, "h_ring": 78.38, "h_gyro": 88.99, "h_imu": 87.91, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 11.62, "range_m": 0.577, "confidence": 0.778}]}
+{"t": 66.408, "state": "stop", "gait": "up", "sent": "up", "x": 0.774, "y": 0.951, "h": 88.96, "h_ring": 78.31, "h_gyro": 88.96, "h_imu": 87.96, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 11.62, "range_m": 0.577, "confidence": 0.778}]}
+{"t": 66.512, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 0.951, "h": 88.83, "h_ring": 78.5, "h_gyro": 88.83, "h_imu": 87.94, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 11.62, "range_m": 0.577, "confidence": 0.778}]}
+{"t": 66.616, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 0.959, "h": 88.83, "h_ring": 78.94, "h_gyro": 88.83, "h_imu": 88.03, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -1.76, "range_m": 1.421, "confidence": 0.88}, {"kind": "exit", "bearing_deg": 5.77, "range_m": 2.309, "confidence": 0.497}]}
+{"t": 66.719, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.774, "y": 0.967, "h": 89.09, "h_ring": 78.91, "h_gyro": 89.09, "h_imu": 88.03, "turn": null, "dets": [{"kind": "exit", "bearing_deg": -1.76, "range_m": 1.421, "confidence": 0.88}, {"kind": "exit", "bearing_deg": 5.77, "range_m": 2.309, "confidence": 0.497}]}
+{"t": 66.823, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.775, "y": 0.976, "h": 89.3, "h_ring": 78.62, "h_gyro": 89.3, "h_imu": 88.03, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 0.41, "range_m": 0.815, "confidence": 0.79}]}
+{"t": 66.926, "state": "go", "gait": "wkR", "sent": "wkR", "x": 0.775, "y": 0.984, "h": 88.93, "h_ring": 78.07, "h_gyro": 88.93, "h_imu": 87.97, "turn": null, "dets": [{"kind": "exit", "bearing_deg": 0.41, "range_m": 0.815, "confidence": 0.79}]}

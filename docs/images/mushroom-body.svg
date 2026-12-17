@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 584" width="1200" height="584"><defs><marker id="a8a8a8a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="ad99a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d99a00"/></marker></defs><rect width="1200" height="584" fill="#ffffff"/><text x="32" y="44" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start">The memory: a spiking model of the fly&#x27;s mushroom body</text>
+<text x="32" y="70" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">6,479 neurons and 83,642 connections from FlyWire. Only the orange connections ever change.</text>
+<rect x="24" y="190" width="200" height="150" rx="10" fill="#f1f1f1" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="40" y="218" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Pattern in</text>
+<text x="40" y="240" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">2 electrodes per pattern</text>
+<text x="40" y="260" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">40 pulses a second</text>
+<text x="40" y="280" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">for a quarter second</text>
+<rect x="330" y="130" width="260" height="270" rx="10" fill="#e8f2fe" stroke="#257de0" stroke-width="1.5"/>
+<text x="346" y="158" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Kenyon cells (KC)</text>
+<text x="346" y="180" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">5,177 neurons</text>
+<text x="346" y="200" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start"></text>
+<text x="346" y="220" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">each pattern wakes a small,</text>
+<text x="346" y="240" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">mostly different group,</text>
+<text x="346" y="260" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">the way a smell does</text>
+<rect x="800" y="190" width="260" height="150" rx="10" fill="#e8f2fe" stroke="#257de0" stroke-width="1.5"/>
+<text x="816" y="218" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Output neurons (MBON)</text>
+<text x="816" y="240" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">add up what reaches them:</text>
+<text x="816" y="260" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">this is the response</text>
+<text x="816" y="280" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">we read out</text>
+<rect x="800" y="440" width="260" height="120" rx="10" fill="#fdeadf" stroke="#f47230" stroke-width="1.5"/>
+<text x="816" y="468" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Dopamine neurons</text>
+<text x="816" y="490" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">PAM12, PAM13, PAM14</text>
+<text x="816" y="510" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">fire when a trial was safe</text>
+<path d="M224,265 L328,265" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M590,190 L798,225" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<path d="M590,240 L798,250" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<path d="M590,290 L798,275" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<path d="M590,340 L798,300" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<text x="694" y="160" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#191919" text-anchor="middle">21,438 plastic connections</text>
+<text x="694" y="182" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="middle">KC to MBON</text>
+<path d="M930,440 L930,342" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<text x="942" y="396" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="start">dopamine, through real fly connections</text>
+<text x="330" y="452" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">The learning rule</text>
+<text x="330" y="478" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">If a Kenyon cell was just active when dopamine</text>
+<text x="330" y="500" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">arrives, its connection to that output neuron</text>
+<text x="330" y="522" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">gets weaker. No dopamine, almost no change.</text>
+<path d="M1060,265 L1110,265" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<text x="1116" y="254" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">response</text>
+<text x="1116" y="273" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">before and</text>
+<text x="1116" y="292" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">after</text></svg>

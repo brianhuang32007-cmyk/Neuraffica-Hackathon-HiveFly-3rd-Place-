@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflex Studio</title>
+<style>
+:root{
+  --bg:#f6f5f1; --panel:#ffffff; --ink:#16181d; --muted:#5b6170; --line:#d9d7d0;
+  --left:#0072B2; --right:#E69F00; --catch:#009E73; --fa:#D55E00; --thr:#CC79A7;
+  --harm:#009E73; --threat:#D55E00; --robot:#1b2a41;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.4}
+main{max-width:1440px;margin:0 auto;padding:20px 24px 48px}
+header h1{font-size:34px;margin:0;letter-spacing:-0.5px}
+header p{margin:4px 0 0;color:var(--muted);font-size:18px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px;
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+button,select{font:inherit;font-size:16px;padding:7px 14px;border-radius:7px;border:1px solid #b9b6ad;
+  background:#fff;color:var(--ink);cursor:pointer}
+button.primary{background:var(--ink);color:#fff;border-color:var(--ink);min-width:96px}
+label.ctl{display:flex;gap:6px;align-items:center;color:var(--muted)}
+input[type=range]{width:220px}
+#epinfo{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--muted)}
+.caption{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin:6px 2px 12px}
+.caption .pname{font-size:24px;font-weight:700}
+.caption .story{font-size:18px;color:var(--muted)}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:15px;color:#fff}
+.tag.harm{background:var(--harm)} .tag.threat{background:var(--threat)}
+.tag.gate{background:#fff;color:var(--ink);border:2px solid var(--thr)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.panel h2{font-size:20px;margin:0 0 2px}
+.panel .sub{color:var(--muted);font-size:15px;margin-bottom:6px}
+.outcome{height:38px;display:flex;align-items:center;font-size:19px;font-weight:700;padding:0 12px;
+  border-radius:8px;margin:4px 0 8px;background:#efeee9;color:var(--muted)}
+.outcome.catch{background:var(--catch);color:#fff}
+.outcome.false_alarm{background:var(--fa);color:#fff}
+.outcome.miss{background:#000;color:#fff}
+.outcome.ignored{background:#e3f3ee;color:#00694d;border:2px solid var(--catch)}
+canvas{display:block;width:100%}
+.legend{display:flex;flex-wrap:wrap;gap:18px;color:var(--muted);font-size:15px;margin:10px 4px}
+.legend i{display:inline-block;width:22px;height:4px;vertical-align:middle;margin-right:6px;border-radius:2px}
+.legend i.dash{background:repeating-linear-gradient(90deg,var(--thr) 0 6px,transparent 6px 10px)}
+section{margin-top:30px}
+section h2{font-size:26px;margin:0 0 4px}
+section p.note{color:var(--muted);margin:2px 0 12px}
+table{border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  overflow:hidden;font-variant-numeric:tabular-nums;width:100%}
+th,td{padding:10px 14px;text-align:right;border-bottom:1px solid #ebe9e3;font-size:17px}
+th[scope=row],thead th:first-child{text-align:left}
+thead th{background:#ecebe6;font-size:15px;color:#333}
+thead tr.top th{font-size:16px;text-align:center;border-bottom:none}
+td.g{font-weight:700}
+tr.hl{background:#eaf3fa}
+tr.hl th{font-weight:800}
+.scorewrap{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}
+.figs img{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;margin:6px 0}
+footer{margin-top:32px;color:var(--muted);font-size:14px}
+@media (max-width:1000px){.grid,.scorewrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Reflex Studio</h1>
+  <p>A warehouse-robot safety reflex that learns its room: a fly-connectome escape circuit backs the robot away
+    from approaching objects; a room memory learns which recurring approaches here are harmless and raises the trigger threshold for them.</p>
+</header>
+
+<div class="bar">
+  <button id="play" class="primary">Pause</button>
+  <button id="prev">&larr; Prev</button>
+  <button id="next">Next &rarr;</button>
+  <label class="ctl">Speed <select id="speed">
+    <option value="0.25">0.25x</option><option value="0.5">0.5x</option>
+    <option value="1" selected>1x</option><option value="2">2x</option></select></label>
+  <label class="ctl">Pattern <select id="pattern"><option value="all">All (sequence)</option></select></label>
+  <label class="ctl">Time <input id="scrub" type="range" min="0" max="1000" value="0"></label>
+  <span id="epinfo"></span>
+</div>
+
+<div class="caption">
+  <span class="pname" id="pname"></span>
+  <span id="ptag"></span>
+  <span id="gtag"></span>
+  <span class="story" id="pstory"></span>
+</div>
+
+<div class="grid">
+  <div class="panel">
+    <h2>Before learning</h2>
+    <div class="sub">Fly escape circuit, ungated (threshold &times;1)</div>
+    <div class="outcome" id="out-before">watching</div>
+    <canvas id="room-before" height="440"></canvas>
+    <canvas id="trace-before" height="285"></canvas>
+  </div>
+  <div class="panel">
+    <h2>After learning</h2>
+    <div class="sub" id="sub-after">Fly escape circuit + learned room gate</div>
+    <div class="outcome" id="out-after">watching</div>
+    <canvas id="room-after" height="440"></canvas>
+    <canvas id="trace-after" height="285"></canvas>
+  </div>
+</div>
+<div class="legend">
+  <span><i style="background:var(--left)"></i>IR left</span>
+  <span><i style="background:var(--right)"></i>IR right</span>
+  <span><i style="background:var(--ink)"></i>giant-fibre drive</span>
+  <span><i class="dash"></i>trigger threshold (gate &times; base)</span>
+  <span><i style="background:var(--catch)"></i>correct catch</span>
+  <span><i style="background:var(--fa)"></i>false alarm</span>
+  <span><i style="background:var(--threat)"></i>threat lane</span>
+  <span><i style="background:var(--harm);opacity:.6"></i>harmless lane (in this room)</span>
+</div>
+
+<section>
+  <h2>Scoreboard</h2>
+  <p class="note" id="score-note"></p>
+  <div class="scorewrap">
+    <table id="score">
+      <thead>
+        <tr class="top"><th></th><th colspan="2">Catch rate</th><th colspan="2">False alarms / min</th><th colspan="2">Reaction (ms)</th></tr>
+        <tr><th>Reflex</th><th>ungated</th><th>gated</th><th>ungated</th><th>gated</th><th>ungated</th><th>gated</th></tr>
+      </thead>
+      <tbody>
+__SCOREBOARD_STATIC__
+      </tbody>
+    </table>
+    <table id="gates">
+      <thead><tr><th>Pattern in this room</th><th>freq</th><th>gate</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="results" hidden>
+  <h2>Sweep results</h2>
+  <p class="note" id="results-note"></p>
+  <table id="results-table"><thead></thead><tbody></tbody></table>
+  <div class="figs" id="figs"></div>
+</section>
+
+<footer id="foot"></footer>
+</main>
+
+<script>
+"use strict";
+const DATA = /*__DATA__*/null;
+const C = {left:"#0072B2", right:"#E69F00", catch:"#009E73", fa:"#D55E00", thr:"#CC79A7",
+  harm:"#009E73", threat:"#D55E00", robot:"#1b2a41", ink:"#16181d", muted:"#5b6170",
+  floor:"#fbfaf7", wall:"#2b2d33", box:"#dedbd2", boxLine:"#a9a596"};
+const PRETTY = n => n.replace(/_/g, " ");
+const OUT_TEXT = {
+  catch: (ms) => `CORRECT CATCH: backed away ${ms != null ? Math.round(ms) + " ms after first sight" : ""}`,
+  false_alarm: () => "FALSE ALARM: flinched at a harmless approach",
+  miss: () => "MISSED: contact",
+  ignored: () => "CORRECTLY IGNORED: kept working",
+};
+const HOLD = 0.9;           // seconds held at the end of each episode
+const T0 = 0.4;             // start of playback within an episode (kit warm-up is 0.5 s)
+
+let playlist = DATA.episodes.map((_, i) => i);
+const state = {k: 0, t: T0, playing: true, speed: 1};
+
+// ---------------------------------------------------------------- helpers
+function interp(ts, ys, t) {
+  if (t <= ts[0]) return ys[0];
+  const n = ts.length;
+  if (t >= ts[n - 1]) return ys[n - 1];
+  let lo = 0, hi = n - 1;
+  while (hi - lo > 1) { const m = (lo + hi) >> 1; if (ts[m] <= t) lo = m; else hi = m; }
+  const f = (t - ts[lo]) / (ts[hi] - ts[lo]);
+  return ys[lo] + f * (ys[hi] - ys[lo]);
+}
+function stepVal(ts, ys, t) {  // sample-and-hold (what the reflex saw)
+  let i = 0; while (i + 1 < ts.length && ts[i + 1] <= t) i++; return ys[i];
+}
+function setupCanvas(cv) {
+  const dpr = window.devicePixelRatio || 1;
+  const w = cv.clientWidth, h = cv.height_css || (cv.height_css = cv.height);
+  cv.style.height = h + "px";
+  if (cv.width !== Math.round(w * dpr) || cv._h !== h) {
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv._h = h;
+  }
+  const ctx = cv.getContext("2d");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return [ctx, w, h];
+}
+function rot(v, deg) { const a = deg * Math.PI / 180; return [v[0]*Math.cos(a) - v[1]*Math.sin(a), v[0]*Math.sin(a) + v[1]*Math.cos(a)]; }
+
+// ---------------------------------------------------------------- scene
+const L = DATA.layout;
+const HEAD = L.robot.heading_deg;
+const HV = [Math.cos(HEAD*Math.PI/180), Math.sin(HEAD*Math.PI/180)];
+const OBJ_SIZE = {hand:[0.10,0.10], tine:[0.9,0.25], jack:[0.7,0.45], cart:[0.6,0.45], door:[0.08,0.9], person:[0.32,0.45], box:[0.3,0.3]};
+
+function drawScene(ctx, T, ep, cond, t, zoom) {
+  const X = x => T.ox + x * T.s, Y = y => T.oy - y * T.s;
+  const px = m => m * T.s;
+  // floor + walls
+  ctx.fillStyle = C.floor; ctx.fillRect(X(0), Y(L.depth_m), px(L.width_m), px(L.depth_m));
+  // grid every metre
+  ctx.strokeStyle = "#ece9e1"; ctx.lineWidth = 1;
+  for (let x = 1; x < L.width_m; x++) { ctx.beginPath(); ctx.moveTo(X(x), Y(0)); ctx.lineTo(X(x), Y(L.depth_m)); ctx.stroke(); }
+  for (let y = 1; y < L.depth_m; y++) { ctx.beginPath(); ctx.moveTo(X(0), Y(y)); ctx.lineTo(X(L.width_m), Y(y)); ctx.stroke(); }
+  ctx.strokeStyle = C.wall; ctx.lineWidth = zoom ? 2 : 4;
+  ctx.strokeRect(X(0), Y(L.depth_m), px(L.width_m), px(L.depth_m));
+  if (!zoom) {
+    ctx.font = "600 14px Helvetica, Arial, sans-serif";
+    for (const b of L.boxes) {
+      ctx.fillStyle = C.box; ctx.strokeStyle = C.boxLine; ctx.lineWidth = 1.5;
+      ctx.fillRect(X(b.x), Y(b.y + b.h), px(b.w), px(b.h));
+      ctx.strokeRect(X(b.x), Y(b.y + b.h), px(b.w), px(b.h));
+      ctx.fillStyle = "#555"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      if (b.label) ctx.fillText(b.label, X(b.x + b.w/2), Y(b.y + b.h/2));
+    }
+    // lanes of patterns that occur in this room
+    for (const p of DATA.patterns) {
+      if (!p.present) continue;
+      const cur = p.id === ep.pattern;
+      const col = p.harmless ? C.harm : C.threat;
+      ctx.strokeStyle = col; ctx.globalAlpha = cur ? 0.9 : 0.35;
+      ctx.lineWidth = cur ? 3 : 2; ctx.setLineDash(p.harmless ? [8, 6] : []);
+      const [a, b] = p.lane;
+      ctx.beginPath(); ctx.moveTo(X(b[0]), Y(b[1])); ctx.lineTo(X(a[0]), Y(a[1])); ctx.stroke();
+      ctx.setLineDash([]); ctx.globalAlpha = 1;
+    }
+    // label the current pattern's lane where it starts
+    const cp = DATA.patterns[ep.pattern], b = cp.lane[1];
+    ctx.font = "600 14px Helvetica, Arial, sans-serif";
+    const txt = `${cp.harmless ? "harmless" : "threat"} lane: ${PRETTY(cp.name)}`;
+    const tw = ctx.measureText(txt).width;
+    const lx = Math.min(Math.max(X(b[0]), X(0) + tw/2 + 6), X(L.width_m) - tw/2 - 6);
+    ctx.fillStyle = "rgba(255,255,255,0.85)"; ctx.fillRect(lx - tw/2 - 4, Y(b[1]) - 24, tw + 8, 20);
+    ctx.fillStyle = cp.harmless ? C.harm : C.threat; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
+    ctx.fillText(txt, lx, Y(b[1]) - 7);
+  }
+  // robot (backs off along -heading)
+  const off = interp(ep.t, cond.backoff, t);
+  const rx = L.robot.x - off * HV[0], ry = L.robot.y - off * HV[1];
+  const sx = rx + 0.15 * HV[0], sy = ry + 0.15 * HV[1];
+  // beams, alpha = proximity on that channel
+  const pl = stepVal(ep.t, ep.pl, t), pr = stepVal(ep.t, ep.pr, t);
+  const R = DATA.beam.range, ha = DATA.beam.half_angle;
+  const drawBeam = (sgn, prox, col) => {
+    const c = rot(HV, sgn * ha), w = 9;
+    const a1 = rot(c, w), a2 = rot(c, -w);
+    const len = zoom ? R : Math.max(R, 14 / T.s);
+    ctx.beginPath(); ctx.moveTo(X(sx), Y(sy));
+    ctx.lineTo(X(sx + len*a1[0]), Y(sy + len*a1[1])); ctx.lineTo(X(sx + len*a2[0]), Y(sy + len*a2[1])); ctx.closePath();
+    ctx.globalAlpha = 0.18 + 0.75 * prox; ctx.fillStyle = col; ctx.fill(); ctx.globalAlpha = 1;
+    ctx.strokeStyle = col; ctx.lineWidth = 1.5; ctx.stroke();
+  };
+  drawBeam(+1, pl, C.left); drawBeam(-1, pr, C.right);
+  ctx.save(); ctx.translate(X(rx), Y(ry)); ctx.rotate(-HEAD * Math.PI / 180);
+  const bl = Math.max(px(0.30), 16), bw = Math.max(px(0.18), 10);
+  ctx.fillStyle = C.robot; ctx.beginPath();
+  if (ctx.roundRect) ctx.roundRect(-bl/2, -bw/2, bl, bw, bw*0.3); else ctx.rect(-bl/2, -bw/2, bl, bw);
+  ctx.fill();
+  ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(bl/2 - Math.max(px(0.03), 3), 0, Math.max(px(0.025), 2.5), 0, 7); ctx.fill();
+  ctx.restore();
+  // escape flash
+  const recent = cond.triggers.map((tt, i) => [tt, cond.trigger_labels[i]]).filter(([tt]) => t >= tt && t - tt < 0.6);
+  if (recent.length) {
+    const [tt, lab] = recent[recent.length - 1];
+    const f = (t - tt) / 0.6;
+    ctx.strokeStyle = lab === "catch" ? C.catch : C.fa; ctx.lineWidth = zoom ? 4 : 5; ctx.globalAlpha = 1 - f;
+    ctx.beginPath(); ctx.arc(X(rx), Y(ry), (zoom ? 40 : 22) + f * (zoom ? 30 : 30), 0, 7); ctx.stroke(); ctx.globalAlpha = 1;
+    if (!zoom) {
+      ctx.font = "800 18px Helvetica, Arial, sans-serif"; ctx.fillStyle = lab === "catch" ? C.catch : C.fa;
+      ctx.textAlign = "right"; ctx.textBaseline = "middle"; ctx.fillText("ESCAPE!", X(rx) - 28, Y(ry) - 26);
+    }
+  }
+  // object: nearest surface at distance d along its lane
+  const d = interp(ep.t, ep.d, t);
+  const [lw, ll] = OBJ_SIZE[ep.icon] || OBJ_SIZE.box;  // across, along the lane
+  const S = DATA.sensor, u = ep.u;
+  const cx = S[0] + (d + ll/2) * u[0], cy = S[1] + (d + ll/2) * u[1];
+  const col = ep.threat ? C.threat : C.harm;
+  ctx.save(); ctx.translate(X(cx), Y(cy)); ctx.rotate(-Math.atan2(u[1], u[0]));
+  const ow = Math.max(px(ll), 8), oh = Math.max(px(lw), 8);
+  ctx.fillStyle = col; ctx.strokeStyle = "#111"; ctx.lineWidth = 1.5;
+  if (ep.icon === "person" || ep.icon === "hand") { ctx.beginPath(); ctx.ellipse(0, 0, ow/2, oh/2, 0, 0, 7); ctx.fill(); ctx.stroke(); }
+  else if (ep.icon === "tine") {
+    ctx.fillRect(-ow/2, -oh/2, ow, oh*0.3); ctx.fillRect(-ow/2, oh*0.2, ow, oh*0.3);
+    ctx.strokeRect(-ow/2, -oh/2, ow, oh*0.3); ctx.strokeRect(-ow/2, oh*0.2, ow, oh*0.3);
+  } else { ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(-ow/2, -oh/2, ow, oh, 3); else ctx.rect(-ow/2, -oh/2, ow, oh); ctx.fill(); ctx.stroke(); }
+  ctx.restore();
+  if (!zoom) {
+    ctx.font = "700 15px Helvetica, Arial, sans-serif"; ctx.fillStyle = C.ink; ctx.textAlign = "center"; ctx.textBaseline = "bottom";
+    ctx.fillText(ep.object, X(cx), Y(cy) - Math.max(oh, ow)/2 - 4);
+  }
+  // contact on a missed threat
+  if (ep.threat && cond.outcome === "miss" && d < 0.03 && off < 0.05) {
+    ctx.font = "800 22px Helvetica, Arial, sans-serif"; ctx.fillStyle = "#000"; ctx.textAlign = "right";
+    ctx.fillText("CONTACT", X(rx) - 28, Y(ry) + 28);
+  }
+  return {d, off};
+}
+
+function drawRoom(cv, ep, cond, t) {
+  const [ctx, w, h] = setupCanvas(cv);
+  ctx.clearRect(0, 0, w, h);
+  const pad = 14;
+  const s = Math.min((w - 2*pad) / L.width_m, (h - 2*pad) / L.depth_m);
+  const T = {s, ox: (w - s*L.width_m)/2, oy: h - (h - s*L.depth_m)/2};
+  const st = drawScene(ctx, T, ep, cond, t, false);
+  // inset close-up around the sensor (radius 0.45 m), bottom-right corner of the room
+  const r = Math.min(88, w * 0.15), cxI = T.ox + s*L.width_m - r - 10, cyI = T.oy - r - 10;
+  const zr = 0.45, zs = r / zr, S = DATA.sensor;
+  ctx.save(); ctx.beginPath(); ctx.arc(cxI, cyI, r, 0, 7); ctx.fillStyle = "#fff"; ctx.fill(); ctx.clip();
+  drawScene(ctx, {s: zs, ox: cxI - S[0]*zs, oy: cyI + S[1]*zs}, ep, cond, t, true);
+  ctx.restore();
+  ctx.beginPath(); ctx.arc(cxI, cyI, r, 0, 7); ctx.strokeStyle = C.ink; ctx.lineWidth = 2; ctx.stroke();
+  const capY = cyI - r - 8;
+  ctx.fillStyle = "rgba(255,255,255,0.9)"; ctx.fillRect(cxI - r, capY - 18, 2*r, 20);
+  ctx.font = "600 13px Helvetica, Arial, sans-serif"; ctx.fillStyle = C.ink; ctx.textAlign = "left"; ctx.textBaseline = "bottom";
+  ctx.fillText(`close-up: ${(st.d*100).toFixed(0)} cm away`, cxI - r + 2, capY);
+  // 10 cm scale bar inside the inset, bottom-left
+  const sbx = cxI - r*0.62, sby = cyI + r*0.55;
+  ctx.strokeStyle = C.ink; ctx.lineWidth = 3; ctx.beginPath();
+  ctx.moveTo(sbx, sby); ctx.lineTo(sbx + zs*0.10, sby); ctx.stroke();
+  ctx.font = "12px Helvetica, Arial, sans-serif"; ctx.textAlign = "left"; ctx.fillText("10 cm", sbx, sby - 3);
+  // 1 m scale bar in the room
+  ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(T.ox + 10, T.oy - 12); ctx.lineTo(T.ox + 10 + s, T.oy - 12); ctx.stroke();
+  ctx.textAlign = "left"; ctx.fillText("1 m", T.ox + 10, T.oy - 15);
+}
+
+// ---------------------------------------------------------------- traces
+function drawTrace(cv, ep, cond, t, ymax) {
+  const [ctx, w, h] = setupCanvas(cv);
+  ctx.clearRect(0, 0, w, h);
+  const ml = 64, mr = 14, tEnd = ep.t[ep.t.length - 1];
+  const X = tt => ml + (tt / tEnd) * (w - ml - mr);
+  const plots = [{top: 8, h: 104, ymax: 1, label: "IR proximity"}, {top: 136, h: 106, ymax, label: "GF drive"}];
+  ctx.font = "13px Helvetica, Arial, sans-serif";
+  for (const P of plots) {
+    const Y = v => P.top + P.h - (v / P.ymax) * P.h;
+    P.Y = Y;
+    ctx.fillStyle = "#f1f0ec"; ctx.fillRect(X(0), P.top, X(0.5) - X(0), P.h);  // warm-up
+    ctx.strokeStyle = "#cfccc3"; ctx.lineWidth = 1; ctx.strokeRect(ml, P.top, w - ml - mr, P.h);
+    ctx.fillStyle = C.muted; ctx.textAlign = "right"; ctx.textBaseline = "middle";
+    const ticks = P.ymax <= 1.01 ? [0, 0.5, 1] : [0, Math.round(P.ymax / 2 * 10) / 10, Math.floor(P.ymax * 10) / 10];
+    for (const v of ticks) { ctx.fillText(v.toFixed(v < 10 && v % 1 ? 1 : 0), ml - 6, Y(v)); }
+    ctx.save(); ctx.translate(14, P.top + P.h / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = "center";
+    ctx.fillStyle = C.ink; ctx.font = "600 13px Helvetica, Arial, sans-serif"; ctx.fillText(P.label, 0, 0); ctx.restore();
+    ctx.font = "13px Helvetica, Arial, sans-serif";
+  }
+  // x axis
+  ctx.fillStyle = C.muted; ctx.textAlign = "center"; ctx.textBaseline = "top";
+  for (let s = 0; s <= Math.floor(tEnd); s++) ctx.fillText(String(s), X(s), plots[1].top + plots[1].h + 4);
+  ctx.fillText("time (s)", (ml + w - mr) / 2, plots[1].top + plots[1].h + 20);
+  ctx.textAlign = "left"; ctx.fillText("warm-up", X(0) + 3, plots[0].top + 2);
+  // first sight
+  if (ep.t_gt != null) {
+    ctx.strokeStyle = "#888"; ctx.setLineDash([2, 3]); ctx.lineWidth = 1;
+    for (const P of plots) { ctx.beginPath(); ctx.moveTo(X(ep.t_gt), P.top); ctx.lineTo(X(ep.t_gt), P.top + P.h); ctx.stroke(); }
+    ctx.setLineDash([]);
+  }
+  const line = (ys, Y, col, lw, dash) => {
+    const draw = (alpha, upTo) => {
+      ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.globalAlpha = alpha; ctx.beginPath();
+      let started = false;
+      for (let i = 0; i < ep.t.length; i++) {
+        if (ep.t[i] > upTo) break;
+        const v = Math.min(ys[i], plots[1].ymax * 1.02);
+        if (!started) { ctx.moveTo(X(ep.t[i]), Y(v)); started = true; } else ctx.lineTo(X(ep.t[i]), Y(v));
+      }
+      ctx.stroke(); ctx.globalAlpha = 1;
+    };
+    draw(0.15, Infinity); draw(1, t);
+  };
+  line(ep.pl, plots[0].Y, C.left, 2.5);
+  line(ep.pr, plots[0].Y, C.right, 2.5);
+  // threshold
+  const Y2 = plots[1].Y;
+  ctx.strokeStyle = C.thr; ctx.lineWidth = 2.5; ctx.setLineDash([9, 6]);
+  ctx.beginPath(); ctx.moveTo(X(0), Y2(cond.threshold)); ctx.lineTo(X(tEnd), Y2(cond.threshold)); ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle = C.thr; ctx.font = "700 13px Helvetica, Arial, sans-serif"; ctx.textAlign = "right"; ctx.textBaseline = "bottom";
+  ctx.fillText(`threshold x${cond.gate.toFixed(2)}`, w - mr - 4, Y2(cond.threshold) - 2);
+  line(cond.level, Y2, C.ink, 2.5);
+  // escapes
+  cond.triggers.forEach((tt, i) => {
+    if (tt > t) return;
+    const col = cond.trigger_labels[i] === "catch" ? C.catch : C.fa;
+    ctx.strokeStyle = col; ctx.lineWidth = 3;
+    for (const P of plots) { ctx.beginPath(); ctx.moveTo(X(tt), P.top); ctx.lineTo(X(tt), P.top + P.h); ctx.stroke(); }
+    ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(X(tt), plots[1].top + 2); ctx.lineTo(X(tt) - 8, plots[1].top - 12);
+    ctx.lineTo(X(tt) + 8, plots[1].top - 12); ctx.closePath(); ctx.fill();
+    ctx.font = "700 13px Helvetica, Arial, sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "bottom";
+    ctx.fillText(cond.trigger_labels[i] === "catch" ? "escape: catch" : "escape: false alarm", X(tt) + 10, plots[1].top - 1);
+  });
+  // playhead
+  ctx.strokeStyle = C.ink; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.moveTo(X(t), plots[0].top); ctx.lineTo(X(t), plots[1].top + plots[1].h); ctx.stroke();
+}
+
+// ---------------------------------------------------------------- outcome badge
+function outcomeShown(ep, cond, t) {
+  const first = cond.triggers.length ? cond.triggers[0] : null;
+  if (first != null && t >= first) {
+    if (ep.threat && cond.outcome === "catch") return ["catch", OUT_TEXT.catch(cond.reaction_ms)];
+    if (!ep.threat || cond.trigger_labels[0] === "false_alarm") return ["false_alarm", OUT_TEXT.false_alarm()];
+  }
+  const decided = ep.t_gt != null ? ep.t_gt + 1.0 : 3.5;
+  if (t >= decided) {
+    if (ep.threat && cond.outcome === "miss") return ["miss", OUT_TEXT.miss()];
+    if (!ep.threat && cond.outcome === "ignored") return ["ignored", OUT_TEXT.ignored()];
+  }
+  return ["", "watching..."];
+}
+
+// ---------------------------------------------------------------- loop
+const el = id => document.getElementById(id);
+function current() { return DATA.episodes[playlist[state.k % playlist.length]]; }
+function epEnd(ep) { return ep.t[ep.t.length - 1]; }
+let lastCaption = -1;
+function updateCaption(ep) {
+  const idx = playlist[state.k % playlist.length];
+  if (idx === lastCaption) return; lastCaption = idx;
+  const pat = DATA.patterns[ep.pattern];
+  el("pname").textContent = PRETTY(ep.name);
+  el("pstory").textContent = ep.story + ` (${ep.speed.toFixed(2)} m/s)`;
+  el("ptag").innerHTML = ep.threat ? '<span class="tag threat">REAL THREAT: ends in contact</span>'
+                                   : '<span class="tag harm">HARMLESS in this room</span>';
+  el("gtag").innerHTML = `<span class="tag gate">learned gate x${ep.after.gate.toFixed(2)}</span>`;
+  el("epinfo").textContent = `episode ${state.k % playlist.length + 1} / ${playlist.length}`;
+}
+function render() {
+  const ep = current();
+  updateCaption(ep);
+  const t = Math.min(state.t, epEnd(ep));
+  const ymax = Math.max(1.5, ...ep.before.level, ...ep.after.level, ep.after.threshold * 1.15, ep.before.threshold * 1.15) * 1.05;
+  for (const tag of ["before", "after"]) {
+    const cond = ep[tag];
+    drawRoom(el("room-" + tag), ep, cond, t);
+    drawTrace(el("trace-" + tag), ep, cond, t, Math.min(ymax, 12));
+    const [cls, txt] = outcomeShown(ep, cond, t);
+    const o = el("out-" + tag); o.className = "outcome " + cls; o.textContent = txt;
+  }
+  el("scrub").value = Math.round(1000 * (t - T0) / (epEnd(ep) - T0));
+}
+let prevTs = null;
+function tick(ts) {
+  if (prevTs != null && state.playing) {
+    const dt = Math.min(0.1, (ts - prevTs) / 1000) * state.speed;
+    state.t += dt;
+    if (state.t > epEnd(current()) + HOLD) { state.k = (state.k + 1) % playlist.length; state.t = T0; }
+  }
+  prevTs = ts;
+  render();
+  requestAnimationFrame(tick);
+}
+
+// ---------------------------------------------------------------- controls
+el("play").onclick = () => { state.playing = !state.playing; el("play").textContent = state.playing ? "Pause" : "Play"; };
+el("next").onclick = () => { state.k = (state.k + 1) % playlist.length; state.t = T0; };
+el("prev").onclick = () => { state.k = (state.k - 1 + playlist.length) % playlist.length; state.t = T0; };
+el("speed").onchange = e => { state.speed = parseFloat(e.target.value); };
+el("scrub").oninput = e => { const ep = current(); state.t = T0 + (e.target.value / 1000) * (epEnd(ep) - T0); };
+document.addEventListener("keydown", e => {
+  if (e.code === "Space") { e.preventDefault(); el("play").click(); }
+  if (e.code === "ArrowRight") el("next").click();
+  if (e.code === "ArrowLeft") el("prev").click();
+});
+const psel = el("pattern");
+for (const p of DATA.patterns) {
+  if (!DATA.episodes.some(e => e.pattern === p.id)) continue;
+  const o = document.createElement("option"); o.value = p.id;
+  o.textContent = `${PRETTY(p.name)} (${p.harmless ? "harmless" : "threat"})`; psel.appendChild(o);
+}
+psel.onchange = e => {
+  const v = e.target.value;
+  playlist = DATA.episodes.map((_, i) => i).filter(i => v === "all" || DATA.episodes[i].pattern === +v);
+  state.k = 0; state.t = T0; lastCaption = -1;
+};
+
+// ---------------------------------------------------------------- static sections
+el("sub-after").textContent = `Fly escape circuit + learned room gate (${DATA.gates_source})`;
+el("score-note").textContent = `Room seed ${DATA.room_seed}: ${DATA.n_test} held-out episodes (${DATA.n_threat} real threats). ` +
+  `"Gated" multiplies each reflex's trigger threshold by the learned per-pattern gate (${DATA.gates_source}). ` +
+  `Catch rate over threats; false alarms per minute of scored time; reaction = mean latency of catches after the sensor first sees the object.`;
+const gb = document.querySelector("#gates tbody");
+for (const p of DATA.patterns) {
+  if (!p.present) continue;
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<th scope="row"><span style="color:${p.harmless ? C.harm : C.threat};font-weight:800">${p.harmless ? "harmless" : "threat"}</span> ${PRETTY(p.name)}</th>` +
+    `<td>${(100 * p.freq).toFixed(0)}%</td><td><b>x${p.gate.toFixed(2)}</b></td>`;
+  gb.appendChild(tr);
+}
+if (DATA.results_table) {
+  el("results").hidden = false;
+  el("results-note").textContent = `From ${DATA.results_table.path} (vdog.analysis; bootstrap 95% CIs over seeds).`;
+  const th = document.querySelector("#results-table thead"), tb = document.querySelector("#results-table tbody");
+  th.innerHTML = "<tr>" + DATA.results_table.header.map((h, i) => `<th${i ? "" : ' style="text-align:left"'}>${h}</th>`).join("") + "</tr>";
+  for (const r of DATA.results_table.rows) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = r.map((c, i) => i ? `<td>${c}</td>` : `<th scope="row">${c}</th>`).join("");
+    tb.appendChild(tr);
+  }
+  for (const src of DATA.figures) { const img = document.createElement("img"); img.src = src; el("figs").appendChild(img); }
+}
+el("foot").textContent = "Sensor traces, trigger times and outcomes are the Neuraffica kit's episodes and escape models run exactly as in the benchmark; " +
+  "object positions are the episode's nearer-channel distance along each pattern's lane (extended at the episode's speed beyond the 0.12 m sensor range). " +
+  "Keys: space = play/pause, arrows = previous/next episode.";
+if (location.hash === "#static") state.playing = false;
+const mk = location.hash.match(/k=(\d+)/); if (mk) state.k = parseInt(mk[1]) % playlist.length;
+const m = location.hash.match(/t=([\d.]+)/); if (m) { state.t = parseFloat(m[1]); state.playing = false; el("play").textContent = "Play"; }
+render();
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>

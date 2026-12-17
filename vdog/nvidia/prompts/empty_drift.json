@@ -1,0 +1,22 @@
+{
+  "subjects": [],
+  "background_setting": "The same indoor room shown in the first frame: keep walls, floor, furniture, lighting and layout unchanged.",
+  "lighting": {
+    "conditions": "Same indoor lighting as the first frame",
+    "shadows": "Consistent soft shadows on the floor"
+  },
+  "style_medium": "Live-action video",
+  "artistic_style": "Realistic, unedited robot onboard camera footage",
+  "aspect_ratio": "16,9",
+  "duration": "5s",
+  "fps": 24,
+  "cinematography": {
+    "camera_motion": "Very slow, slight camera drift: the robot dog's head sways a few degrees left and right and bobs gently, as if standing and breathing",
+    "framing": "Wide shot of the room exactly as in the first frame",
+    "camera_angle": "Very low angle, about 25 cm above the floor, looking straight ahead",
+    "depth_of_field": "Deep",
+    "focus": "Sharp focus throughout"
+  },
+  "context": "Test footage for a warehouse robot dog's collision-avoidance reflex, recorded from its onboard camera.",
+  "temporal_caption": "Low robot-dog view of the empty room. Nothing in the room moves. The camera drifts very slightly, swaying a few degrees left and right with a gentle bob, as if a small robot dog is standing still. Lighting stays constant."
+}

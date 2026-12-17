@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800"><defs><marker id="a8a8a8a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="ad99a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d99a00"/></marker></defs><rect width="1200" height="800" fill="#ffffff"/><text x="32" y="44" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start">How the pieces connect</text>
+<text x="32" y="70" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start">The robots are the bodies. Both brains, the shared map and the depth network run on one laptop.</text>
+<rect x="24" y="96" width="250" height="670" rx="16" fill="#fafafa" stroke="#dddddd"/>
+<text x="42" y="124" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#5c5c5c" text-anchor="start">ON THE FLOOR</text>
+<rect x="44" y="140" width="210" height="118" rx="10" fill="#f1f1f1" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="60" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Camera on dog A</text>
+<text x="60" y="190" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">XIAO ESP32S3 Sense</text>
+<text x="60" y="210" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">320 x 240 JPEG</text>
+<text x="60" y="230" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">over Wi-Fi</text>
+<rect x="44" y="372" width="210" height="118" rx="10" fill="#f1f1f1" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="60" y="400" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Dog A</text>
+<text x="60" y="422" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">Petoi Bittle X</text>
+<text x="60" y="442" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">motion sensor, legs</text>
+<text x="60" y="462" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">over Bluetooth</text>
+<rect x="44" y="612" width="210" height="118" rx="10" fill="#f1f1f1" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="60" y="640" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Dog B</text>
+<text x="60" y="662" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">Petoi Bittle X</text>
+<text x="60" y="682" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">no camera</text>
+<text x="60" y="702" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">over Bluetooth</text>
+<rect x="298" y="96" width="878" height="670" rx="16" fill="#fafafa" stroke="#dddddd"/>
+<text x="316" y="124" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#5c5c5c" text-anchor="start">ON THE LAPTOP</text>
+<rect x="330" y="140" width="250" height="118" rx="10" fill="#f0ecfd" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="346" y="168" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Depth service  :8870</text>
+<text x="346" y="190" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">Depth Anything V2</text>
+<text x="346" y="210" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">distance left, centre, right</text>
+<text x="346" y="230" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">and a 3-D point map</text>
+<rect x="330" y="330" width="250" height="200" rx="10" fill="#e8f2fe" stroke="#257de0" stroke-width="1.5"/>
+<text x="346" y="358" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Brain of dog A</text>
+<text x="346" y="380" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">fly eye and pursuit: steering</text>
+<text x="346" y="400" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">fly escape: obstacle reflex</text>
+<text x="346" y="420" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">compass and step counting</text>
+<text x="346" y="440" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">colour detector: green, red</text>
+<text x="346" y="460" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">fly memory: synapse weights</text>
+<text x="346" y="480" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">10 decisions a second</text>
+<rect x="330" y="590" width="250" height="150" rx="10" fill="#e8f2fe" stroke="#257de0" stroke-width="1.5"/>
+<text x="346" y="618" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Brain of dog B</text>
+<text x="346" y="640" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">the same program, no eye</text>
+<text x="346" y="660" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">steers to shared coordinates</text>
+<text x="346" y="680" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">with its own pursuit circuit</text>
+<rect x="700" y="330" width="230" height="410" rx="10" fill="#fff3d6" stroke="#d99a00" stroke-width="1.5"/>
+<text x="716" y="358" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">The Hive  :8800</text>
+<text x="716" y="380" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">one map for all dogs:</text>
+<text x="716" y="400" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start"></text>
+<text x="716" y="420" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">poses and paths</text>
+<text x="716" y="440" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">landmarks, fused from</text>
+<text x="716" y="460" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">every dog&#x27;s sightings</text>
+<text x="716" y="480" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">confidence per landmark</text>
+<text x="716" y="500" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">shortest route (A*)</text>
+<text x="716" y="520" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">target for each dog</text>
+<text x="716" y="540" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">synapse changes</text>
+<text x="716" y="560" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">latest camera picture</text>
+<text x="716" y="580" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start"></text>
+<text x="716" y="600" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">FastAPI, WebSocket,</text>
+<text x="716" y="620" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">JSON file on disk</text>
+<rect x="1000" y="200" width="156" height="100" rx="10" fill="#e3f5e6" stroke="#008a17" stroke-width="1.5"/>
+<text x="1016" y="228" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Point cloud</text>
+<text x="1016" y="250" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">browser page</text>
+<text x="1016" y="270" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">:8870</text>
+<rect x="1000" y="350" width="156" height="84" rx="10" fill="#e3f5e6" stroke="#008a17" stroke-width="1.5"/>
+<text x="1016" y="378" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">2-D map</text>
+<text x="1016" y="400" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">:8800</text>
+<rect x="1000" y="474" width="156" height="84" rx="10" fill="#e3f5e6" stroke="#008a17" stroke-width="1.5"/>
+<text x="1016" y="502" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">3-D map</text>
+<text x="1016" y="524" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">:8860</text>
+<rect x="1000" y="598" width="156" height="84" rx="10" fill="#e3f5e6" stroke="#008a17" stroke-width="1.5"/>
+<text x="1016" y="626" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="start">Exit route</text>
+<text x="1016" y="648" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start">:8880</text>
+<path d="M254,199 L328,199" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M254,225 L290,225 L290,360 L328,360" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M455,258 L455,328" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<text x="466" y="298" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="start">nearest obstacle</text>
+<path d="M254,416 L328,416" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M330,456 L256,456" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)"/>
+<path d="M254,656 L328,656" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M330,696 L256,696" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)"/>
+<text x="291" y="476" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">gaits</text>
+<text x="291" y="716" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">gaits</text>
+<path d="M580,390 L698,390" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<text x="639" y="358" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">pose, sightings,</text>
+<text x="639" y="376" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">synapses</text>
+<path d="M700,470 L582,470" fill="none" stroke="#d99a00" stroke-width="2" stroke-linejoin="round" marker-end="url(#ad99a00)"/>
+<text x="641" y="492" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">exit position,</text>
+<text x="641" y="510" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">other dog&#x27;s</text>
+<text x="641" y="528" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">synapses</text>
+<path d="M580,640 L698,640" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<text x="639" y="630" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">pose</text>
+<path d="M700,690 L582,690" fill="none" stroke="#d99a00" stroke-width="2" stroke-linejoin="round" marker-end="url(#ad99a00)"/>
+<text x="641" y="712" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5c5c5c" text-anchor="middle">exit position, route</text>
+<path d="M580,180 L970,180 L970,250 L998,250" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M930,392 L998,392" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M930,516 L998,516" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/>
+<path d="M930,640 L998,640" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-linejoin="round" marker-end="url(#a8a8a8a)"/></svg>

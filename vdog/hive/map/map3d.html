@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HiveFly 3-D map</title>
+<style>
+:root{
+  --bg:#070a0f; --panel:rgba(14,19,26,.82); --line:rgba(120,150,180,.22); --text:#e8eef5; --muted:#8fa0b3;
+  --dogA:#56B4E9; --dogB:#E69F00; --exit:#21d07a; --ext:#ff4d55; --route:#F0E442;
+}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);overflow:hidden;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+#stage{position:fixed;inset:0}
+#labels{position:fixed;inset:0;pointer-events:none}
+.hud{position:fixed;left:24px;top:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  padding:18px 22px 16px;min-width:360px;max-width:440px;backdrop-filter:blur(8px);box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.hud h1{margin:0 0 2px;font-size:28px;font-weight:800;letter-spacing:.3px;display:flex;align-items:center;gap:10px}
+.live{display:inline-block;width:11px;height:11px;border-radius:50%;background:#555}
+.live.on{background:#21d07a;box-shadow:0 0 12px #21d07a;animation:pulse 1.6s infinite}
+.live.demo{background:#F0E442;box-shadow:0 0 10px #F0E442}
+@keyframes pulse{50%{opacity:.45}}
+.hud .sub{font-size:14px;color:var(--muted);margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.stat{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:11px;padding:8px 12px}
+.stat .k{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.9px;font-weight:650}
+.stat .v{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.15}
+.stat .s{font-size:12px;color:var(--muted);white-space:nowrap}
+.bar{height:5px;background:rgba(255,255,255,.08);border-radius:3px;overflow:hidden;margin-top:3px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2b6cb0,#56B4E9);transition:width .6s}
+.evt{font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;line-height:1.45}
+.evt b{color:var(--text);font-weight:650}
+.evt .tag{display:inline-block;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#b9a7ff;font-weight:700;margin-bottom:2px}
+.route{font-size:13.5px;color:var(--muted);margin-top:8px}
+.route b{color:var(--route)}
+.ctrl{position:fixed;right:24px;top:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.btns{display:flex;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:5px;backdrop-filter:blur(8px)}
+.btns button{font:inherit;font-size:14px;font-weight:650;color:var(--muted);background:none;border:0;border-radius:8px;padding:7px 12px;cursor:pointer}
+.btns button.on{background:rgba(255,255,255,.12);color:var(--text)}
+.btns button .sw{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.legend{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--muted);
+  display:grid;grid-template-columns:auto auto;gap:5px 16px;backdrop-filter:blur(8px)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.foot{position:fixed;left:24px;bottom:16px;font-size:13px;color:var(--muted);opacity:.85}
+.hint{position:fixed;right:24px;bottom:16px;font-size:13px;color:var(--muted);opacity:.75}
+.err{color:#ff8c8c}
+/* 3-D labels */
+.lbl{font-weight:750;font-size:13px;color:#cfd8e3;background:rgba(10,14,20,.6);border:1px solid rgba(160,180,200,.25);
+  padding:2px 8px;border-radius:6px;white-space:nowrap;letter-spacing:.4px;transform:translateY(-4px)}
+.lbl.exit{color:#eafff2;background:rgba(10,90,50,.85);border-color:#21d07a;font-size:16px;letter-spacing:2px;
+  box-shadow:0 0 18px rgba(33,208,122,.55)}
+.lbl.ext{color:#ffecec;background:rgba(120,15,20,.85);border-color:#ff4d55;box-shadow:0 0 14px rgba(255,77,85,.45)}
+.lbl.dog{font-size:15px;color:#0b0f14;border:0}
+.lbl small{font-weight:600;opacity:.8;letter-spacing:.2px;margin-left:5px}
+.lbl.furn{font-weight:600;color:#9fb0c2;background:rgba(10,14,20,.45);font-size:12px}
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="labels"></div>
+<div id="swarmcam" style="position:fixed;right:24px;bottom:44px;width:260px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;font-size:13px;color:var(--muted);z-index:10">
+  <div style="margin-bottom:6px">What the swarm sees (Dog A camera)</div>
+  <img id="swarmImg" alt="" style="width:100%;display:block;border-radius:8px;background:#000;min-height:60px">
+  <div id="swarmNo" style="display:none">no picture yet</div>
+</div>
+
+<div class="hud">
+  <h1><span id="live" class="live"></span>HiveFly 3-D map (live)</h1>
+  <div class="sub" id="sub">connecting to the Hive...</div>
+  <div class="stats">
+    <div class="stat"><div class="k">Landmarks</div><div class="v" id="nLm">0</div><div class="s" id="lmS">-</div></div>
+    <div class="stat"><div class="k">Explored</div><div class="v" id="expl">0%</div><div class="bar"><i id="explBar"></i></div></div>
+    <div class="stat"><div class="k">Dogs online</div><div class="v" id="nDogs">0</div><div class="s" id="dogsS">-</div></div>
+  </div>
+  <div class="evt" id="evt"><span class="tag">Shared memory</span><br>no shared-memory events yet</div>
+  <div class="route" id="routeTxt">Escape route: waiting for an exit sighting</div>
+</div>
+
+<div class="ctrl">
+  <div class="btns" id="routeBtns"></div>
+  <div class="btns">
+    <button id="rotBtn" class="on">Auto-rotate</button>
+    <button id="topBtn">Top view</button>
+    <button id="resetBtn">Reset view</button>
+  </div>
+  <div class="legend">
+    <span><i style="background:#56B4E9"></i>Dog A</span><span><i style="background:#E69F00"></i>Dog B</span>
+    <span><i style="background:#21d07a"></i>Exit</span><span><i style="background:#ff4d55"></i>Extinguisher</span>
+    <span><i style="background:#F0E442"></i>Escape route</span><span><i style="background:#2c5a7a"></i>Explored floor</span>
+  </div>
+</div>
+<div class="foot">3-D view of the shared 2-D map (positions from dead reckoning + camera sightings)</div>
+<div class="hint">drag to orbit, scroll to zoom, click the floor to route from that point</div>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const DEMO = new URLSearchParams(location.search).has('demo');
+const DOG_COL = { A: 0x56B4E9, B: 0xE69F00 };
+const dogHex = d => '#' + (DOG_COL[d] ?? 0xcccccc).toString(16).padStart(6, '0');
+const TILE = 0.25, REVEAL_R = 1.0;
+const $ = id => document.getElementById(id);
+
+// ---------- renderer / scene ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.1;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+$('stage').appendChild(renderer.domElement);
+const labelR = new CSS2DRenderer();
+labelR.setSize(innerWidth, innerHeight);
+$('labels').appendChild(labelR.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x070a0f);
+scene.fog = new THREE.Fog(0x070a0f, 14, 30);
+const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.05, 200);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.dampingFactor = 0.08;
+controls.autoRotate = true; controls.autoRotateSpeed = 0.35;
+controls.maxPolarAngle = Math.PI * 0.47; controls.minDistance = 3; controls.maxDistance = 25;
+
+scene.add(new THREE.HemisphereLight(0x9ab8ff, 0x0b0f14, 0.55));
+const sun = new THREE.DirectionalLight(0xffffff, 1.4);
+sun.position.set(-4, 9, 5); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, near: 1, far: 30 });
+scene.add(sun);
+
+// room group rebuilt when layout changes
+let W = 8, D = 6, layoutKey = '';
+const room = new THREE.Group(); scene.add(room);
+const toW = (x, y, h = 0) => new THREE.Vector3(x - W / 2, h, D / 2 - y);
+
+// explored-floor texture (one pixel per tile)
+let tilesX = 32, tilesY = 24, lit = new Float32Array(0), litTarget = new Uint8Array(0);
+let floorCanvas, floorCtx, floorTex;
+
+function clearGroup(g) {
+  for (const c of [...g.children]) {
+    g.remove(c);
+    c.traverse(o => { if (o.isCSS2DObject) o.element.remove(); o.geometry?.dispose?.(); });
+  }
+}
+
+function label(text, cls, color) {
+  const el = document.createElement('div');
+  el.className = 'lbl ' + (cls || '');
+  el.innerHTML = text;
+  if (color) el.style.background = color;
+  return new CSS2DObject(el);
+}
+
+function buildRoom(layout) {
+  W = layout.width_m || 8; D = layout.depth_m || 6;
+  clearGroup(room);
+  // base slab
+  const slab = new THREE.Mesh(new THREE.BoxGeometry(W + 0.6, 0.2, D + 0.6),
+    new THREE.MeshStandardMaterial({ color: 0x0c1118, roughness: 0.9 }));
+  slab.position.y = -0.11; slab.receiveShadow = true; room.add(slab);
+  // explored floor
+  tilesX = Math.ceil(W / TILE); tilesY = Math.ceil(D / TILE);
+  lit = new Float32Array(tilesX * tilesY); litTarget = new Uint8Array(tilesX * tilesY);
+  floorCanvas = document.createElement('canvas');
+  floorCanvas.width = tilesX; floorCanvas.height = tilesY;
+  floorCtx = floorCanvas.getContext('2d');
+  floorTex = new THREE.CanvasTexture(floorCanvas);
+  floorTex.magFilter = THREE.NearestFilter; floorTex.minFilter = THREE.NearestFilter;
+  floorTex.colorSpace = THREE.SRGBColorSpace;
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(tilesX * TILE, tilesY * TILE),
+    new THREE.MeshStandardMaterial({ map: floorTex, roughness: 0.85, metalness: 0.05,
+      emissive: 0xffffff, emissiveMap: floorTex, emissiveIntensity: 0.35 }));
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.set(tilesX * TILE / 2 - W / 2, 0, D / 2 - tilesY * TILE / 2);
+  floor.receiveShadow = true; floor.name = 'floor'; room.add(floor);
+  drawFloor();
+  // metre grid
+  const gpts = [];
+  for (let x = 0; x <= W + 1e-6; x += 1) gpts.push(toW(x, 0, 0.004), toW(x, D, 0.004));
+  for (let y = 0; y <= D + 1e-6; y += 1) gpts.push(toW(0, y, 0.004), toW(W, y, 0.004));
+  room.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(gpts),
+    new THREE.LineBasicMaterial({ color: 0x4a7aa8, transparent: true, opacity: 0.28 })));
+  // walls
+  const wallH = 0.45, wt = 0.08;
+  const wallMat = new THREE.MeshStandardMaterial({ color: 0x5f8fbf, transparent: true, opacity: 0.16,
+    roughness: 0.3, metalness: 0.1, depthWrite: false, side: THREE.DoubleSide });
+  const edgeMat = new THREE.LineBasicMaterial({ color: 0x7fb6ea, transparent: true, opacity: 0.7 });
+  for (const [x, y, w, d] of [[W / 2, -wt / 2, W + 2 * wt, wt], [W / 2, D + wt / 2, W + 2 * wt, wt],
+                               [-wt / 2, D / 2, wt, D], [W + wt / 2, D / 2, wt, D]]) {
+    const g = new THREE.BoxGeometry(w, wallH, d);
+    const m = new THREE.Mesh(g, wallMat); m.position.copy(toW(x, y, wallH / 2)); room.add(m);
+    const e = new THREE.LineSegments(new THREE.EdgesGeometry(g), edgeMat); e.position.copy(m.position); room.add(e);
+  }
+  // furniture
+  const furnMat = new THREE.MeshStandardMaterial({ color: 0x3a4a5e, roughness: 0.65, metalness: 0.15 });
+  const furnEdge = new THREE.LineBasicMaterial({ color: 0x9fb8d0, transparent: true, opacity: 0.55 });
+  for (const b of layout.boxes || []) {
+    const h = 0.7;
+    const g = new THREE.BoxGeometry(b.w, h, b.h);
+    const m = new THREE.Mesh(g, furnMat); m.castShadow = true; m.receiveShadow = true;
+    m.position.copy(toW(b.x + b.w / 2, b.y + b.h / 2, h / 2)); room.add(m);
+    const e = new THREE.LineSegments(new THREE.EdgesGeometry(g), furnEdge); e.position.copy(m.position); room.add(e);
+    if (b.label) { const l = label(b.label, 'furn'); l.position.copy(toW(b.x + b.w / 2, b.y + b.h / 2, h + 0.12)); room.add(l); }
+  }
+  resetView();
+}
+
+function drawFloor() {
+  if (!floorCtx) return;
+  const img = floorCtx.createImageData(tilesX, tilesY);
+  for (let j = 0; j < tilesY; j++) for (let i = 0; i < tilesX; i++) {
+    const v = lit[j * tilesX + i];
+    const checker = ((i + j) & 1) ? 0.92 : 1.0;
+    // dark fog -> lit blue-teal tile
+    const r = (6 + v * 26) * checker, g = (9 + v * 62) * checker, b = (14 + v * 96) * checker;
+    const p = ((tilesY - 1 - j) * tilesX + i) * 4;   // row 0 of canvas = top of room (y = D)
+    img.data[p] = r; img.data[p + 1] = g; img.data[p + 2] = b; img.data[p + 3] = 255;
+  }
+  floorCtx.putImageData(img, 0, 0);
+  floorTex.needsUpdate = true;
+}
+
+function revealFromPaths(paths) {
+  const rr = REVEAL_R * REVEAL_R, rt = Math.ceil(REVEAL_R / TILE);
+  for (const path of paths) for (const [px, py] of path) {
+    const ci = Math.floor(px / TILE), cj = Math.floor(py / TILE);
+    for (let j = cj - rt; j <= cj + rt; j++) for (let i = ci - rt; i <= ci + rt; i++) {
+      if (i < 0 || j < 0 || i >= tilesX || j >= tilesY) continue;
+      const dx = (i + 0.5) * TILE - px, dy = (j + 0.5) * TILE - py;
+      if (dx * dx + dy * dy <= rr) litTarget[j * tilesX + i] = 1;
+    }
+  }
+}
+function exploredFrac() { let n = 0; for (const v of litTarget) n += v; return litTarget.length ? n / litTarget.length : 0; }
+
+// ---------- dogs ----------
+const dogs = {};   // id -> {group, legs, target, trail, trailN, label}
+function makeDog(id) {
+  const col = DOG_COL[id] ?? 0xcccccc;
+  const g = new THREE.Group();
+  const mat = new THREE.MeshStandardMaterial({ color: col, roughness: 0.45, metalness: 0.2, emissive: col, emissiveIntensity: 0.25 });
+  const dark = new THREE.MeshStandardMaterial({ color: 0x1a222c, roughness: 0.6 });
+  const S = 1.6; // scaled up a bit so it reads on screen
+  const body = new THREE.Mesh(new THREE.BoxGeometry(0.26 * S, 0.1 * S, 0.14 * S), mat);
+  body.position.y = 0.13 * S; body.castShadow = true; g.add(body);
+  const head = new THREE.Mesh(new THREE.BoxGeometry(0.1 * S, 0.09 * S, 0.11 * S), mat);
+  head.position.set(0.16 * S, 0.19 * S, 0); head.castShadow = true; g.add(head);
+  const snout = new THREE.Mesh(new THREE.BoxGeometry(0.05 * S, 0.045 * S, 0.06 * S), dark);
+  snout.position.set(0.225 * S, 0.175 * S, 0); g.add(snout);
+  for (const z of [-0.035, 0.035]) {
+    const ear = new THREE.Mesh(new THREE.BoxGeometry(0.025 * S, 0.05 * S, 0.03 * S), dark);
+    ear.position.set(0.14 * S, 0.25 * S, z * S); g.add(ear);
+    const eye = new THREE.Mesh(new THREE.SphereGeometry(0.012 * S, 8, 8), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+    eye.position.set(0.212 * S, 0.205 * S, z * 0.8 * S); g.add(eye);
+  }
+  const tail = new THREE.Mesh(new THREE.BoxGeometry(0.07 * S, 0.02 * S, 0.02 * S), dark);
+  tail.position.set(-0.16 * S, 0.17 * S, 0); tail.rotation.z = 0.6; g.add(tail);
+  const legs = [];
+  for (const [x, z] of [[0.09, 0.055], [0.09, -0.055], [-0.09, 0.055], [-0.09, -0.055]]) {
+    const pivot = new THREE.Group(); pivot.position.set(x * S, 0.1 * S, z * S);
+    const leg = new THREE.Mesh(new THREE.BoxGeometry(0.03 * S, 0.1 * S, 0.03 * S), dark);
+    leg.position.y = -0.05 * S; leg.castShadow = true; pivot.add(leg); g.add(pivot); legs.push(pivot);
+  }
+  // glow halo on the floor
+  const halo = new THREE.Mesh(new THREE.RingGeometry(0.28, 0.36, 48),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.7, blending: THREE.AdditiveBlending, depthWrite: false }));
+  halo.rotation.x = -Math.PI / 2; halo.position.y = 0.012;
+  // heading wedge
+  const wedgeShape = new THREE.Shape(); wedgeShape.moveTo(0.42, 0); wedgeShape.lineTo(0.3, 0.09); wedgeShape.lineTo(0.3, -0.09);
+  const wedge = new THREE.Mesh(new THREE.ShapeGeometry(wedgeShape),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.9, depthWrite: false }));
+  wedge.rotation.x = -Math.PI / 2; wedge.position.y = 0.013;
+  g.add(halo, wedge);
+  const lab = label(`Dog ${id}`, 'dog', dogHex(id)); lab.position.set(0, 0.62, 0); g.add(lab);
+  scene.add(g);
+  // trail: core + glow ribbons
+  const trailCore = new THREE.Mesh(new THREE.BufferGeometry(),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.95, depthWrite: false }));
+  const trailGlow = new THREE.Mesh(new THREE.BufferGeometry(),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.28, blending: THREE.AdditiveBlending, depthWrite: false }));
+  trailCore.renderOrder = 2; trailGlow.renderOrder = 1;
+  scene.add(trailGlow, trailCore);
+  return { group: g, legs, halo, lab, trailCore, trailGlow, trailN: -1, target: null, pos: null, yaw: 0, online: true, speed: 0 };
+}
+
+function ribbon(points, width, h) {
+  const pos = [], idx = [];
+  const n = points.length;
+  for (let k = 0; k < n; k++) {
+    const a = points[Math.max(0, k - 1)], b = points[Math.min(n - 1, k + 1)];
+    let dx = b[0] - a[0], dy = b[1] - a[1]; const L = Math.hypot(dx, dy) || 1; dx /= L; dy /= L;
+    const nx = -dy * width / 2, ny = dx * width / 2;
+    const p = points[k];
+    const l = toW(p[0] + nx, p[1] + ny, h), r = toW(p[0] - nx, p[1] - ny, h);
+    pos.push(l.x, l.y, l.z, r.x, r.y, r.z);
+    if (k < n - 1) { const o = k * 2; idx.push(o, o + 1, o + 2, o + 1, o + 3, o + 2); }
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geo.setIndex(idx);
+  return geo;
+}
+
+function updateDog(id, d, serverT) {
+  let o = dogs[id]; if (!o) o = dogs[id] = makeDog(id);
+  o.target = { x: d.x, y: d.y, yaw: (d.heading_deg || 0) * Math.PI / 180 };
+  if (!o.pos) { o.pos = { x: d.x, y: d.y }; o.yaw = o.target.yaw; }
+  o.online = DEMO || !d.t || !serverT || (serverT - d.t) < 15;
+  const path = d.path || [];
+  if (path.length !== o.trailN || DEMO) {
+    o.trailN = path.length;
+    const pts = path.length ? [...path, [d.x, d.y]] : [];
+    if (pts.length >= 2) {
+      o.trailCore.geometry.dispose(); o.trailGlow.geometry.dispose();
+      o.trailCore.geometry = ribbon(pts, 0.05, 0.02);
+      o.trailGlow.geometry = ribbon(pts, 0.26, 0.018);
+    }
+  }
+}
+
+// ---------- landmarks ----------
+const lms = {};   // key -> {group, body, born, conf, dogs, label}
+function lmKey(l, i) { return l.id ?? `${l.kind}-${i}`; }
+function makeLandmark(l) {
+  const g = new THREE.Group();
+  const inner = new THREE.Group(); g.add(inner);   // scaled for the rise animation
+  let lab, labelH;
+  const mats = [];
+  if (l.kind === 'exit') {
+    const m = new THREE.MeshStandardMaterial({ color: 0x21d07a, emissive: 0x21d07a, emissiveIntensity: 0.55, transparent: true, roughness: 0.4 });
+    mats.push(m);
+    for (const s of [-1, 1]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.07, 1.0, 0.07), m); p.position.set(s * 0.32, 0.5, 0); p.castShadow = true; inner.add(p); }
+    const top = new THREE.Mesh(new THREE.BoxGeometry(0.71, 0.07, 0.07), m); top.position.y = 1.0; inner.add(top);
+    const sign = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.18, 0.04),
+      new THREE.MeshStandardMaterial({ color: 0x0d5a32, emissive: 0x21d07a, emissiveIntensity: 1.2, transparent: true }));
+    mats.push(sign.material); sign.position.y = 1.16; inner.add(sign);
+    const glow = new THREE.Mesh(new THREE.PlaneGeometry(0.64, 0.98),
+      new THREE.MeshBasicMaterial({ color: 0x21d07a, transparent: true, opacity: 0.12, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, depthWrite: false }));
+    glow.position.y = 0.5; inner.add(glow);
+    labelH = 1.45; lab = label('EXIT', 'exit');
+  } else if (l.kind === 'extinguisher') {
+    const m = new THREE.MeshStandardMaterial({ color: 0xe0242e, emissive: 0xff3040, emissiveIntensity: 0.35, roughness: 0.35, metalness: 0.3, transparent: true });
+    mats.push(m);
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.55, 28), m); c.position.y = 0.275; c.castShadow = true; inner.add(c);
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(0.11, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), m); dome.position.y = 0.55; inner.add(dome);
+    const valve = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.09, 12), new THREE.MeshStandardMaterial({ color: 0x222831, metalness: 0.6 }));
+    valve.position.y = 0.68; inner.add(valve);
+    const hose = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.025, 0.025), new THREE.MeshStandardMaterial({ color: 0x111 }));
+    hose.position.set(0.07, 0.7, 0); inner.add(hose);
+    labelH = 0.95; lab = label('EXTINGUISHER', 'ext');
+  } else {
+    const m = new THREE.MeshStandardMaterial({ color: 0xff8c1a, emissive: 0xff8c1a, emissiveIntensity: 0.6, transparent: true });
+    mats.push(m);
+    const c = new THREE.Mesh(new THREE.ConeGeometry(0.18, 0.4, 4), m); c.position.y = 0.2; inner.add(c);
+    labelH = 0.7; lab = label((l.kind || 'hazard').toUpperCase(), 'ext');
+  }
+  lab.position.y = labelH; g.add(lab);
+  const badge = new THREE.Group(); g.add(badge);
+  // light column for drama
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.25, 2.2, 24, 1, true),
+    new THREE.MeshBasicMaterial({ color: l.kind === 'exit' ? 0x21d07a : 0xff4d55, transparent: true, opacity: 0.07,
+      blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+  beam.position.y = 1.1; g.add(beam);
+  scene.add(g);
+  return { group: g, inner, lab, labelH, badge, mats, beam, born: performance.now(), conf: 0, dogsKey: '' };
+}
+
+function updateBadge(o, dogList) {
+  const key = dogList.join('');
+  if (key === o.dogsKey) return; o.dogsKey = key;
+  clearGroup(o.badge);
+  const n = Math.max(1, dogList.length), seg = Math.PI * 2 / n;
+  dogList.forEach((d, k) => {
+    const ring = new THREE.Mesh(new THREE.RingGeometry(0.42, 0.5, 64, 1, k * seg + 0.06, seg - 0.12),
+      new THREE.MeshBasicMaterial({ color: DOG_COL[d] ?? 0xcccccc, transparent: true, opacity: 0.95, side: THREE.DoubleSide, depthWrite: false }));
+    ring.rotation.x = -Math.PI / 2; ring.position.y = 0.015; o.badge.add(ring);
+  });
+}
+
+function updateLandmark(l, i) {
+  const k = lmKey(l, i);
+  let o = lms[k];
+  if (!o) { o = lms[k] = makeLandmark(l); o.seen = true; }
+  o.alive = true;
+  o.group.position.copy(toW(l.x, l.y, 0));
+  // face exits toward the room centre
+  if (l.kind === 'exit') o.inner.rotation.y = Math.atan2(l.x - W / 2, D / 2 - l.y);
+  o.conf = Math.max(0, Math.min(1, l.confidence ?? 0.5));
+  const dl = (l.dogs || []).slice().sort();
+  updateBadge(o, dl);
+  const pct = Math.round(o.conf * 100);
+  const name = l.kind === 'exit' ? 'EXIT' : l.kind === 'extinguisher' ? 'EXTINGUISHER' : (l.kind || '').toUpperCase();
+  const vb = (l.visited_by || []).slice().sort();
+  const html = `${name}<small>${pct}% · seen by ${dl.join('+') || '?'}${vb.length ? ' · visited by ' + vb.join('+') : ''}</small>`;
+  if (o.lab.element.innerHTML !== html) o.lab.element.innerHTML = html;
+}
+
+// ---------- escape route ----------
+const routeGroup = new THREE.Group(); scene.add(routeGroup);
+let routeCurve = null, chevrons = [], routeKey = '';
+let routeSrc = 'A', clickPt = null, lastRouteFetch = 0, routeInfo = null;
+const chevShape = new THREE.Shape();
+chevShape.moveTo(0.11, 0); chevShape.lineTo(-0.05, 0.1); chevShape.lineTo(-0.01, 0); chevShape.lineTo(-0.05, -0.1); chevShape.lineTo(0.11, 0);
+const chevGeo = new THREE.ShapeGeometry(chevShape);
+
+function setRoute(path) {
+  const key = JSON.stringify(path || []);
+  if (key === routeKey) return; routeKey = key;
+  clearGroup(routeGroup); chevrons = []; routeCurve = null;
+  if (!path || path.length < 2) return;
+  const H = 0.16;
+  const cp = new THREE.CurvePath();
+  const pts = path.map(p => toW(p[0], p[1], H));
+  for (let k = 0; k < pts.length - 1; k++) if (pts[k].distanceTo(pts[k + 1]) > 1e-4) cp.add(new THREE.LineCurve3(pts[k], pts[k + 1]));
+  if (!cp.curves.length) return;
+  routeCurve = cp;
+  const segs = Math.max(16, Math.round(cp.getLength() * 24));
+  const tube = new THREE.Mesh(new THREE.TubeGeometry(cp, segs, 0.045, 10, false),
+    new THREE.MeshStandardMaterial({ color: 0xF0E442, emissive: 0xF0E442, emissiveIntensity: 0.9, roughness: 0.3, transparent: true, opacity: 0.95 }));
+  routeGroup.add(tube);
+  const glow = new THREE.Mesh(new THREE.TubeGeometry(cp, segs, 0.12, 10, false),
+    new THREE.MeshBasicMaterial({ color: 0xF0E442, transparent: true, opacity: 0.12, blending: THREE.AdditiveBlending, depthWrite: false }));
+  routeGroup.add(glow);
+  // shadow line on floor
+  routeGroup.add(new THREE.Mesh(ribbon(path, 0.12, 0.016),
+    new THREE.MeshBasicMaterial({ color: 0xF0E442, transparent: true, opacity: 0.25, depthWrite: false })));
+  // start marker
+  const start = new THREE.Mesh(new THREE.SphereGeometry(0.08, 20, 12), new THREE.MeshBasicMaterial({ color: 0xF0E442 }));
+  start.position.copy(pts[0]); routeGroup.add(start);
+  const nChev = Math.max(3, Math.round(cp.getLength() / 0.45));
+  const chevMat = new THREE.MeshBasicMaterial({ color: 0xfffbd0, side: THREE.DoubleSide, transparent: true, opacity: 0.95, depthWrite: false });
+  for (let k = 0; k < nChev; k++) {
+    const c = new THREE.Mesh(chevGeo, chevMat); c.userData.off = k / nChev; routeGroup.add(c); chevrons.push(c);
+  }
+}
+
+function routeOrigin() {
+  if (clickPt) return clickPt;
+  const o = dogs[routeSrc] || Object.values(dogs)[0];
+  return o?.target ? { x: o.target.x, y: o.target.y } : null;
+}
+
+async function refreshRoute(force) {
+  const now = performance.now();
+  if (!force && now - lastRouteFetch < 1500) return;
+  lastRouteFetch = now;
+  const p = routeOrigin(); if (!p) return;
+  let r;
+  if (DEMO) r = demoRoute(p.x, p.y);
+  else {
+    try { r = await (await fetch(`/route?x=${p.x.toFixed(2)}&y=${p.y.toFixed(2)}`, { cache: 'no-store' })).json(); }
+    catch (e) { return; }
+  }
+  routeInfo = r;
+  setRoute(r && r.path);
+  const src = clickPt ? `clicked point (${p.x.toFixed(1)}, ${p.y.toFixed(1)})` : `Dog ${routeSrc}`;
+  $('routeTxt').innerHTML = r && r.path && r.path.length > 1
+    ? `Escape route from ${src}: <b>${(r.length_m ?? 0).toFixed(1)} m</b> to nearest exit`
+    : `Escape route: ${r && r.error ? r.error : 'waiting for an exit sighting'}`;
+}
+
+function renderRouteButtons(ids) {
+  const box = $('routeBtns');
+  const key = ids.join(',') + '|' + routeSrc + '|' + (clickPt ? 1 : 0);
+  if (box.dataset.key === key) return; box.dataset.key = key;
+  box.innerHTML = '<button disabled style="cursor:default">Route from</button>' + ids.map(d =>
+    `<button data-d="${d}" class="${!clickPt && routeSrc === d ? 'on' : ''}"><span class="sw" style="background:${dogHex(d)}"></span>Dog ${d}</button>`).join('')
+    + `<button data-d="click" class="${clickPt ? 'on' : ''}">Clicked point</button>`;
+  box.querySelectorAll('button[data-d]').forEach(b => b.onclick = () => {
+    if (b.dataset.d === 'click') { if (!clickPt) $('routeTxt').textContent = 'Escape route: click a spot on the floor'; return; }
+    routeSrc = b.dataset.d; clickPt = null; box.dataset.key = ''; renderRouteButtons(ids); refreshRoute(true);
+  });
+}
+
+// click floor -> route from there
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
+let downXY = null;
+renderer.domElement.addEventListener('pointerdown', e => downXY = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => {
+  if (!downXY || Math.hypot(e.clientX - downXY[0], e.clientY - downXY[1]) > 5) return;
+  mouse.set(e.clientX / innerWidth * 2 - 1, -e.clientY / innerHeight * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  const hit = ray.intersectObject(room.getObjectByName('floor') || room, false)[0];
+  if (!hit) return;
+  const x = hit.point.x + W / 2, y = D / 2 - hit.point.z;
+  if (x < 0 || y < 0 || x > W || y > D) return;
+  clickPt = { x, y }; $('routeBtns').dataset.key = ''; refreshRoute(true);
+});
+
+// ---------- HUD ----------
+function ago(t, now) { const s = Math.max(0, Math.round(now - t)); return s < 60 ? `${s}s ago` : `${Math.round(s / 60)} min ago`; }
+function updateHud(st) {
+  const lmsArr = st.landmarks || [];
+  const nEx = lmsArr.filter(l => l.kind === 'exit').length, nExt = lmsArr.filter(l => l.kind === 'extinguisher').length;
+  $('nLm').textContent = lmsArr.length;
+  $('lmS').textContent = `${nEx} exit${nEx === 1 ? '' : 's'} · ${nExt} extinguisher${nExt === 1 ? '' : 's'}`;
+  const ef = st.stats && typeof st.stats.explored_frac === 'number' && !DEMO ? st.stats.explored_frac : exploredFrac();
+  $('expl').textContent = Math.round(ef * 100) + '%';
+  $('explBar').style.width = Math.min(100, ef * 100) + '%';
+  const ids = Object.keys(st.dogs || {}).sort();
+  const on = ids.filter(id => dogs[id]?.online);
+  $('nDogs').textContent = on.length;
+  $('dogsS').innerHTML = ids.length ? ids.map(id => `<span style="color:${dogHex(id)};${dogs[id]?.online ? '' : 'opacity:.4'}">● ${id}${st.dogs[id]?.role ? ' ' + st.dogs[id].role : ''}</span>`).join(' ') : 'none yet';
+  const log = st.synapse_log || [];
+  const now = st.t || Date.now() / 1000;
+  if (log.length) {
+    const e = log[log.length - 1];
+    $('evt').innerHTML = `<span class="tag">Shared memory · ${log.length} transfer${log.length === 1 ? '' : 's'}</span><br>
+      <b style="color:${dogHex(e.dog)}">Dog ${e.dog}</b> shared what it learned about <b>"${e.label}"</b>
+      (${e.n_weights ?? '?'} synapse weights) · ${ago(e.t, now)}`;
+  } else $('evt').innerHTML = '<span class="tag">Shared memory</span><br>no shared-memory events yet';
+  $('live').className = 'live ' + (DEMO ? 'demo' : 'on');
+  $('sub').innerHTML = DEMO ? 'DEMO data (built-in fake state, not the live Hive)'
+    : `${W} x ${D} m room · Hive v${st.version ?? '?'} · updated ${new Date().toLocaleTimeString()}`;
+  renderRouteButtons(ids.length ? ids : ['A']);
+}
+
+// ---------- state ingest ----------
+function ingest(st) {
+  const lay = st.layout || { width_m: 8, depth_m: 6, boxes: [] };
+  const lk = JSON.stringify([lay.width_m, lay.depth_m, lay.boxes]);
+  if (lk !== layoutKey) { layoutKey = lk; buildRoom(lay); for (const k in lms) { scene.remove(lms[k].group); delete lms[k]; } routeKey = '__'; }
+  const paths = [];
+  for (const [id, d] of Object.entries(st.dogs || {})) {
+    if (typeof d.x !== 'number') continue;
+    updateDog(id, d, st.t);
+    paths.push([...(d.path || []), [d.x, d.y]]);
+  }
+  for (const id in dogs) if (!(st.dogs || {})[id]) { dogs[id].group.visible = false; }
+  revealFromPaths(paths);
+  for (const k in lms) lms[k].alive = false;
+  (st.landmarks || []).forEach(updateLandmark);
+  for (const k in lms) if (!lms[k].alive) { scene.remove(lms[k].group); delete lms[k]; }
+  updateHud(st);
+  refreshRoute(false);
+}
+
+let failCount = 0;
+async function poll() {
+  if (DEMO) { ingest(demoState()); return; }
+  try {
+    const r = await fetch('/state', { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    ingest(await r.json()); failCount = 0;
+  } catch (e) {
+    failCount++;
+    if (failCount > 1) { $('live').className = 'live'; $('sub').innerHTML = `<span class="err">Hive unreachable (${e.message}); retrying...</span>`; }
+    if (!layoutKey) ingest({ layout: { width_m: 8, depth_m: 6, boxes: [] }, dogs: {}, landmarks: [], synapse_log: [] });
+  }
+}
+setInterval(poll, 500); poll();
+
+// ---------- demo data ----------
+function sampleWaypoints(wps, step = 0.08) {
+  const out = [];
+  for (let k = 0; k < wps.length - 1; k++) {
+    const [ax, ay] = wps[k], [bx, by] = wps[k + 1];
+    const n = Math.max(1, Math.round(Math.hypot(bx - ax, by - ay) / step));
+    for (let s = 0; s < n; s++) {
+      const t = s / n;
+      out.push([ax + (bx - ax) * t + 0.06 * Math.sin((out.length) * 0.37), ay + (by - ay) * t + 0.06 * Math.cos(out.length * 0.29)]);
+    }
+  }
+  out.push(wps[wps.length - 1]);
+  return out;
+}
+const DEMO_PATHS = {
+  A: sampleWaypoints([[1, 1], [1, 2.0], [0.6, 3.6], [1.4, 4.6], [3.0, 5.2], [3.8, 4.4], [3.6, 3.2], [2.8, 1.8], [3.6, 0.8], [4.6, 1.6], [4.2, 3.0]]),
+  B: sampleWaypoints([[7, 1], [7.2, 2.4], [6.6, 3.2], [7.3, 4.4], [6.6, 5.3], [5.2, 5.4], [4.0, 5.4], [3.4, 4.9], [2.2, 4.0]]),
+};
+const DEMO_LM = [
+  { id: 1, kind: 'exit', x: 4.0, y: 5.85 },
+  { id: 2, kind: 'exit', x: 7.85, y: 3.0 },
+  { id: 3, kind: 'extinguisher', x: 0.35, y: 4.3 },
+  { id: 4, kind: 'extinguisher', x: 6.3, y: 2.3 },
+];
+const demoT0 = performance.now();
+function demoState() {
+  const tSec = (performance.now() - demoT0) / 1000;
+  const frac = 0.72 + ((tSec / 60) % 0.28);    // start mostly explored, keep walking, loop
+  const dogsOut = {}, seen = {};
+  for (const [id, P] of Object.entries(DEMO_PATHS)) {
+    const n = Math.max(2, Math.floor(P.length * frac));
+    const path = P.slice(0, n), last = path[n - 1], prev = path[n - 2];
+    dogsOut[id] = { x: last[0], y: last[1], heading_deg: Math.atan2(last[1] - prev[1], last[0] - prev[0]) * 180 / Math.PI, path, t: Date.now() / 1000 };
+    for (const lm of DEMO_LM) if (path.some(p => Math.hypot(p[0] - lm.x, p[1] - lm.y) < 1.9)) (seen[lm.id] ||= []).push(id);
+  }
+  const landmarks = DEMO_LM.filter(l => seen[l.id]).map(l => ({ ...l, dogs: seen[l.id], n_sightings: 3 * seen[l.id].length,
+    confidence: Math.min(0.97, 0.45 + 0.27 * seen[l.id].length) }));
+  return {
+    version: 0, t: Date.now() / 1000,
+    layout: { width_m: 8, depth_m: 6, boxes: [{ x: 1.0, y: 2.4, w: 1.6, h: 0.8, label: 'table' }, { x: 4.4, y: 3.9, w: 2.0, h: 0.9, label: 'sofa' }, { x: 5.2, y: 1.2, w: 0.6, h: 1.5, label: 'cabinet' }] },
+    dogs: dogsOut, landmarks,
+    synapse_log: [{ seq: 1, dog: 'A', label: 'extinguisher', t: Date.now() / 1000 - 40, n_weights: 212 },
+                  { seq: 2, dog: 'B', label: 'exit', t: Date.now() / 1000 - 7, n_weights: 318 }],
+    stats: {},
+  };
+}
+function demoRoute(x, y) {
+  const exits = DEMO_LM.filter(l => l.kind === 'exit' && lms[l.id]);
+  if (!exits.length) return { path: [], error: 'no exit known' };
+  let best = null;
+  for (const e of exits) {
+    const path = Math.abs(e.y - 5.85) < 0.2 ? [[x, y], [x < 3 ? 3.2 : x, Math.max(y, 4.9)], [3.5, 5.3], [e.x, e.y]] : [[x, y], [x, e.y], [e.x, e.y]];
+    let L = 0; for (let k = 1; k < path.length; k++) L += Math.hypot(path[k][0] - path[k - 1][0], path[k][1] - path[k - 1][1]);
+    if (!best || L < best.length_m) best = { path, length_m: L, exit: e };
+  }
+  return best;
+}
+
+// ---------- view controls ----------
+function resetView() {
+  const r = Math.max(W, D);
+  camera.position.set(-r * 0.15, r * 0.95, r * 1.12);
+  controls.target.set(0, 0, 0.2); controls.update();
+}
+$('rotBtn').onclick = () => { controls.autoRotate = !controls.autoRotate; $('rotBtn').classList.toggle('on', controls.autoRotate); };
+$('resetBtn').onclick = resetView;
+$('topBtn').onclick = () => { camera.position.set(0, Math.max(W, D) * 1.55, 0.01); controls.target.set(0, 0, 0); controls.autoRotate = false; $('rotBtn').classList.remove('on'); };
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight); labelR.setSize(innerWidth, innerHeight);
+});
+
+// ---------- animation loop ----------
+const clock = new THREE.Clock();
+function frame() {
+  requestAnimationFrame(frame);
+  const dt = Math.min(0.1, clock.getDelta()), t = clock.elapsedTime;
+  const k = 1 - Math.exp(-dt * 5);
+  for (const o of Object.values(dogs)) {
+    if (!o.target || !o.pos) continue;
+    const px = o.pos.x, py = o.pos.y;
+    o.pos.x += (o.target.x - o.pos.x) * k; o.pos.y += (o.target.y - o.pos.y) * k;
+    let dy = o.target.yaw - o.yaw; dy = Math.atan2(Math.sin(dy), Math.cos(dy)); o.yaw += dy * k;
+    o.speed = o.speed * 0.9 + 0.1 * Math.hypot(o.pos.x - px, o.pos.y - py) / Math.max(dt, 1e-3);
+    o.group.position.copy(toW(o.pos.x, o.pos.y, 0));
+    o.group.rotation.y = o.yaw;
+    const sw = Math.min(1, o.speed * 4) * 0.6 * Math.sin(t * 12);
+    o.legs.forEach((l, i) => l.rotation.z = (i === 0 || i === 3 ? sw : -sw));
+    o.halo.scale.setScalar(1 + 0.12 * Math.sin(t * 3));
+    o.halo.material.opacity = o.online ? 0.75 : 0.2;
+    o.group.visible = true;
+  }
+  // landmarks rise in
+  const now = performance.now();
+  for (const o of Object.values(lms)) {
+    const age = (now - o.born) / 1000;
+    const rise = 1 - Math.pow(1 - Math.min(1, age / 1.2), 3);
+    const hs = (0.55 + 0.45 * o.conf) * rise;
+    o.inner.scale.set(1, Math.max(0.001, hs), 1);
+    o.inner.position.y = 0;
+    for (const m of o.mats) m.opacity = 0.35 + 0.65 * o.conf;
+    o.lab.position.y = o.labelH * hs + 0.12 + 0.04 * Math.sin(t * 2 + o.born);
+    o.lab.element.style.opacity = rise;
+    o.badge.rotation.y = t * 0.6;
+    o.beam.material.opacity = 0.05 + 0.06 * o.conf + (age < 2 ? 0.25 * (1 - age / 2) : 0);
+  }
+  // floor reveal fade-in
+  let changed = false;
+  for (let i = 0; i < lit.length; i++) {
+    if (litTarget[i] && lit[i] < 1) { lit[i] = Math.min(1, lit[i] + dt * 1.2); changed = true; }
+  }
+  if (changed) drawFloor();
+  // chevrons
+  if (routeCurve) {
+    const L = routeCurve.getLength();
+    for (const c of chevrons) {
+      const u = (c.userData.off + t * 0.55 / Math.max(L, 0.5)) % 1;
+      const p = routeCurve.getPointAt(u), tg = routeCurve.getTangentAt(u);
+      c.position.set(p.x, p.y + 0.07, p.z);
+      c.rotation.set(-Math.PI / 2, 0, Math.atan2(-tg.z, tg.x));
+    }
+  }
+  controls.update();
+  renderer.render(scene, camera);
+  labelR.render(scene, camera);
+}
+frame();
+</script>
+<script>
+(function () {  // scout's live picture, ~1 Hz (proxied by serve_3d.py)
+  const img = document.getElementById("swarmImg"), no = document.getElementById("swarmNo");
+  img.onerror = () => { img.style.display = "none"; no.style.display = "block"; };
+  img.onload = () => { img.style.display = "block"; no.style.display = "none"; };
+  const tick = () => { img.src = "/frame.jpg?dog=A&t=" + Date.now(); };
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>

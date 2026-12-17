@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HiveFly camera to 3-D</title>
+<style>
+:root{--bg:#070a0f;--panel:rgba(14,19,26,.82);--line:rgba(120,150,180,.22);--text:#e8eef5;--muted:#8fa0b3;--dogA:#56B4E9}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);overflow:hidden;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+#stage{position:fixed;inset:0}
+.hud{position:fixed;left:24px;top:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  padding:18px 22px 16px;width:430px;backdrop-filter:blur(8px);box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.hud h1{margin:0 0 2px;font-size:26px;font-weight:800;letter-spacing:.3px;display:flex;align-items:center;gap:10px}
+.live{display:inline-block;width:11px;height:11px;border-radius:50%;background:#555;flex:none}
+.live.on{background:#21d07a;box-shadow:0 0 12px #21d07a;animation:pulse 1.6s infinite}
+.live.warn{background:#F0E442;box-shadow:0 0 10px #F0E442}
+@keyframes pulse{50%{opacity:.45}}
+.sub{font-size:14px;color:var(--muted);margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.stat{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:11px;padding:8px 12px}
+.stat .k{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.9px;font-weight:650}
+.stat .v{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.15}
+.stat .s{font-size:12px;color:var(--muted);white-space:nowrap}
+.meta{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;line-height:1.6}
+.meta b{color:var(--text);font-weight:650}
+.pip{position:fixed;left:24px;bottom:52px;display:flex;gap:14px}
+.pip figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;
+  backdrop-filter:blur(8px);box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.pip img{display:block;width:384px;height:288px;object-fit:cover;border-radius:8px;background:#0b1017}
+.pip figcaption{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.9px;font-weight:650;margin:0 2px 8px;
+  display:flex;justify-content:space-between}
+.ramp{display:inline-block;width:90px;height:8px;border-radius:4px;vertical-align:1px;margin:0 6px;
+  background:linear-gradient(90deg,#7a0403,#f05b12,#e1dd37,#4bf4a1,#28bceb,#30123b)}
+.foot{position:fixed;left:24px;bottom:16px;font-size:13px;color:var(--muted);opacity:.9}
+.hint{position:fixed;right:24px;bottom:16px;font-size:13px;color:var(--muted);opacity:.75}
+.legend{position:fixed;right:24px;top:22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:10px 14px;font-size:13px;color:var(--muted);line-height:1.7;backdrop-filter:blur(8px)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div class="hud">
+  <h1><span id="live" class="live"></span>HiveFly: camera &rarr; 3-D (live)</h1>
+  <div class="sub">Robot-dog camera frames, lifted into the room by monocular depth</div>
+  <div class="stats">
+    <div class="stat"><div class="k">Points mapped</div><div class="v" id="nPts">0</div><div class="s">5 cm voxels</div></div>
+    <div class="stat"><div class="k">Frames</div><div class="v" id="nFr">0</div><div class="s" id="fps">-- fps</div></div>
+    <div class="stat"><div class="k">Dog pose</div><div class="v" id="hd" style="font-size:22px;padding-top:5px">--</div><div class="s" id="xy">x -- y --</div></div>
+  </div>
+  <div class="meta">
+    Model <b id="model">--</b><br>
+    Camera <b id="cam">--</b> &middot; Pose <b id="psrc">--</b>
+  </div>
+</div>
+<div class="legend">
+  <div><i style="background:#56B4E9"></i>Dog A + camera frustum (60&deg; HFOV)</div>
+  <div><i style="background:linear-gradient(90deg,#c9a27a,#6d8aa6)"></i>Points: true pixel colour</div>
+  <div><i style="background:#2a3a4c"></i>Floor grid, 0.5 m cells</div>
+</div>
+<div class="pip">
+  <figure><figcaption><span>Live camera</span><span id="camAge"></span></figcaption><img id="imgF" alt="camera"></figure>
+  <figure><figcaption><span>Estimated depth</span><span>near<span class="ramp"></span>4 m</span></figcaption><img id="imgD" alt="depth"></figure>
+</div>
+<div class="foot">Depth is estimated from a single camera by a neural network; positions use the dog's dead-reckoned pose. Not a survey-grade map.</div>
+<div class="hint">drag to orbit &middot; scroll to zoom</div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const $ = id => document.getElementById(id);
+// room frame (x, y, z-up, metres) -> three.js (x, z, -y)
+const R = (x, y, z) => new THREE.Vector3(x, z, -y);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.setClearColor(0x070a0f);
+$('stage').appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0x070a0f, 9, 22);
+const camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.02, 100);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.autoRotate = true;
+controls.autoRotateSpeed = 0.45;
+scene.add(new THREE.AmbientLight(0xffffff, 0.8));
+
+let W = 3, D = 3, roomGroup = null;
+function buildRoom(w, d) {
+  if (roomGroup) scene.remove(roomGroup);
+  W = w; D = d;
+  roomGroup = new THREE.Group();
+  const n = Math.max(1, Math.round(Math.max(w, d) / 0.5));
+  const s = Math.max(w, d);
+  const grid = new THREE.GridHelper(s, n, 0x3a5068, 0x1d2a38);
+  grid.position.copy(R(w / 2, d / 2, 0));
+  roomGroup.add(grid);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(w, d),
+    new THREE.MeshBasicMaterial({ color: 0x0d141c, transparent: true, opacity: 0.85 }));
+  floor.rotation.x = -Math.PI / 2; floor.position.copy(R(w / 2, d / 2, -0.002));
+  roomGroup.add(floor);
+  const edge = [R(0,0,0), R(w,0,0), R(w,d,0), R(0,d,0), R(0,0,0)];
+  roomGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(edge),
+    new THREE.LineBasicMaterial({ color: 0x56708c })));
+  // faint wall posts to give scale (1 m tall)
+  const posts = [];
+  for (const [x, y] of [[0,0],[w,0],[w,d],[0,d]]) posts.push(R(x,y,0), R(x,y,1));
+  roomGroup.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(posts),
+    new THREE.LineBasicMaterial({ color: 0x2c3e52 })));
+  scene.add(roomGroup);
+  controls.target.copy(R(w / 2, d / 2, 0.3));
+  camera.position.copy(R(w / 2 - w * 0.95, d / 2 - d * 1.25, Math.max(w, d) * 0.95));
+}
+buildRoom(3, 3);
+
+// ---- point cloud (growing buffer, incremental updates)
+const CAP = 160000;
+const pos = new Float32Array(CAP * 3), col = new Float32Array(CAP * 3);
+const geom = new THREE.BufferGeometry();
+geom.setAttribute('position', new THREE.BufferAttribute(pos, 3).setUsage(THREE.DynamicDrawUsage));
+geom.setAttribute('color', new THREE.BufferAttribute(col, 3).setUsage(THREE.DynamicDrawUsage));
+geom.setDrawRange(0, 0);
+const cloud = new THREE.Points(geom, new THREE.PointsMaterial({ size: 3.5, sizeAttenuation: false, vertexColors: true }));
+cloud.frustumCulled = false;
+scene.add(cloud);
+const index = new Map();
+let count = 0, version = 0;
+
+async function pullCloud() {
+  try {
+    const r = await fetch(`/cloud?since=${version}`, { cache: 'no-store' });
+    const j = await r.json();
+    if (j.version < version) { index.clear(); count = 0; }   // server restarted
+    for (const p of j.pts) {
+      const k = p[0] + ',' + p[1] + ',' + p[2];
+      let i = index.get(k);
+      if (i === undefined) { if (count >= CAP) continue; i = count++; index.set(k, i); }
+      pos[i*3] = p[0] / 100; pos[i*3+1] = p[2] / 100; pos[i*3+2] = -p[1] / 100;
+      col[i*3] = (p[3] / 255) ** 2.2; col[i*3+1] = (p[4] / 255) ** 2.2; col[i*3+2] = (p[5] / 255) ** 2.2;
+    }
+    version = j.version;
+    if (j.pts.length) {
+      geom.attributes.position.needsUpdate = true;
+      geom.attributes.color.needsUpdate = true;
+      geom.setDrawRange(0, count);
+    }
+    $('nPts').textContent = count.toLocaleString();
+    if (j.pts.length) fitView(j.pts);
+  } catch (e) {}
+  setTimeout(pullCloud, 400);
+}
+
+// keep room + cloud in view: refit the orbit target when the cloud grows past the framed box
+const bb = { x0: 0, x1: 3, y0: 0, y1: 3 }; let fitted = '';
+function fitView(pts) {
+  for (const p of pts) {
+    const x = p[0] / 100, y = p[1] / 100;
+    if (x < bb.x0) bb.x0 = x; if (x > bb.x1) bb.x1 = x; if (y < bb.y0) bb.y0 = y; if (y > bb.y1) bb.y1 = y;
+  }
+  const key = [bb.x0, bb.x1, bb.y0, bb.y1].map(v => Math.round(v * 2)).join();
+  if (key === fitted) return;
+  fitted = key;
+  const cx = (bb.x0 + bb.x1) / 2, cy = (bb.y0 + bb.y1) / 2, ext = Math.max(bb.x1 - bb.x0, bb.y1 - bb.y0, 3);
+  const off = camera.position.clone().sub(controls.target).normalize().multiplyScalar(ext * 1.55);
+  controls.target.copy(R(cx, cy, 0.3));
+  camera.position.copy(controls.target).add(off);
+  scene.fog.near = ext * 1.5; scene.fog.far = ext * 4;
+}
+
+// ---- dog marker + camera frustum
+const dog = new THREE.Group();
+const body = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.09, 0.14),
+  new THREE.MeshBasicMaterial({ color: 0x56B4E9 }));
+body.position.set(0, 0.07, 0);
+dog.add(body);
+const nose = new THREE.Mesh(new THREE.ConeGeometry(0.05, 0.1, 16), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+nose.rotation.z = -Math.PI / 2; nose.position.set(0.17, 0.07, 0);
+dog.add(nose);
+// frustum: apex at camera (x fwd in local), 60 deg HFOV, 4:3, 0.8 m long
+{
+  const L = 0.8, hw = L * Math.tan(Math.PI / 6), hh = hw * 0.75, a = new THREE.Vector3(0.13, 0.12, 0);
+  const c = [[L, hh, -hw], [L, hh, hw], [L, -hh, hw], [L, -hh, -hw]].map(([x, y, z]) => new THREE.Vector3(a.x + x, a.y + y, z));
+  const seg = [];
+  for (let i = 0; i < 4; i++) { seg.push(a, c[i], c[i], c[(i + 1) % 4]); }
+  dog.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(seg),
+    new THREE.LineBasicMaterial({ color: 0x56B4E9, transparent: true, opacity: 0.9 })));
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(hw * 2, hh * 2),
+    new THREE.MeshBasicMaterial({ color: 0x56B4E9, transparent: true, opacity: 0.08, side: THREE.DoubleSide }));
+  face.rotation.y = Math.PI / 2; face.position.set(a.x + L, a.y, 0);
+  dog.add(face);
+}
+scene.add(dog);
+const ring = new THREE.Mesh(new THREE.RingGeometry(0.17, 0.2, 40),
+  new THREE.MeshBasicMaterial({ color: 0x56B4E9, transparent: true, opacity: 0.5, side: THREE.DoubleSide }));
+ring.rotation.x = -Math.PI / 2;
+scene.add(ring);
+
+let layoutKey = '';
+async function pullPose() {
+  try {
+    const j = await (await fetch('/pose', { cache: 'no-store' })).json();
+    dog.position.copy(R(j.x, j.y, 0));
+    dog.rotation.y = j.heading_deg * Math.PI / 180;   // CCW about room z == three +y
+    ring.position.copy(R(j.x, j.y, 0.003));
+    $('nFr').textContent = j.frames.toLocaleString();
+    $('fps').textContent = `${j.fps.toFixed(1)} fps · ${j.infer_ms} ms net`;
+    $('hd').textContent = `${Math.round(j.heading_deg)}°`;
+    $('xy').textContent = `x ${j.x.toFixed(2)}  y ${j.y.toFixed(2)} m`;
+    $('model').textContent = j.model.split('/').pop() + (j.metric ? ' (metric)' : ' (relative, rescaled)') + ' · ' + j.device;
+    $('cam').textContent = j.camera_ok ? 'XIAO live' : j.camera_source;
+    $('psrc').textContent = j.pose_source;
+    $('live').className = 'live ' + (j.camera_ok ? 'on' : 'warn');
+    const k = j.layout.width_m + 'x' + j.layout.depth_m;
+    if (k !== layoutKey) { layoutKey = k; buildRoom(j.layout.width_m, j.layout.depth_m); }
+  } catch (e) { $('live').className = 'live'; }
+  setTimeout(pullPose, 500);
+}
+
+// ---- picture-in-picture, ~3 Hz, swap only after load to avoid flicker
+function pip(id, url) {
+  const img = $(id);
+  const tick = () => {
+    const n = new Image();
+    n.onload = () => { img.src = n.src; setTimeout(tick, 330); };
+    n.onerror = () => setTimeout(tick, 1000);
+    n.src = url + '?t=' + Date.now();
+  };
+  tick();
+}
+pip('imgF', '/frame.jpg'); pip('imgD', '/depth.jpg');
+pullCloud(); pullPose();
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

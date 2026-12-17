@@ -1,0 +1,14 @@
+CLAUDE.md
+.venv*/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.npz
+
+# Camera firmware builds contain the Wi-Fi password in plain text
+vdog/hive/xiao/hivecam/wifi_config.h
+vdog/hive/xiao/hivecam/build/
+
+# Runs write here. The few files the README, tests and replay need are added with `git add -f`
+results/
+room/photos/

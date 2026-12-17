@@ -1,0 +1,3255 @@
+{
+ "rows": [
+  {
+   "brain": "connectome",
+   "pose_heading": "gyro",
+   "n_dogs": 1,
+   "n_seeds": 3,
+   "found": [
+    2.667,
+    0.471
+   ],
+   "found_per_seed": [
+    2,
+    3,
+    3
+   ],
+   "mean_err_m": [
+    0.176,
+    0.064
+   ],
+   "err_per_seed": [
+    0.092,
+    0.188,
+    0.248
+   ],
+   "time_to_all_s": [
+    null,
+    null
+   ],
+   "all_found_runs": 0,
+   "explored_frac": [
+    0.282,
+    0.024
+   ],
+   "true_explored_frac": [
+    0.245,
+    0.076
+   ],
+   "false": [
+    1,
+    0.816
+   ]
+  },
+  {
+   "brain": "connectome",
+   "pose_heading": "gyro",
+   "n_dogs": 2,
+   "n_seeds": 3,
+   "found": [
+    4,
+    0.0
+   ],
+   "found_per_seed": [
+    4,
+    4,
+    4
+   ],
+   "mean_err_m": [
+    0.163,
+    0.005
+   ],
+   "err_per_seed": [
+    0.165,
+    0.156,
+    0.169
+   ],
+   "time_to_all_s": [
+    52.5,
+    12.434
+   ],
+   "all_found_runs": 3,
+   "explored_frac": [
+    0.515,
+    0.012
+   ],
+   "true_explored_frac": [
+    0.469,
+    0.059
+   ],
+   "false": [
+    2.333,
+    0.471
+   ]
+  },
+  {
+   "brain": "connectome",
+   "pose_heading": "ring",
+   "n_dogs": 1,
+   "n_seeds": 3,
+   "found": [
+    2.333,
+    0.471
+   ],
+   "found_per_seed": [
+    2,
+    2,
+    3
+   ],
+   "mean_err_m": [
+    0.423,
+    0.107
+   ],
+   "err_per_seed": [
+    0.282,
+    0.542,
+    0.444
+   ],
+   "time_to_all_s": [
+    null,
+    null
+   ],
+   "all_found_runs": 0,
+   "explored_frac": [
+    0.299,
+    0.024
+   ],
+   "true_explored_frac": [
+    0.241,
+    0.017
+   ],
+   "false": [
+    2,
+    0.816
+   ]
+  },
+  {
+   "brain": "connectome",
+   "pose_heading": "ring",
+   "n_dogs": 2,
+   "n_seeds": 3,
+   "found": [
+    4,
+    0.0
+   ],
+   "found_per_seed": [
+    4,
+    4,
+    4
+   ],
+   "mean_err_m": [
+    0.369,
+    0.04
+   ],
+   "err_per_seed": [
+    0.346,
+    0.425,
+    0.337
+   ],
+   "time_to_all_s": [
+    58.2,
+    16.45
+   ],
+   "all_found_runs": 3,
+   "explored_frac": [
+    0.513,
+    0.027
+   ],
+   "true_explored_frac": [
+    0.438,
+    0.064
+   ],
+   "false": [
+    5,
+    0.816
+   ]
+  },
+  {
+   "brain": "baseline",
+   "pose_heading": "ring",
+   "n_dogs": 1,
+   "n_seeds": 3,
+   "found": [
+    2.667,
+    0.471
+   ],
+   "found_per_seed": [
+    3,
+    2,
+    3
+   ],
+   "mean_err_m": [
+    0.155,
+    0.105
+   ],
+   "err_per_seed": [
+    0.181,
+    0.015,
+    0.268
+   ],
+   "time_to_all_s": [
+    null,
+    null
+   ],
+   "all_found_runs": 0,
+   "explored_frac": [
+    0.245,
+    0.027
+   ],
+   "true_explored_frac": [
+    0.212,
+    0.06
+   ],
+   "false": [
+    1.667,
+    1.247
+   ]
+  },
+  {
+   "brain": "baseline",
+   "pose_heading": "ring",
+   "n_dogs": 2,
+   "n_seeds": 3,
+   "found": [
+    4,
+    0.0
+   ],
+   "found_per_seed": [
+    4,
+    4,
+    4
+   ],
+   "mean_err_m": [
+    0.138,
+    0.042
+   ],
+   "err_per_seed": [
+    0.107,
+    0.11,
+    0.198
+   ],
+   "time_to_all_s": [
+    58.267,
+    5.437
+   ],
+   "all_found_runs": 3,
+   "explored_frac": [
+    0.499,
+    0.03
+   ],
+   "true_explored_frac": [
+    0.474,
+    0.019
+   ],
+   "false": [
+    1.667,
+    0.471
+   ]
+  },
+  {
+   "brain": "rewired",
+   "pose_heading": "ring",
+   "n_dogs": 1,
+   "n_seeds": 3,
+   "found": [
+    2.667,
+    0.471
+   ],
+   "found_per_seed": [
+    3,
+    2,
+    3
+   ],
+   "mean_err_m": [
+    0.393,
+    0.166
+   ],
+   "err_per_seed": [
+    0.165,
+    0.556,
+    0.457
+   ],
+   "time_to_all_s": [
+    null,
+    null
+   ],
+   "all_found_runs": 0,
+   "explored_frac": [
+    0.279,
+    0.03
+   ],
+   "true_explored_frac": [
+    0.248,
+    0.047
+   ],
+   "false": [
+    1.333,
+    0.471
+   ]
+  },
+  {
+   "brain": "rewired",
+   "pose_heading": "ring",
+   "n_dogs": 2,
+   "n_seeds": 3,
+   "found": [
+    3.667,
+    0.471
+   ],
+   "found_per_seed": [
+    3,
+    4,
+    4
+   ],
+   "mean_err_m": [
+    0.245,
+    0.086
+   ],
+   "err_per_seed": [
+    0.13,
+    0.338,
+    0.267
+   ],
+   "time_to_all_s": [
+    64.05,
+    10.65
+   ],
+   "all_found_runs": 2,
+   "explored_frac": [
+    0.497,
+    0.08
+   ],
+   "true_explored_frac": [
+    0.451,
+    0.047
+   ],
+   "false": [
+    2.333,
+    0.471
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "connectome",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 2,
+   "found_idx": [
+    0,
+    2
+   ],
+   "mean_err_m": 0.282,
+   "errs_m": [
+    0.221,
+    0.344
+   ],
+   "false": 1,
+   "n_landmarks": 4,
+   "explored_frac": 0.3205,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 4.0,
+    "2": 1.0
+   },
+   "true_explored_frac": 0.2604,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.393,
+     "y": 3.576,
+     "confidence": 0.837,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 1.544,
+     "y": 5.711,
+     "confidence": 0.9,
+     "n_sightings": 13,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.753,
+     "y": 5.791,
+     "confidence": 0.483,
+     "n_sightings": 7,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "extinguisher",
+     "x": 0.062,
+     "y": 4.856,
+     "confidence": 0.185,
+     "n_sightings": 2,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 32,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_connectome_ring_s0/node_A_20261205_130906.jsonl"
+   ],
+   "name": "A_connectome_ring_s0"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "connectome",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 2,
+   "found_idx": [
+    0,
+    2
+   ],
+   "mean_err_m": 0.542,
+   "errs_m": [
+    0.716,
+    0.369
+   ],
+   "false": 2,
+   "n_landmarks": 4,
+   "explored_frac": 0.2662,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 4.0,
+    "2": 1.0
+   },
+   "true_explored_frac": 0.2188,
+   "landmarks": [
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 1.315,
+     "y": 5.921,
+     "confidence": 0.944,
+     "n_sightings": 20,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "extinguisher",
+     "x": 0.411,
+     "y": 3.678,
+     "confidence": 0.86,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "extinguisher",
+     "x": 0.598,
+     "y": 5.102,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 0.744,
+     "y": 1.315,
+     "confidence": 0.062,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 33,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_connectome_ring_s1/node_A_20261205_130906.jsonl"
+   ],
+   "name": "A_connectome_ring_s1"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "connectome",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    2,
+    3
+   ],
+   "mean_err_m": 0.444,
+   "errs_m": [
+    0.21,
+    0.419,
+    0.704
+   ],
+   "false": 3,
+   "n_landmarks": 6,
+   "explored_frac": 0.3105,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 4.0,
+    "2": 1.0,
+    "3": 77.6
+   },
+   "true_explored_frac": 0.2448,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.453,
+     "y": 3.487,
+     "confidence": 0.84,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 1.524,
+     "y": 5.539,
+     "confidence": 0.887,
+     "n_sightings": 12,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.753,
+     "y": 5.806,
+     "confidence": 0.372,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "extinguisher",
+     "x": 3.298,
+     "y": 0.0,
+     "confidence": 0.08,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 5.128,
+     "y": 1.176,
+     "confidence": 0.229,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 5.681,
+     "y": 0.931,
+     "confidence": 0.084,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 33,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_connectome_ring_s2/node_A_20261205_130906.jsonl"
+   ],
+   "name": "A_connectome_ring_s2"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "connectome",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.346,
+   "errs_m": [
+    0.202,
+    0.283,
+    0.308,
+    0.591
+   ],
+   "false": 5,
+   "n_landmarks": 10,
+   "explored_frac": 0.5468,
+   "n_truth": 4,
+   "time_to_all_s": 73.6,
+   "first_found_s": {
+    "0": 4.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 73.6
+   },
+   "true_explored_frac": 0.5,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 4.221,
+     "confidence": 0.925,
+     "n_sightings": 15,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 1.445,
+     "y": 5.733,
+     "confidence": 0.886,
+     "n_sightings": 12,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.357,
+     "y": 3.575,
+     "confidence": 0.837,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 0.658,
+     "y": 5.756,
+     "confidence": 0.525,
+     "n_sightings": 7,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "exit",
+     "x": 2.179,
+     "y": 5.337,
+     "confidence": 0.106,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 0.16,
+     "y": 4.663,
+     "confidence": 0.185,
+     "n_sightings": 2,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L8",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.814,
+     "confidence": 0.098,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L9",
+     "kind": "extinguisher",
+     "x": 2.915,
+     "y": 4.088,
+     "confidence": 0.081,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L10",
+     "kind": "extinguisher",
+     "x": 5.187,
+     "y": 0.151,
+     "confidence": 0.081,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L11",
+     "kind": "extinguisher",
+     "x": 4.444,
+     "y": 0.44,
+     "confidence": 0.435,
+     "n_sightings": 6,
+     "dogs": [
+      "B"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 32,
+     "confirmed": 2,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 870,
+     "sightings": 24,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_connectome_ring_s0/node_A_20261205_130906.jsonl",
+    "results/hive/twodog/traces/AB_connectome_ring_s0/node_B_20261205_130906.jsonl"
+   ],
+   "name": "AB_connectome_ring_s0"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "connectome",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.425,
+   "errs_m": [
+    0.202,
+    0.373,
+    0.379,
+    0.745
+   ],
+   "false": 6,
+   "n_landmarks": 13,
+   "explored_frac": 0.4808,
+   "n_truth": 4,
+   "time_to_all_s": 35.4,
+   "first_found_s": {
+    "0": 4.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 35.4
+   },
+   "true_explored_frac": 0.349,
+   "landmarks": [
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 1.639,
+     "y": 5.652,
+     "confidence": 0.301,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 4.13,
+     "confidence": 0.904,
+     "n_sightings": 13,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.423,
+     "y": 3.665,
+     "confidence": 0.862,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 0.644,
+     "y": 5.753,
+     "confidence": 0.43,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 3.255,
+     "y": 0.052,
+     "confidence": 0.08,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 4.275,
+     "y": 0.814,
+     "confidence": 0.295,
+     "n_sightings": 4,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L8",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.918,
+     "confidence": 0.444,
+     "n_sightings": 6,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L9",
+     "kind": "extinguisher",
+     "x": 4.827,
+     "y": 0.151,
+     "confidence": 0.674,
+     "n_sightings": 5,
+     "dogs": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "id": "L10",
+     "kind": "extinguisher",
+     "x": 5.642,
+     "y": 0.044,
+     "confidence": 0.3,
+     "n_sightings": 4,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L11",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.304,
+     "confidence": 0.177,
+     "n_sightings": 2,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L12",
+     "kind": "extinguisher",
+     "x": 6.47,
+     "y": 0.0,
+     "confidence": 0.235,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L13",
+     "kind": "extinguisher",
+     "x": 7.316,
+     "y": 0.0,
+     "confidence": 0.301,
+     "n_sightings": 4,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L14",
+     "kind": "extinguisher",
+     "x": 8.0,
+     "y": 0.0,
+     "confidence": 0.084,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 39,
+     "confirmed": 1,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 24,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_connectome_ring_s1/node_A_20261205_130906.jsonl",
+    "results/hive/twodog/traces/AB_connectome_ring_s1/node_B_20261205_130906.jsonl"
+   ],
+   "name": "AB_connectome_ring_s1"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "connectome",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.337,
+   "errs_m": [
+    0.246,
+    0.265,
+    0.4,
+    0.438
+   ],
+   "false": 4,
+   "n_landmarks": 8,
+   "explored_frac": 0.5126,
+   "n_truth": 4,
+   "time_to_all_s": 65.6,
+   "first_found_s": {
+    "0": 4.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 65.6
+   },
+   "true_explored_frac": 0.4635,
+   "landmarks": [
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 4.24,
+     "confidence": 0.918,
+     "n_sightings": 14,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 1.576,
+     "y": 5.501,
+     "confidence": 0.867,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.434,
+     "y": 3.487,
+     "confidence": 0.84,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "exit",
+     "x": 0.758,
+     "y": 5.762,
+     "confidence": 0.494,
+     "n_sightings": 7,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.614,
+     "confidence": 0.088,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L8",
+     "kind": "extinguisher",
+     "x": 5.432,
+     "y": 0.0,
+     "confidence": 0.294,
+     "n_sightings": 4,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L9",
+     "kind": "extinguisher",
+     "x": 4.435,
+     "y": 0.098,
+     "confidence": 0.853,
+     "n_sightings": 13,
+     "dogs": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "id": "L11",
+     "kind": "extinguisher",
+     "x": 6.004,
+     "y": 1.646,
+     "confidence": 0.078,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 868,
+     "sightings": 34,
+     "confirmed": 2,
+     "poses": 434
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 27,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_connectome_ring_s2/node_A_20261205_130906.jsonl",
+    "results/hive/twodog/traces/AB_connectome_ring_s2/node_B_20261205_130906.jsonl"
+   ],
+   "name": "AB_connectome_ring_s2"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "gyro",
+   "brain": "connectome",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 2,
+   "found_idx": [
+    0,
+    2
+   ],
+   "mean_err_m": 0.092,
+   "errs_m": [
+    0.102,
+    0.082
+   ],
+   "false": 1,
+   "n_landmarks": 3,
+   "explored_frac": 0.282,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 1.0,
+    "2": 1.0
+   },
+   "true_explored_frac": 0.276,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.085,
+     "y": 3.526,
+     "confidence": 0.837,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.587,
+     "y": 5.849,
+     "confidence": 0.942,
+     "n_sightings": 20,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.665,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 31,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_connectome_gyro_s0/node_A_20261205_130906.jsonl"
+   ],
+   "name": "A_connectome_gyro_s0"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "gyro",
+   "brain": "connectome",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    2,
+    3
+   ],
+   "mean_err_m": 0.188,
+   "errs_m": [
+    0.135,
+    0.043,
+    0.385
+   ],
+   "false": 2,
+   "n_landmarks": 6,
+   "explored_frac": 0.2521,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 1.0,
+    "2": 1.0,
+    "3": 35.3
+   },
+   "true_explored_frac": 0.1406,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.081,
+     "y": 3.63,
+     "confidence": 0.861,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.497,
+     "y": 5.862,
+     "confidence": 0.597,
+     "n_sightings": 9,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 3.667,
+     "y": 0.244,
+     "confidence": 0.404,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "extinguisher",
+     "x": 4.644,
+     "y": 0.014,
+     "confidence": 0.415,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 5.888,
+     "y": 0.0,
+     "confidence": 0.359,
+     "n_sightings": 5,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 6.733,
+     "y": 0.0,
+     "confidence": 0.163,
+     "n_sightings": 2,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 39,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_connectome_gyro_s1/node_A_20261205_130906.jsonl"
+   ],
+   "name": "A_connectome_gyro_s1"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "gyro",
+   "brain": "connectome",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    2,
+    3
+   ],
+   "mean_err_m": 0.248,
+   "errs_m": [
+    0.283,
+    0.161,
+    0.298
+   ],
+   "false": 0,
+   "n_landmarks": 4,
+   "explored_frac": 0.3105,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 1.0,
+    "2": 1.0,
+    "3": 78.6
+   },
+   "true_explored_frac": 0.3177,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.119,
+     "y": 3.454,
+     "confidence": 0.809,
+     "n_sightings": 9,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.65,
+     "y": 5.671,
+     "confidence": 0.933,
+     "n_sightings": 18,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.462,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 3.755,
+     "y": 0.219,
+     "confidence": 0.351,
+     "n_sightings": 5,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 870,
+     "sightings": 33,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_connectome_gyro_s2/node_A_20261205_130906.jsonl"
+   ],
+   "name": "A_connectome_gyro_s2"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "gyro",
+   "brain": "connectome",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.165,
+   "errs_m": [
+    0.132,
+    0.021,
+    0.07,
+    0.437
+   ],
+   "false": 2,
+   "n_landmarks": 6,
+   "explored_frac": 0.5192,
+   "n_truth": 4,
+   "time_to_all_s": 64.6,
+   "first_found_s": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 64.6
+   },
+   "true_explored_frac": 0.5052,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "exit",
+     "x": 7.947,
+     "y": 4.479,
+     "confidence": 0.917,
+     "n_sightings": 14,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "extinguisher",
+     "x": 0.077,
+     "y": 3.535,
+     "confidence": 0.837,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.572,
+     "y": 5.821,
+     "confidence": 0.949,
+     "n_sightings": 20,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.881,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.89,
+     "confidence": 0.327,
+     "n_sightings": 4,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 4.267,
+     "y": 0.396,
+     "confidence": 0.565,
+     "n_sightings": 9,
+     "dogs": [
+      "B"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 31,
+     "confirmed": 2,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 27,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_connectome_gyro_s0/node_A_20261205_130906.jsonl",
+    "results/hive/twodog/traces/AB_connectome_gyro_s0/node_B_20261205_130906.jsonl"
+   ],
+   "name": "AB_connectome_gyro_s0"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "gyro",
+   "brain": "connectome",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.156,
+   "errs_m": [
+    0.117,
+    0.131,
+    0.04,
+    0.334
+   ],
+   "false": 3,
+   "n_landmarks": 8,
+   "explored_frac": 0.4986,
+   "n_truth": 4,
+   "time_to_all_s": 35.4,
+   "first_found_s": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 35.4
+   },
+   "true_explored_frac": 0.3854,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.058,
+     "y": 3.639,
+     "confidence": 0.86,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 7.933,
+     "y": 4.37,
+     "confidence": 0.904,
+     "n_sightings": 13,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.55,
+     "y": 5.844,
+     "confidence": 0.581,
+     "n_sightings": 9,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 3.721,
+     "y": 0.234,
+     "confidence": 0.408,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.732,
+     "confidence": 0.251,
+     "n_sightings": 3,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 4.586,
+     "y": 0.0,
+     "confidence": 0.308,
+     "n_sightings": 4,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 5.657,
+     "y": 0.0,
+     "confidence": 0.425,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L8",
+     "kind": "extinguisher",
+     "x": 6.779,
+     "y": 0.0,
+     "confidence": 0.241,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 39,
+     "confirmed": 1,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 16,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_connectome_gyro_s1/node_A_20261205_130906.jsonl",
+    "results/hive/twodog/traces/AB_connectome_gyro_s1/node_B_20261205_130906.jsonl"
+   ],
+   "name": "AB_connectome_gyro_s1"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "gyro",
+   "brain": "connectome",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.169,
+   "errs_m": [
+    0.278,
+    0.036,
+    0.158,
+    0.203
+   ],
+   "false": 2,
+   "n_landmarks": 6,
+   "explored_frac": 0.5258,
+   "n_truth": 4,
+   "time_to_all_s": 57.5,
+   "first_found_s": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 57.5
+   },
+   "true_explored_frac": 0.5156,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.119,
+     "y": 3.458,
+     "confidence": 0.809,
+     "n_sightings": 9,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.644,
+     "y": 5.676,
+     "confidence": 0.939,
+     "n_sightings": 18,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 7.937,
+     "y": 4.466,
+     "confidence": 0.903,
+     "n_sightings": 13,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.97,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.987,
+     "confidence": 0.247,
+     "n_sightings": 3,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L8",
+     "kind": "extinguisher",
+     "x": 4.001,
+     "y": 0.253,
+     "confidence": 0.894,
+     "n_sightings": 17,
+     "dogs": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 34,
+     "confirmed": 2,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 27,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_connectome_gyro_s2/node_A_20261205_130906.jsonl",
+    "results/hive/twodog/traces/AB_connectome_gyro_s2/node_B_20261205_130906.jsonl"
+   ],
+   "name": "AB_connectome_gyro_s2"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "rewired",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    2,
+    3
+   ],
+   "mean_err_m": 0.165,
+   "errs_m": [
+    0.223,
+    0.098,
+    0.173
+   ],
+   "false": 1,
+   "n_landmarks": 6,
+   "explored_frac": 0.2543,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 4.1,
+    "2": 4.1,
+    "3": 51.4
+   },
+   "true_explored_frac": 0.2031,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.127,
+     "y": 3.539,
+     "confidence": 0.795,
+     "n_sightings": 9,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.715,
+     "y": 5.759,
+     "confidence": 0.557,
+     "n_sightings": 8,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.576,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 3.876,
+     "y": 0.171,
+     "confidence": 0.167,
+     "n_sightings": 2,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "extinguisher",
+     "x": 4.396,
+     "y": 0.707,
+     "confidence": 0.785,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 5.252,
+     "y": 0.506,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 32,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_rewired_ring_s0/node_A_20261205_131038.jsonl"
+   ],
+   "name": "A_rewired_ring_s0"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "rewired",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 2,
+   "found_idx": [
+    0,
+    2
+   ],
+   "mean_err_m": 0.556,
+   "errs_m": [
+    0.606,
+    0.506
+   ],
+   "false": 2,
+   "n_landmarks": 5,
+   "explored_frac": 0.261,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 4.2,
+    "2": 4.2
+   },
+   "true_explored_frac": 0.2292,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.545,
+     "y": 3.706,
+     "confidence": 0.933,
+     "n_sightings": 16,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 1.364,
+     "y": 5.938,
+     "confidence": 0.929,
+     "n_sightings": 18,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "exit",
+     "x": 0.0,
+     "y": 5.868,
+     "confidence": 0.116,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 2.112,
+     "y": 6.0,
+     "confidence": 0.074,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 0.244,
+     "y": 2.596,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 870,
+     "sightings": 37,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_rewired_ring_s1/node_A_20261205_131038.jsonl"
+   ],
+   "name": "A_rewired_ring_s1"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "rewired",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    2,
+    3
+   ],
+   "mean_err_m": 0.457,
+   "errs_m": [
+    0.384,
+    0.257,
+    0.731
+   ],
+   "false": 1,
+   "n_landmarks": 5,
+   "explored_frac": 0.3217,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 4.1,
+    "2": 4.1,
+    "3": 70.5
+   },
+   "true_explored_frac": 0.3125,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.279,
+     "y": 3.483,
+     "confidence": 0.589,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.891,
+     "y": 5.699,
+     "confidence": 0.918,
+     "n_sightings": 17,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.471,
+     "y": 5.374,
+     "confidence": 0.061,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 0.0,
+     "y": 5.526,
+     "confidence": 0.119,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 3.27,
+     "y": 0.012,
+     "confidence": 0.511,
+     "n_sightings": 8,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 870,
+     "sightings": 33,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_rewired_ring_s2/node_A_20261205_131038.jsonl"
+   ],
+   "name": "A_rewired_ring_s2"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "rewired",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    1,
+    2
+   ],
+   "mean_err_m": 0.13,
+   "errs_m": [
+    0.137,
+    0.096,
+    0.158
+   ],
+   "false": 2,
+   "n_landmarks": 6,
+   "explored_frac": 0.3863,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 4.2,
+    "1": 4.2,
+    "2": 4.2
+   },
+   "true_explored_frac": 0.3958,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 4.418,
+     "confidence": 0.914,
+     "n_sightings": 14,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "extinguisher",
+     "x": 0.11,
+     "y": 3.454,
+     "confidence": 0.921,
+     "n_sightings": 16,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.523,
+     "y": 5.837,
+     "confidence": 0.941,
+     "n_sightings": 18,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.918,
+     "confidence": 0.249,
+     "n_sightings": 3,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 2.016,
+     "confidence": 0.066,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 0.051,
+     "y": 2.684,
+     "confidence": 0.403,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 870,
+     "sightings": 38,
+     "confirmed": 1,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 17,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_rewired_ring_s0/node_A_20261205_131038.jsonl",
+    "results/hive/twodog/traces/AB_rewired_ring_s0/node_B_20261205_131038.jsonl"
+   ],
+   "name": "AB_rewired_ring_s0"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "rewired",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.338,
+   "errs_m": [
+    0.519,
+    0.2,
+    0.358,
+    0.276
+   ],
+   "false": 3,
+   "n_landmarks": 12,
+   "explored_frac": 0.5703,
+   "n_truth": 4,
+   "time_to_all_s": 53.4,
+   "first_found_s": {
+    "0": 4.1,
+    "1": 4.1,
+    "2": 4.1,
+    "3": 53.4
+   },
+   "true_explored_frac": 0.4479,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.406,
+     "y": 3.633,
+     "confidence": 0.683,
+     "n_sightings": 8,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 1.214,
+     "y": 5.959,
+     "confidence": 0.933,
+     "n_sightings": 18,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 7.766,
+     "y": 4.421,
+     "confidence": 0.887,
+     "n_sightings": 12,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "exit",
+     "x": 7.809,
+     "y": 6.0,
+     "confidence": 0.081,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 0.081,
+     "y": 5.968,
+     "confidence": 0.27,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "exit",
+     "x": 3.351,
+     "y": 6.0,
+     "confidence": 0.064,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 3.621,
+     "y": 0.828,
+     "confidence": 0.078,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L8",
+     "kind": "extinguisher",
+     "x": 3.285,
+     "y": 1.884,
+     "confidence": 0.08,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L9",
+     "kind": "extinguisher",
+     "x": 4.225,
+     "y": 0.21,
+     "confidence": 0.535,
+     "n_sightings": 8,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L10",
+     "kind": "extinguisher",
+     "x": 3.244,
+     "y": 0.0,
+     "confidence": 0.337,
+     "n_sightings": 4,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L11",
+     "kind": "extinguisher",
+     "x": 0.268,
+     "y": 2.761,
+     "confidence": 0.071,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L12",
+     "kind": "extinguisher",
+     "x": 0.764,
+     "y": 4.119,
+     "confidence": 0.156,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 32,
+     "confirmed": 1,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 27,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_rewired_ring_s1/node_A_20261205_131038.jsonl",
+    "results/hive/twodog/traces/AB_rewired_ring_s1/node_B_20261205_131038.jsonl"
+   ],
+   "name": "AB_rewired_ring_s1"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "rewired",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.267,
+   "errs_m": [
+    0.536,
+    0.009,
+    0.282,
+    0.242
+   ],
+   "false": 2,
+   "n_landmarks": 7,
+   "explored_frac": 0.5352,
+   "n_truth": 4,
+   "time_to_all_s": 74.7,
+   "first_found_s": {
+    "0": 4.2,
+    "1": 4.2,
+    "2": 4.2,
+    "3": 74.7
+   },
+   "true_explored_frac": 0.5104,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "exit",
+     "x": 7.941,
+     "y": 4.5,
+     "confidence": 0.904,
+     "n_sightings": 13,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "extinguisher",
+     "x": 0.312,
+     "y": 3.496,
+     "confidence": 0.777,
+     "n_sightings": 8,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 1.103,
+     "y": 5.636,
+     "confidence": 0.924,
+     "n_sightings": 16,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 0.1,
+     "y": 5.757,
+     "confidence": 0.176,
+     "n_sightings": 2,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 0.053,
+     "y": 4.716,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.927,
+     "confidence": 0.3,
+     "n_sightings": 4,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L9",
+     "kind": "extinguisher",
+     "x": 3.955,
+     "y": 0.288,
+     "confidence": 0.844,
+     "n_sightings": 13,
+     "dogs": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 33,
+     "confirmed": 2,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 870,
+     "sightings": 24,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_rewired_ring_s2/node_A_20261205_131038.jsonl",
+    "results/hive/twodog/traces/AB_rewired_ring_s2/node_B_20261205_131038.jsonl"
+   ],
+   "name": "AB_rewired_ring_s2"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "baseline",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    2,
+    3
+   ],
+   "mean_err_m": 0.181,
+   "errs_m": [
+    0.188,
+    0.07,
+    0.284
+   ],
+   "false": 3,
+   "n_landmarks": 7,
+   "explored_frac": 0.2571,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 1.0,
+    "2": 1.0,
+    "3": 33.3
+   },
+   "true_explored_frac": 0.1406,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.073,
+     "y": 3.534,
+     "confidence": 0.836,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.603,
+     "y": 5.762,
+     "confidence": 0.676,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "extinguisher",
+     "x": 3.723,
+     "y": 0.112,
+     "confidence": 0.405,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 4.604,
+     "y": 0.0,
+     "confidence": 0.235,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "extinguisher",
+     "x": 5.735,
+     "y": 0.0,
+     "confidence": 0.415,
+     "n_sightings": 6,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 6.793,
+     "y": 0.0,
+     "confidence": 0.237,
+     "n_sightings": 3,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 7.492,
+     "y": 0.0,
+     "confidence": 0.163,
+     "n_sightings": 2,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 40,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_baseline_ring_s0/node_A_20261205_131038.jsonl"
+   ],
+   "name": "A_baseline_ring_s0"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "baseline",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 2,
+   "found_idx": [
+    0,
+    2
+   ],
+   "mean_err_m": 0.015,
+   "errs_m": [
+    0.005,
+    0.026
+   ],
+   "false": 2,
+   "n_landmarks": 4,
+   "explored_frac": 0.2073,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 1.1,
+    "2": 1.1
+   },
+   "true_explored_frac": 0.2083,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.043,
+     "y": 3.625,
+     "confidence": 0.862,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.597,
+     "y": 5.946,
+     "confidence": 0.974,
+     "n_sightings": 24,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.819,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 2.316,
+     "confidence": 0.08,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 37,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_baseline_ring_s1/node_A_20261205_131038.jsonl"
+   ],
+   "name": "A_baseline_ring_s1"
+  },
+  {
+   "dogs": [
+    "A"
+   ],
+   "n_dogs": 1,
+   "pose_heading": "ring",
+   "brain": "baseline",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 3,
+   "found_idx": [
+    0,
+    2,
+    3
+   ],
+   "mean_err_m": 0.268,
+   "errs_m": [
+    0.289,
+    0.156,
+    0.358
+   ],
+   "false": 0,
+   "n_landmarks": 3,
+   "explored_frac": 0.2705,
+   "n_truth": 4,
+   "time_to_all_s": null,
+   "first_found_s": {
+    "0": 1.1,
+    "2": 1.1,
+    "3": 77.6
+   },
+   "true_explored_frac": 0.2865,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.085,
+     "y": 3.448,
+     "confidence": 0.827,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 0.644,
+     "y": 5.664,
+     "confidence": 0.953,
+     "n_sightings": 20,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "extinguisher",
+     "x": 3.676,
+     "y": 0.202,
+     "confidence": 0.347,
+     "n_sightings": 5,
+     "dogs": [
+      "A"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 35,
+     "confirmed": 2,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/A_baseline_ring_s2/node_A_20261205_131038.jsonl"
+   ],
+   "name": "A_baseline_ring_s2"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "baseline",
+   "seed": 0,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.107,
+   "errs_m": [
+    0.124,
+    0.043,
+    0.086,
+    0.175
+   ],
+   "false": 1,
+   "n_landmarks": 7,
+   "explored_frac": 0.5342,
+   "n_truth": 4,
+   "time_to_all_s": 52.6,
+   "first_found_s": {
+    "0": 1.1,
+    "1": 1.1,
+    "2": 1.1,
+    "3": 52.6
+   },
+   "true_explored_frac": 0.4635,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.074,
+     "y": 3.517,
+     "confidence": 0.856,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 7.922,
+     "y": 4.468,
+     "confidence": 0.916,
+     "n_sightings": 14,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.57,
+     "y": 5.83,
+     "confidence": 0.963,
+     "n_sightings": 22,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 6.0,
+     "confidence": 0.09,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 1.285,
+     "y": 5.678,
+     "confidence": 0.157,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L6",
+     "kind": "extinguisher",
+     "x": 4.072,
+     "y": 0.21,
+     "confidence": 0.686,
+     "n_sightings": 12,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 3.307,
+     "y": 0.0,
+     "confidence": 0.105,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 34,
+     "confirmed": 2,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 28,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_baseline_ring_s0/node_A_20261205_131038.jsonl",
+    "results/hive/twodog/traces/AB_baseline_ring_s0/node_B_20261205_131038.jsonl"
+   ],
+   "name": "AB_baseline_ring_s0"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "baseline",
+   "seed": 1,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.11,
+   "errs_m": [
+    0.037,
+    0.128,
+    0.03,
+    0.246
+   ],
+   "false": 2,
+   "n_landmarks": 6,
+   "explored_frac": 0.4605,
+   "n_truth": 4,
+   "time_to_all_s": 65.6,
+   "first_found_s": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 65.6
+   },
+   "true_explored_frac": 0.4583,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "extinguisher",
+     "x": 0.059,
+     "y": 3.629,
+     "confidence": 0.861,
+     "n_sightings": 11,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "exit",
+     "x": 7.919,
+     "y": 4.376,
+     "confidence": 0.914,
+     "n_sightings": 14,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.563,
+     "y": 5.949,
+     "confidence": 0.982,
+     "n_sightings": 26,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.779,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.876,
+     "confidence": 0.089,
+     "n_sightings": 1,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 4.182,
+     "y": 0.216,
+     "confidence": 0.556,
+     "n_sightings": 9,
+     "dogs": [
+      "B"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 38,
+     "confirmed": 2,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 869,
+     "sightings": 24,
+     "confirmed": 1,
+     "poses": 435
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_baseline_ring_s1/node_A_20261205_131038.jsonl",
+    "results/hive/twodog/traces/AB_baseline_ring_s1/node_B_20261205_131038.jsonl"
+   ],
+   "name": "AB_baseline_ring_s1"
+  },
+  {
+   "dogs": [
+    "A",
+    "B"
+   ],
+   "n_dogs": 2,
+   "pose_heading": "ring",
+   "brain": "baseline",
+   "seed": 2,
+   "duration_s": 90.0,
+   "found": 4,
+   "found_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "mean_err_m": 0.198,
+   "errs_m": [
+    0.291,
+    0.051,
+    0.149,
+    0.302
+   ],
+   "false": 2,
+   "n_landmarks": 6,
+   "explored_frac": 0.5016,
+   "n_truth": 4,
+   "time_to_all_s": 56.6,
+   "first_found_s": {
+    "0": 1.1,
+    "1": 1.1,
+    "2": 1.1,
+    "3": 56.6
+   },
+   "true_explored_frac": 0.5,
+   "landmarks": [
+    {
+     "id": "L1",
+     "kind": "exit",
+     "x": 7.911,
+     "y": 4.467,
+     "confidence": 0.917,
+     "n_sightings": 14,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L2",
+     "kind": "extinguisher",
+     "x": 0.11,
+     "y": 3.464,
+     "confidence": 0.838,
+     "n_sightings": 10,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L3",
+     "kind": "exit",
+     "x": 0.659,
+     "y": 5.665,
+     "confidence": 0.958,
+     "n_sightings": 21,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L4",
+     "kind": "extinguisher",
+     "x": 0.0,
+     "y": 4.825,
+     "confidence": 0.097,
+     "n_sightings": 1,
+     "dogs": [
+      "A"
+     ]
+    },
+    {
+     "id": "L5",
+     "kind": "exit",
+     "x": 8.0,
+     "y": 5.723,
+     "confidence": 0.186,
+     "n_sightings": 2,
+     "dogs": [
+      "B"
+     ]
+    },
+    {
+     "id": "L7",
+     "kind": "extinguisher",
+     "x": 4.032,
+     "y": 0.35,
+     "confidence": 0.886,
+     "n_sightings": 16,
+     "dogs": [
+      "A",
+      "B"
+     ]
+    }
+   ],
+   "node_stats": {
+    "A": {
+     "ticks": 869,
+     "sightings": 36,
+     "confirmed": 2,
+     "poses": 435
+    },
+    "B": {
+     "ticks": 868,
+     "sightings": 28,
+     "confirmed": 1,
+     "poses": 434
+    }
+   },
+   "traces": [
+    "results/hive/twodog/traces/AB_baseline_ring_s2/node_A_20261205_131038.jsonl",
+    "results/hive/twodog/traces/AB_baseline_ring_s2/node_B_20261205_131038.jsonl"
+   ],
+   "name": "AB_baseline_ring_s2"
+  }
+ ],
+ "match_radius_m": 1.0,
+ "notes": "mean +- pstdev over seeds; time_to_all over runs that found all 4"
+}
