@@ -10,7 +10,7 @@ When a building fills with smoke, the exits disappear. People inside and the res
 
 ## The solution
 
-HiveFly sends two small robot dogs in first. One spots an exit and writes it onto a shared map, the Hive. The second walks to that exit using the map, and anyone with a browser can get the shortest route out. The dogs think with circuits copied neuron by neuron from a real fruit fly's brain (the FlyWire connectome). Its built-in dopamine reward system lets the dogs learn what is safe from just a few repeats, with no dataset or GPU, and its light-sensitive visual circuits steer toward a bright exit sign, which suits the low visibility of a smoke-filled room.
+We realized a fruit fly's brain is already built for this job. Its visual circuits are highly sensitive to light, so it steers toward bright signals even when it can barely see, and its built-in dopamine reward system lets it learn what is safe from just a few experiences, with no dataset or GPU. So we built HiveFly around it: two small robot dogs that think with circuits copied neuron by neuron from a real fruit fly (the FlyWire connectome). One dog spots an exit and writes it onto a shared map, the Hive, and the second walks to that exit using the map, while anyone with a browser can get the shortest route out.
 
 ![Two Bittle robot dogs walking to a green can that stands in for an exit sign](docs/images/dogs-to-exit.webp)
 
