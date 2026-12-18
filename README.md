@@ -12,6 +12,13 @@ When a building fills with smoke, the exits disappear. People inside and the res
 
 HiveFly sends small, cheap robot dogs in first and lets them share what they find. One dog with a camera spots an exit and writes it onto a shared map, the Hive. A second dog with no camera at all walks to that same exit using the map, and anyone with a browser can pull up the shortest route out from any spot. Instead of a trained network, the dogs steer, avoid obstacles and remember what is safe using circuits copied neuron by neuron from a real fruit fly's brain (the FlyWire connectome). These circuits are small enough to run on a laptop, need no training data to steer, and can be shared between robots as a single learned memory.
 
+**Why a fly brain, and not a trained network.** The fruit fly's connectome comes with two things a robot would otherwise have to be taught.
+
+- **Learning is already wired in.** The fly's own dopamine neurons (types PAM12, PAM13 and PAM14) connect to specific outputs of its memory center, the mushroom body. HiveFly trains the dogs the way a fly learns: when a pattern turns out harmless, those dopamine neurons fire, and the brain's real wiring decides which connections weaken. There is no backpropagation, no labeled dataset and no GPU, just a few repeats of a local, biological learning rule. Letting the connectome route the dopamine, instead of flooding every neuron with it, is what made the fly's wiring learn better than random wiring.
+- **It is built to steer by color.** Flies find mates and food through a visual system tuned to color and motion. HiveFly feeds the camera's green signal, one slice of the image per eye column, straight into the fly's own 232 LC10a visual neurons, with the left and right eyes kept separate as in the real circuit. A green exit sign becomes a turn toward it with no target-direction code at all. When the wiring is shuffled, the sense of direction disappears.
+
+Because the circuit is the same on every dog, what one dog learns can be sent to the next as a short list of synapse changes.
+
 ![Two Bittle robot dogs walking to a green can that stands in for an exit sign](docs/images/dogs-to-exit.webp)
 
 Smoke hides exits, and GPS does not work indoors. HiveFly sends small robots in first. One dog has a camera. When it sees an exit (a green sign; in our demo, a green can), the exit goes onto a map both dogs share. The second dog has no camera at all, and it walks to the same exit using the shared map. Anyone with a browser can watch the map and get the shortest route out from any spot.
