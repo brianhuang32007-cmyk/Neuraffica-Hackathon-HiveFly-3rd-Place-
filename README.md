@@ -10,7 +10,7 @@ When a building fills with smoke, the exits disappear. People inside and the res
 
 ## The solution
 
-We realized a fruit fly's brain is already built for this job. Its visual circuits are highly sensitive to light, so it steers toward bright signals even when it can barely see, and its built-in dopamine reward system lets it learn what is safe from just a few experiences, with no dataset or GPU. So we built HiveFly around it: two small robot dogs that think with circuits copied neuron by neuron from a real fruit fly (the FlyWire connectome). One dog spots an exit and writes it onto a shared map, the Hive, and the second walks to that exit using the map, while anyone with a browser can get the shortest route out.
+We realized a fruit fly's brain is already built for this job. Its visual circuits are highly sensitive to light, so it steers toward bright signals even when it can barely see, and its built-in dopamine reward system is a natural fit for training recognition efficiently on the fly brain connectome. We trained it on NVIDIA GPU cloud compute. So we built HiveFly around it: two small robot dogs that think with circuits copied neuron by neuron from a real fruit fly (the FlyWire connectome). One dog spots an exit and writes it onto a shared map, the Hive, and the second walks to that exit using the map, while anyone with a browser can get the shortest route out.
 
 ![Two Bittle robot dogs walking to a green can that stands in for an exit sign](docs/images/dogs-to-exit.webp)
 
