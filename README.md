@@ -4,6 +4,14 @@
 
 3rd place of 30+ teams, Neuraffica "Fly Brain & Tiny Machines" hackathon, Berkeley, 5 December 2026. Built in one day.
 
+## The problem
+
+When a building fills with smoke, the exits disappear. People inside and the responders going in can't see the signs, GPS doesn't work indoors, and every minute spent searching for a way out is dangerous. Robots could scout ahead, but today's indoor robots depend on expensive sensors and large trained neural networks, and each robot learns its surroundings alone: what one robot discovers doesn't help the next one through the door.
+
+## The solution
+
+HiveFly sends small, cheap robot dogs in first and lets them share what they find. One dog with a camera spots an exit and writes it onto a shared map, the Hive. A second dog with no camera at all walks to that same exit using the map, and anyone with a browser can pull up the shortest route out from any spot. Instead of a trained network, the dogs steer, avoid obstacles and remember what is safe using circuits copied neuron by neuron from a real fruit fly's brain (the FlyWire connectome). These circuits are small enough to run on a laptop, need no training data to steer, and can be shared between robots as a single learned memory.
+
 ![Two Bittle robot dogs walking to a green can that stands in for an exit sign](docs/images/dogs-to-exit.webp)
 
 Smoke hides exits, and GPS does not work indoors. HiveFly sends small robots in first. One dog has a camera. When it sees an exit (a green sign; in our demo, a green can), the exit goes onto a map both dogs share. The second dog has no camera at all, and it walks to the same exit using the shared map. Anyone with a browser can watch the map and get the shortest route out from any spot.
